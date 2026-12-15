@@ -1,0 +1,12 @@
+{"contents":[
+ {"type":"benzene","start_index":0,"x0":0.0,"y0":0.0,"x1":0.0,"y1":-1.0},
+ {"type":"atom","index":6,"element":"O","right":"H","x":-0.8660254,"y":1.5},
+ {"type":"bond","a":5,"b":6,"lines":["solid"]},
+ {"type":"atom","index":7,"element":"N","left":"H","x":-0.8660254,"y":-2.5},
+ {"type":"bond","a":2,"b":7,"lines":["solid"]},
+ {"type":"atom","index":8,"x":0.0,"y":-3.0},
+ {"type":"bond","a":7,"b":8,"lines":["solid"]},
+ {"type":"atom","index":9,"element":"O","x":0.0,"y":-4.0},
+ {"type":"bond","a":8,"b":9,"centered":true,"lines":["solid","solid"]},
+ {"type":"atom","index":10,"element":"C","right":["H",3],"x":0.8660254,"y":-2.5},
+ {"type":"bond","a":8,"b":10,"lines":["solid"]}]}

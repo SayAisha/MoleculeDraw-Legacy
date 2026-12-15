@@ -1,0 +1,462 @@
+[
+ {
+  "id": "susy:kapton_e",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]N1C(=O)c2cc3C(=O)N(C(=O)c3cc2C1=O)c1ccc(Oc2ccc([*])cc2)cc1",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Same PMDA-ODA repeat unit as Kapton K in SuSy"
+ },
+ {
+  "id": "susy:kapton_k",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]N1C(=O)c2cc3C(=O)N(C(=O)c3cc2C1=O)c1ccc(Oc2ccc([*])cc2)cc1",
+  "polymer": true,
+  "og_file": "kapton_k",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "PMDA-ODA polyimide repeat unit"
+ },
+ {
+  "id": "susy:kevlar",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]C(=O)c1ccc(cc1)C(=O)Nc1ccc(cc1)N[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "poly(p-phenylene terephthalamide)"
+ },
+ {
+  "id": "susy:lactic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(O)C(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:lauric_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:limonene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC1=CCC(CC1)C(C)=C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "stereo omitted"
+ },
+ {
+  "id": "susy:linoleic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "(9Z,12Z)"
+ },
+ {
+  "id": "susy:liquid_methane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C",
+  "polymer": false,
+  "og_file": "methane",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Liquid form of methane"
+ },
+ {
+  "id": "susy:lithium_dioctylcopper",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[Li+].CCCCCCCC[Cu-]CCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Gilman cuprate drawn as ion pair, n-octyl"
+ },
+ {
+  "id": "susy:loaded_carbon",
+  "verdict": "skip",
+  "reason": "Gold cyanide complex adsorbed on activated carbon; mixture/adsorbate, no single structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:maleic_anhydride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C1C=CC(=O)O1",
+  "polymer": false,
+  "og_file": "maleic_anhydride",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:melamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1nc(N)nc(N)n1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:mercaptobenzothiazole",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Sc1nc2ccccc2s1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-mercaptobenzothiazole (thiol tautomer)"
+ },
+ {
+  "id": "susy:meta_chlorobenzoyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C(Cl)c1cccc(Cl)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:meta_chloroperoxybenzoic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OOC(=O)c1cccc(Cl)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:meta_cresol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cc1cccc(O)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:meta_diisopropylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)c1cccc(c1)C(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:meta_phenylenediamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1cccc(N)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:meta_xylene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cc1cccc(C)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:metallized_bopet",
+  "verdict": "skip",
+  "reason": "Gold-metallized PET film; composite without a single defined structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methacrylamide_sulfate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=C)C(=O)[NH3+].OS(=O)(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Methacrylamide hydrogen sulfate salt (O-protonated amide may also be drawn)"
+ },
+ {
+  "id": "susy:methacrylic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=C)C(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methacryloyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=C)C(Cl)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:methane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C",
+  "polymer": false,
+  "og_file": "methane",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methanesulfonic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CS(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:methanol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CO",
+  "polymer": false,
+  "og_file": "methanol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methoxyperfluorobutane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "n-isomer (HFE-7100 also contains isobutyl isomer)"
+ },
+ {
+  "id": "gregtech:methyl_acetate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(C)=O",
+  "polymer": false,
+  "og_file": "methyl_acetate",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methyl_carbitol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COCCOCCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Diethylene glycol monomethyl ether"
+ },
+ {
+  "id": "susy:methyl_diethylphosphinate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCP(=O)(CC)OC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SuSy atom parse shows P4 but formula C5H13O2P matches"
+ },
+ {
+  "id": "susy:methyl_isobutyl_carbinol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(O)CC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "4-methyl-2-pentanol"
+ },
+ {
+  "id": "susy:methyl_isobutyl_ketone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=O)CC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "4-methyl-2-pentanone"
+ },
+ {
+  "id": "susy:methyl_methacrylate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(=O)C(C)=C",
+  "polymer": false,
+  "og_file": "methyl_methacrylate",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methyl_para_toluate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(=O)c1ccc(C)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methyl_tert_butyl_ether",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(C)(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methyl_vinyl_ether",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC=C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CN",
+  "polymer": false,
+  "og_file": "methylamine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methylbutenol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)(O)C=C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-methyl-3-buten-2-ol"
+ },
+ {
+  "id": "susy:methylbutynol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)(O)C#C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-methyl-3-butyn-2-ol"
+ },
+ {
+  "id": "susy:methylcyclopentadiene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC1=CC=CC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "5-/1-/2-methyl isomers interconvert; 1-methyl drawn"
+ },
+ {
+  "id": "susy:methylcyclopentadienylmanganese_tricarbonyl",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[C-]1C=CC=C1.[Mn+].[C-]#[O+].[C-]#[O+].[C-]#[O+]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Half-sandwich complex drawn as ionic approximation"
+ },
+ {
+  "id": "susy:methyldichlorophosphine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CP(Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SuSy atom parse shows P4 but formula CH3Cl2P matches"
+ },
+ {
+  "id": "susy:methyldichlorosilane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[SiH](Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:methylene_diphenyl_diisocyanate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "4,4-MDI"
+ }
+]

@@ -1,0 +1,16 @@
+{"contents":[
+ {"type":"benzene","start_index":0,"x0":0.0,"y0":0.0,"x1":0.0,"y1":-1.0},
+ {"type":"atom","index":6,"x":-2.5980762,"y":0.5},
+ {"type":"bond","a":4,"b":6,"lines":["solid"]},
+ {"type":"atom","index":7,"element":"O","x":-2.5980762,"y":1.5},
+ {"type":"bond","a":6,"b":7,"centered":true,"lines":["solid","solid"]},
+ {"type":"atom","index":8,"element":"O","left":"H","x":-3.4641016,"y":0.0},
+ {"type":"bond","a":6,"b":8,"lines":["solid"]},
+ {"type":"atom","index":9,"element":"O","x":-2.5980762,"y":-1.5},
+ {"type":"bond","a":3,"b":9,"lines":["solid"]},
+ {"type":"atom","index":10,"x":-2.5980762,"y":-2.5},
+ {"type":"bond","a":9,"b":10,"lines":["solid"]},
+ {"type":"atom","index":11,"element":"O","x":-3.4641016,"y":-3.0},
+ {"type":"bond","a":10,"b":11,"centered":true,"lines":["solid","solid"]},
+ {"type":"atom","index":12,"element":"C","right":["H",3],"x":-1.7320508,"y":-3.0},
+ {"type":"bond","a":10,"b":12,"lines":["solid"]}]}

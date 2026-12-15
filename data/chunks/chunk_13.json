@@ -1,0 +1,398 @@
+[
+{
+"id": "gregtech:sugar",
+"name": "Sugar",
+"formula": "C₆H₁₂O₆",
+"atoms": "C6 H12 O6",
+"kind": "organic",
+"og": "sugar",
+"props": "dust+gem"
+},
+{
+"id": "susy:sulfolane",
+"name": "Sulfolane",
+"formula": "(CH₂)₄SO₂",
+"atoms": "C4 H8 O2 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:sulfolene",
+"name": "Sulfolene",
+"formula": "C₄H₆O₂S",
+"atoms": "C4 H6 O2 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:terephthalic_acid",
+"name": "Terephthalic Acid",
+"formula": "C₈H₆O₄",
+"atoms": "C8 H6 O4",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:terephthaloyl_chloride",
+"name": "Terephthaloyl Chloride",
+"formula": "C₈H₄Cl₂O₂",
+"atoms": "C8 Cl2 H4 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tert_butanol",
+"name": "tert-Butanol",
+"formula": "(CH₃)₃COH",
+"atoms": "C4 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tert_butyl_hydroperoxide",
+"name": "tert-Butyl Hydroperoxide",
+"formula": "(CH₃)₃COOH",
+"atoms": "C4 H10 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tert_butylbenzene",
+"name": "tert-Butylbenzene",
+"formula": "C₁₀H₁₄",
+"atoms": "C10 H14",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetrabromobisphenol_a",
+"name": "Tetrabromobisphenol A",
+"formula": "C₁₅H₁₂Br₄O₂",
+"atoms": "Br4 C15 H12 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tetrachloroethylene",
+"name": "Tetrachloroethylene",
+"formula": "C₂Cl₄",
+"atoms": "C2 Cl4",
+"kind": "inorganic",
+"og": "tetrachloroethylene",
+"props": "fluid"
+},
+{
+"id": "susy:tetraethyl_orthosilicate",
+"name": "Tetraethyl Orthosilicate (TEOS)",
+"formula": "Si(C₂H₅)₄",
+"atoms": "C8 H20 O4 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetraethyllead",
+"name": "Tetraethyl Lead",
+"formula": "Pb(CH₃CH₂)₄",
+"atoms": "C8 H20 Pb1",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetrafluoroethane",
+"name": "1,1,1,2-Tetrafluoroethane (R-134a)",
+"formula": "C₂H₂F₄",
+"atoms": "C2 F4 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:tetrafluoroethylene",
+"name": "Tetrafluoroethylene",
+"formula": "C₂F₄",
+"atoms": "C2 F4",
+"kind": "inorganic",
+"og": "tetrafluoroethylene",
+"props": "fluid"
+},
+{
+"id": "susy:tetrahydrobenzaldehyde",
+"name": "Tetrahydrobenzaldehyde",
+"formula": "C₇H₁₀O",
+"atoms": "C7 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetrahydrofuran",
+"name": "Tetrahydrofuran",
+"formula": "C₄H₈O",
+"atoms": "C4 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetrakis_dimethylamido_hafnium",
+"name": "Tetrakis(dimethylamido)hafnium",
+"formula": "Hf(N(CH₃)₂)₄",
+"atoms": "C8 H24 Hf1 N4",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetralin",
+"name": "Tetralin",
+"formula": "C₁₀H₁₂",
+"atoms": "C10 H12",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetramethoxypropane",
+"name": "Tetramethoxypropane",
+"formula": "C₇H₁₆O₄",
+"atoms": "C7 H16 O4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetramethylammonium_chloride",
+"name": "Tetramethylammonium Chloride",
+"formula": "C₄H₁₂NCl",
+"atoms": "C4 Cl1 H12 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tetramethylammonium_hydroxide",
+"name": "Tetramethylammonium Hydroxide",
+"formula": "C₄H₁₃NO",
+"atoms": "C4 H13 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:tetranitromethane",
+"name": "Tetranitromethane",
+"formula": "CN₄O₈",
+"atoms": "C1 N4 O8",
+"kind": "inorganic",
+"og": "tetranitromethane",
+"props": "fluid"
+},
+{
+"id": "susy:tetraoctyl_diglycolamide",
+"name": "Tetraoctyl Diglycolamide",
+"formula": "C₃₆H₇₂N₂O₃",
+"atoms": "C36 H72 N2 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tetrapropylammonium_bromide",
+"name": "Tetrapropylammonium Bromide",
+"formula": "C₁₂H₂₈BrN",
+"atoms": "Br1 C12 H28 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tetrapropylammonium_triflate",
+"name": "Tetrapropylammonium Triflate",
+"formula": "(C₁₂H₂₈N)(CF₃SO₃)",
+"atoms": "C13 H28 N1 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tetrasodium_ethylenediaminetetraacetate",
+"name": "Tetrasodium Ethylenediaminetetraacetate",
+"formula": "(Na₄EDTA)",
+"atoms": "C10 H12 N2 Na4 O8",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:thioglycerol",
+"name": "Thioglycerol",
+"formula": "HSCH₂CH(OH)CH₂OH",
+"atoms": "C3 H8 O2 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:three_four_dichloro_one_butene",
+"name": "3,4-Dichloro-1-butene",
+"formula": "C₄H₆Cl₂",
+"atoms": "C4 Cl2 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:titanium_ethoxide",
+"name": "Titanium Ethoxide",
+"formula": "Ti₄C₃₂H₈₀O₁₆",
+"atoms": "C32 H80 O16 Ti4",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tnt",
+"name": "Trinitrotoluene (TNT)",
+"formula": "C₇H₅N₃O₆",
+"atoms": "C7 H5 N3 O6",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:toluene",
+"name": "Toluene",
+"formula": "C₇H₈",
+"atoms": "C7 H8",
+"kind": "organic",
+"og": "toluene",
+"props": "fluid"
+},
+{
+"id": "susy:tri_octyl_decyl_amine",
+"name": "Tri(octyl-decyl)amine",
+"formula": "C₅₄H₁₁₁N",
+"atoms": "C54 H111 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tri_two_ethylhexyl_phosphite",
+"name": "Tri(2-Ethylhexyl) Phosphite",
+"formula": "C₂₄H₅₁O₃P",
+"atoms": "C24 H51 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triarylsulfonium_hexafluoroantimonate",
+"name": "Triarylsulfonium Hexafluoroantimonate",
+"formula": "C₂₄H₁₉F₆S₂Sb",
+"atoms": "C24 F6 H19 S2 Sb1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tributyl_phosphate",
+"name": "Tributyl Phosphate",
+"formula": "C₁₂H₂₇O₄P",
+"atoms": "C12 H27 O4 P4",
+"kind": "organic",
+"og": "tributyl_phosphate",
+"props": "fluid"
+},
+{
+"id": "susy:tributyl_phosphite",
+"name": "Tributyl Phosphite",
+"formula": "C₁₂H₂₇O₃P",
+"atoms": "C12 H27 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trichloroethylene",
+"name": "Trichloroethylene (TCE)",
+"formula": "C₂HCl₃",
+"atoms": "C2 Cl3 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tricresyl_phosphate",
+"name": "Tricresyl Phosphate",
+"formula": "C₂₁H₂₁O₄P",
+"atoms": "C21 H21 O4 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tricyclodecane",
+"name": "Tricyclodecane",
+"formula": "C₁₀H₁₆",
+"atoms": "C10 H16",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:triethanolamine",
+"name": "Triethanolamine",
+"formula": "C₆H₁₅NO₃",
+"atoms": "C6 H15 N1 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triethyl_borate",
+"name": "Triethyl Borate",
+"formula": "C₆H₁₅BO₃",
+"atoms": "B1 C6 H15 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triethyl_phosphate",
+"name": "Triethyl Phosphate",
+"formula": "C₆H₁₅O₄P",
+"atoms": "C6 H15 O4 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triethylaluminium",
+"name": "Triethylaluminium",
+"formula": "Al₂(C₂H₅)₆",
+"atoms": "Al2 C12 H30",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triethylamine",
+"name": "Triethylamine",
+"formula": "C₆H₁₅N",
+"atoms": "C6 H15 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

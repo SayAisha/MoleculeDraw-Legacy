@@ -1,0 +1,453 @@
+[
+ {
+  "id": "susy:abietic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)C1=CC2=CCC3C(C)(CCCC3(C)C(=O)O)C2CC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "stereo omitted"
+ },
+ {
+  "id": "susy:acetamide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(N)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acetanilide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=O)Nc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:acetic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(O)=O",
+  "polymer": false,
+  "og_file": "acetic_acid",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:acetone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)=O",
+  "polymer": false,
+  "og_file": "acetone",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acetone_cyanohydrin",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)(O)C#N",
+  "polymer": false,
+  "og_file": "acetone_cyanohydrin",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acetonitrile",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acetylacetone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=O)CC(C)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "keto tautomer"
+ },
+ {
+  "id": "susy:acetylene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C#C",
+  "polymer": false,
+  "og_file": "acetylene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acrolein",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CC=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acrylic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CC(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acrylonitrile",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CC#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:acryloyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CC(Cl)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:adamantane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C1C2CC3CC1CC(C2)C3",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:adamantanone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C1C2CC3CC(C2)CC1C3",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-adamantanone"
+ },
+ {
+  "id": "susy:adipic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)CCCCC(O)=O",
+  "polymer": false,
+  "og_file": "adipic_acid",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:agpd_conductive_ink",
+  "verdict": "skip",
+  "reason": "mixture (conductive ink), no single structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:alkali_cellulose",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]OC1C(CO)OC([*])C(O)C1O[Na]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "anhydroglucose unit, one OH as ONa (beta-1,4 linked); real degree of substitution varies"
+ },
+ {
+  "id": "susy:alkali_fused_wulfenite",
+  "verdict": "skip",
+  "reason": "ill-defined fused inorganic mixture of lead hydroxide and sodium molybdate",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:allyl_alcohol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:allyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CCCl",
+  "polymer": false,
+  "og_file": "allyl_chloride",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "kind guess mixture is wrong"
+ },
+ {
+  "id": "susy:alpha_bromo_gamma_butyrolactone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "BrC1CCOC1=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:alpha_hydroxy_gamma_butyrolactone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC1CCOC1=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:alpha_methacryloxy_gamma_butyrolactone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=C)C(=O)OC1CCOC1=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:alpha_pinene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC1=CCC2CC1C2(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "stereo omitted"
+ },
+ {
+  "id": "susy:alpha_terpinene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC1=CC=C(C(C)C)CC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:aluminium_isopropoxide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)O[Al](OC(C)C)OC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "monomeric form drawn"
+ },
+ {
+  "id": "susy:aluminium_phenolate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[Al](Oc1ccccc1)(Oc1ccccc1)Oc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:aminoethylpiperazine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "NCCN1CCNCC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ammonium_bifluoride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[NH4+].F[H-]F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "bifluoride anion [HF2]-"
+ },
+ {
+  "id": "susy:ammonium_carbonate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[NH4+].[NH4+].[O-]C([O-])=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ammonium_hexachloroplatinate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[NH4+].[NH4+].Cl[Pt-2](Cl)(Cl)(Cl)(Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ammonium_thiocyanate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[NH4+].[S-]C#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:amoco_isophthalic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)c1cccc(c1)C(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "isophthalic acid (Amoco process product)"
+ },
+ {
+  "id": "susy:amoco_terephthalic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)c1ccc(cc1)C(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "terephthalic acid (Amoco process product)"
+ },
+ {
+  "id": "susy:anthracene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "c1ccc2cc3ccccc3cc2c1",
+  "polymer": false,
+  "og_file": "anthracene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:azobisisobutyronitrile",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)(C#N)N=NC(C)(C)C#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:azurite",
+  "verdict": "skip",
+  "reason": "mineral, ionic lattice with no discrete molecule",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzal_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "ClC(Cl)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzaldehyde",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=Cc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:benzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "c1ccccc1",
+  "polymer": false,
+  "og_file": "benzene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzenediazonium_fluoride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "c1ccccc1[N+]#N.[F-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "SuSy formula has C5 (typo); real is C6H5N2F"
+ },
+ {
+  "id": "susy:benzenesulfonic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OS(=O)(=O)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzonitrile",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "N#Cc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ }
+]

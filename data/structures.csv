@@ -1,0 +1,695 @@
+id,name,susy_formula,verdict,smiles,polymer,og_file,confidence,formula_ok,note,status,source,atoms_drawn
+susy:abietic_acid,Abietic Acid,C₂₀H₃₀O₂,draw,CC(C)C1=CC2=CCC3C(C)(CCCC3(C)C(=O)O)C2CC1,False,,high,True,stereo omitted,ok,rdkit,22
+susy:acetamide,Acetamide,C₂H₅NO,draw,CC(N)=O,False,,high,True,,ok,rdkit,4
+susy:acetanilide,Acetanilide,C₈H₉NO,draw,CC(=O)Nc1ccccc1,False,,high,True,,ok,rdkit,10
+gregtech:acetic_acid,Acetic Acid,C₂H₄O₂,draw,CC(O)=O,False,acetic_acid,high,True,,ok,og,4
+gregtech:acetone,Acetone,C₃H₆O,draw,CC(C)=O,False,acetone,high,True,,ok,og,4
+susy:acetone_cyanohydrin,Acetone Cyanohydrin,C₄H₇NO,draw,CC(C)(O)C#N,False,acetone_cyanohydrin,high,True,,ok,og,6
+susy:acetonitrile,Acetonitrile,C₂H₃N,draw,CC#N,False,,high,True,,ok,rdkit,3
+susy:acetylacetone,Acetylacetone,C₅H₈O₂,draw,CC(=O)CC(C)=O,False,,high,True,keto tautomer,ok,rdkit,7
+susy:acetylene,Acetylene,C₂H₂,draw,C#C,False,acetylene,high,True,,ok,og,2
+susy:acrolein,Acrolein,C₃H₄O,draw,C=CC=O,False,,high,True,,ok,rdkit,4
+susy:acrylic_acid,Acrylic Acid,C₃H₄O₂,draw,C=CC(O)=O,False,,high,True,,ok,rdkit,5
+susy:acrylonitrile,Acrylonitrile,C₃H₃N,draw,C=CC#N,False,,high,True,,ok,rdkit,4
+susy:acryloyl_chloride,Acryloyl Chloride,CH₂CHCOCl,draw,C=CC(Cl)=O,False,,high,True,,ok,rdkit,5
+susy:adamantane,Adamantane,C₁₀H₁₆,draw,C1C2CC3CC1CC(C2)C3,False,,high,True,,ok,rdkit,10
+susy:adamantanone,Adamantanone,C₁₀H₁₄O,draw,O=C1C2CC3CC(C2)CC1C3,False,,high,True,2-adamantanone,ok,rdkit,11
+susy:adipic_acid,Adipic Acid,C₆H₁₀O₄,draw,OC(=O)CCCCC(O)=O,False,adipic_acid,high,True,,ok,og,10
+susy:agpd_conductive_ink,Silver-Palladium Conductive Ink,Ag(C₂H₆O),skip,,False,,high,False,"SuSy components = SilverNanoparticle + Ethanol: a nanoparticle dispersion/ink, no molecular structure",skip,,
+susy:alkali_cellulose,Alkali Cellulose,[C₆H₇O₂(OH)₂ONa]n,draw,C([O-])[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*].[Na+],True,,medium,True,"anhydroglucose (beta-1,4) unit matching SuSy [C6H7O2(OH)2ONa]n = C6H9NaO5; alkoxide drawn on C6 for consistency with sodium cellulose xanthate/CMC drawings (real Na distribution is statistical); same stereo template as cellulose",ok,rdkit,14
+susy:alkali_fused_wulfenite,Alkali Fused Wulfenite,[Pb(OH)₂](Na₂MoO₄),skip,,False,,high,True,"fused Pb(OH)2 + Na2MoO4 mixture (formula string correct for that idealization), no single molecule",skip,,
+susy:allyl_alcohol,Allyl Alcohol,C₃H₆O,draw,C=CCO,False,,high,True,,ok,rdkit,4
+gregtech:allyl_chloride,Allyl Chloride,C₃H₅Cl,draw,C=CCCl,False,allyl_chloride,high,True,kind guess mixture is wrong,ok,og,4
+susy:alpha_bromo_gamma_butyrolactone,alpha-Bromo-gamma-Butyrolactone,C₄H₅BrO₂,draw,BrC1CCOC1=O,False,,high,True,,ok,rdkit,7
+susy:alpha_hydroxy_gamma_butyrolactone,alpha-Hydroxy-gamma-Butyrolactone,C₄H₆O₃,draw,OC1CCOC1=O,False,,high,True,,ok,rdkit,7
+susy:alpha_methacryloxy_gamma_butyrolactone,alpha-Methacryloxy-gamma-Butyrolactone,C₈H₁₀O₄,draw,CC(=C)C(=O)OC1CCOC1=O,False,,high,True,,ok,rdkit,12
+susy:alpha_pinene,alpha-Pinene,C₁₀H₁₆,draw,CC1=CCC2CC1C2(C)C,False,,high,True,stereo omitted,ok,rdkit,10
+susy:alpha_terpinene,alpha-Terpinene,C₁₀H₁₆,draw,CC1=CC=C(C(C)C)CC1,False,,high,True,,ok,rdkit,10
+susy:aluminium_isopropoxide,Aluminium Isopropoxide,Al(C₃H₇O)₃,draw,CC(C)O[Al](OC(C)C)OC(C)C,False,,high,True,monomeric form drawn,ok,rdkit,13
+susy:aluminium_phenolate,Aluminium Phenolate,Al(OC₆H₅)₃,draw,[Al](Oc1ccccc1)(Oc1ccccc1)Oc1ccccc1,False,,high,True,,ok,rdkit,22
+susy:aminoethylpiperazine,Aminoethylpiperazine,C₆H₁₅N₃,draw,NCCN1CCNCC1,False,,high,True,,ok,rdkit,9
+susy:ammonium_bifluoride,Ammonium Bifluoride,[NH₄][HF₂],draw,[NH4+].F[H-]F,False,,high,True,NH4+ with linear bifluoride anion [F-H-F]- as textbooks draw it; PubChem CID 14935 F2H5N,ok,rdkit,4
+susy:ammonium_carbonate,Ammonium Carbonate,(NH₄)₂CO₃,draw,[NH4+].[NH4+].[O-]C([O-])=O,False,,high,True,,ok,rdkit,6
+susy:ammonium_hexachloroplatinate,Ammonium Hexachloroplatinate,(NH₄)₂[PtCl₆],draw,[NH4+].[NH4+].Cl[Pt-2](Cl)(Cl)(Cl)(Cl)Cl,False,,high,True,,ok,rdkit,9
+susy:ammonium_thiocyanate,Ammonium Thiocyanate,NH₄SCN,draw,[NH4+].[S-]C#N,False,,high,True,,ok,rdkit,4
+susy:amoco_isophthalic_acid,Amoco Isophthalic Acid,C₈H₆O₄,draw,OC(=O)c1cccc(c1)C(O)=O,False,,high,True,isophthalic acid (Amoco process product),ok,rdkit,12
+susy:amoco_terephthalic_acid,Amoco Terephthalic Acid,C₈H₆O₄,draw,OC(=O)c1ccc(cc1)C(O)=O,False,,high,True,terephthalic acid (Amoco process product),ok,rdkit,12
+susy:anthracene,Anthracene,C₁₄H₁₀,draw,c1ccc2cc3ccccc3cc2c1,False,anthracene,high,True,,ok,og,14
+susy:azobisisobutyronitrile,Azobisisobutyronitrile (AIBN),C₈H₁₂N₄,draw,CC(C)(C#N)N=NC(C)(C)C#N,False,,high,True,,ok,rdkit,12
+susy:azurite,Azurite,Cu₃(CO₃)₂(OH)₂,skip,,False,,high,True,"basic copper carbonate mineral Cu3(CO3)2(OH)2, extended ionic lattice; SuSy formula is correct",skip,,
+susy:benzal_chloride,Benzal Chloride,C₇H₆Cl₂,draw,ClC(Cl)c1ccccc1,False,,high,True,,ok,rdkit,9
+susy:benzaldehyde,Benzaldehyde,C₇H₆O,draw,O=Cc1ccccc1,False,,high,True,,ok,rdkit,8
+gregtech:benzene,Benzene,C₆H₆,draw,c1ccccc1,False,benzene,high,True,,ok,og,6
+susy:benzenediazonium_fluoride,Benzenediazonium Fluoride,C₅H₅N₂F,draw,N#[N+]c1ccccc1.[F-],False,,high,False,real compound C6H5N2F; SuSy formula/components have C5 (typo),ok,rdkit,9
+susy:benzenesulfonic_acid,Benzenesulfonic Acid,C₆H₆O₃S,draw,OS(=O)(=O)c1ccccc1,False,,high,True,,ok,rdkit,10
+susy:benzonitrile,Benzonitrile,C₆H₅CN,draw,N#Cc1ccccc1,False,,high,True,,ok,rdkit,8
+susy:benzotriazole,Benzotriazole,C₆H₅N₃,draw,c1ccc2[nH]nnc2c1,False,,high,True,,ok,rdkit,9
+susy:benzotrichloride,Benzotrichloride,C₇H₅Cl₃,draw,ClC(Cl)(Cl)c1ccccc1,False,benzotrichloride,high,True,,ok,og,10
+susy:benzoyl_chloride,Benzoyl Chloride,C₇H₅OCl,draw,O=C(Cl)c1ccccc1,False,benzoyl_chloride,high,True,,ok,og,9
+susy:benzyl_alcohol,Benzyl Alcohol,C₆H₅CH₂OH,draw,OCc1ccccc1,False,,high,True,,ok,rdkit,8
+susy:benzyl_methacrylate,Benzyl Methacrylate,C₆H₅CH₂O₂CC(CH₃)CH₂,draw,C=C(C)C(=O)OCc1ccccc1,False,,high,True,,ok,rdkit,13
+gregtech:biphenyl,Biphenyl,(C₆H₅)₂,draw,c1ccc(cc1)-c1ccccc1,False,,high,True,,ok,rdkit,12
+susy:biphenyl_tetracarboxylic_acid_dianhydride,Biphenyl Tetracarboxylic Acid Dianhydride,C₁₆H₁₆O₆,draw,O=C1OC(=O)c2cc(-c3ccc4C(=O)OC(=O)c4c3)ccc12,False,,high,False,"3,3',4,4'-BPDA (s-BPDA, polyimide monomer) C16H6O6; SuSy C16H16O6 has 10 extra H (typo)",ok,rdkit,22
+susy:bis_azide_crosslinker,Bis-Azide Crosslinker,C₂₁H₁₈N₆O,draw,CC1C/C(=C\c2ccc(N=[N+]=[N-])cc2)C(=O)/C(=C/c2ccc(N=[N+]=[N-])cc2)C1,False,,high,True,"(2E,6E)-2,6-bis(4-azidobenzylidene)-4-methylcyclohexanone, the classic negative-photoresist bis-azide (PubChem CID 5466536, C21H18N6O exact match); SuSy also has 4-methylcyclohexanone as a material",ok,rdkit,28
+susy:bis_benzonitrile_palladium_ii_chloride,Bis(benzonitrile)palladium(II) Chloride,(C₆H₅CN)₂PdCl₂,draw,Cl[Pd](Cl)(<-N#Cc1ccccc1)<-N#Cc1ccccc1,False,,high,True,PdCl2(PhCN)2 with N->Pd dative bonds; C14H10Cl2N2Pd matches,ok,rdkit,19
+susy:bis_sodium_sulfopropyl_disulfide,Bis(Sodium Sulfopropyl) Disulfide,C₆H₁₅NaO₆S₄,draw,[Na+].[O-]S(=O)(=O)CCCSSCCCS(=O)(=O)[O-].[Na+],False,,high,False,"SPS = disodium 3,3'-dithiobis(1-propanesulfonate) C6H12Na2O6S4 (name says bis-sodium); SuSy C6H15NaO6S4 is wrong (1 Na, 15 H)",ok,rdkit,18
+susy:biscyclooctadienenickel_zero,Bis(cyclooctadiene)nickel(0),Ni(cod)₂,draw,[Ni].C1=CCCC=CCC1.C1=CCCC=CCC1,False,,medium,True,"Ni(0) + two (Z,Z)-1,5-cyclooctadiene ligands drawn as separate fragments (as PubChem does); pi-bonding not representable, compound identity certain",ok,rdkit,17
+susy:bismethylcyclopentadienyl_beryllium,Bis(methylcyclopentadienyl)beryllium,Be(MeCp)₂,draw,[Be+2].C[c-]1cccc1.C[c-]1cccc1,False,,medium,True,Be(C5H4CH3)2 C12H14Be; ionic Cp depiction consistent with the ferrocene convention used in this port (real Be(Cp)2 is a slipped sandwich),ok,rdkit,13
+susy:bismethylcyclopentadienylmanganese,Bis(methylcyclopentadienyl)manganese,Mn(C₅H₄CH₃)₂,draw,[Mn+2].C[c-]1cccc1.C[c-]1cccc1,False,,high,True,"Mn(C5H4CH3)2 = C12H14Mn; displayed formula string is correct, only SuSy components say H10 (component error); ionic depiction (manganocene is largely ionic)",ok,rdkit,13
+gregtech:bisphenol_a,Bisphenol A,C₁₅H₁₆O₂,draw,CC(C)(c1ccc(O)cc1)c1ccc(O)cc1,False,bisphenol_a,high,True,,ok,og,17
+susy:bisphenol_a_dianhydride,Bisphenol A Dianhydride,C₃₁H₂₀O₈,draw,CC(C)(c1ccc(Oc2ccc3C(=O)OC(=O)c3c2)cc1)c1ccc(Oc2ccc3C(=O)OC(=O)c3c2)cc1,False,,high,True,"BPADA: 4,4'-(4,4'-isopropylidenediphenoxy)bis(phthalic anhydride)",ok,rdkit,39
+susy:bisphenol_a_diimide_solution,Bisphenol A Diimide,C₃₃H₂₆O₆N₂(C₅H₉NO),draw,CN1C(=O)c2ccc(Oc3ccc(cc3)C(C)(C)c3ccc(Oc4ccc5C(=O)N(C)C(=O)c5c4)cc3)cc2C1=O,False,,medium,False,"displayed name is 'Bisphenol A Diimide'; solute C33H26N2O6 = BPA bis(N-methylphthalimide) ether (Ultem/PEI route: BPA disodium salt + N-methyl-4-nitrophthalimide, then exchange to BPADA), 4,4'-isomer; formula also includes the NMP solvent (C5H9NO), which is not drawn; 41 heavy atoms",ok,rdkit,41
+susy:bistrichloromethylbenzene,"1,4-Bis(trichloromethyl)benzene",C₆H₄(CCl₃)₂,draw,ClC(Cl)(Cl)c1ccc(cc1)C(Cl)(Cl)Cl,False,,high,True,,ok,rdkit,14
+susy:bromobenzene,Bromobenzene,C₆H₅Br,draw,Brc1ccccc1,False,,high,True,,ok,rdkit,7
+susy:bromomethane,Bromomethane,CH₃Br,draw,CBr,False,,high,True,,ok,rdkit,2
+susy:bromooctane,1-Bromooctane,C₈H₁₇Br,draw,CCCCCCCCBr,False,,high,True,,ok,rdkit,9
+gregtech:butadiene,Butadiene,C₄H₆,draw,C=CC=C,False,butadiene,high,True,,ok,og,4
+gregtech:butane,Butane,C₄H₁₀,draw,CCCC,False,butane,high,True,,ok,og,4
+susy:butanediol,"1,4-Butanediol",C₄H₁₀O₂,draw,OCCCCO,False,14_butanediol,high,True,,ok,og,6
+susy:butanone,Butanone,C₄H₈O,draw,CCC(C)=O,False,,high,True,,ok,rdkit,5
+gregtech:butene,Butene,C₄H₈,draw,CC=CC,False,butene,medium,True,"original mod's drawing for this exact material id is 2-butene (C-C=C-C, no stereo); reused. GTCEu butene is generic C4H8; SuSy separately has one_butene and two_butene",ok,og,4
+susy:butylated_hydroxytoluene,Butylated Hydroxytoluene,((CH₃)₃C)₂CH₃C₆H₂OH,draw,Cc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1,False,,high,True,"2,6-di-tert-butyl-4-methylphenol C15H24O; displayed formula ((CH3)3C)2CH3C6H2OH is correct, only SuSy components say H25",ok,rdkit,16
+susy:butyllithium,n-Butyllithium,C₄H₉Li,draw,CCCC[Li],False,,high,True,,ok,rdkit,5
+susy:butynediol,"1,4-Butynediol",C₄H₆O₂,draw,OCC#CCO,False,,high,True,,ok,rdkit,6
+gregtech:butyraldehyde,Butyraldehyde,C₄H₈O,draw,CCCC=O,False,butyraldehyde,high,True,,ok,og,5
+susy:butyraldol,Butyraldol,C₈H₁₆O₂,draw,CCCC(O)C(CC)C=O,False,,high,True,"PubChem 'butyraldol' = 2-ethyl-3-hydroxyhexanal (CID 10324, C8H16O2), aldol dimer of butyraldehyde",ok,rdkit,10
+susy:calcium_acetate,Calcium Acetate,Ca(CH₃CO₂)₂,draw,[Ca+2].CC(=O)[O-].CC(=O)[O-],False,,high,True,,ok,rdkit,9
+susy:calcium_didodecylbenzene_sulfonate,Calcium Didodecylbenzene Sulfonate,Ca(C₃₀H₅₃SO₃)₂,draw,[Ca+2].CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)c(c1)S(=O)(=O)[O-].CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)c(c1)S(=O)(=O)[O-],False,,medium,True,Representative linear isomer; formula Ca(C30H53SO3)2 matches,ok,rdkit,69
+susy:calcium_dinonylnaphthalene_sulfonate,Calcium Dinonylnaphthalene Sulfonate,Ca(C₂₈H₄₃SO₃),draw,[Ca+2].CCCCCCCCCc1ccc2c(c1)ccc(CCCCCCCCC)c2S(=O)(=O)[O-].CCCCCCCCCc1ccc2c(c1)ccc(CCCCCCCCC)c2S(=O)(=O)[O-],False,,medium,False,Representative isomer as in DNNSA; SuSy displayed formula lacks the x2 (components are right),ok,rdkit,65
+susy:calcium_dodecylbenzene_sulfonate,Calcium Dodecylbenzene Sulfonate,Ca(C₁₈H₃₀SO₃)₂,draw,[Ca+2].CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-],False,,medium,False,"linear 4-dodecylbenzenesulfonate drawn as representative (commercial alkyl chains are isomeric mixtures); real anion is C18H29O3S, SuSy has one extra H per anion; 45 heavy atoms",ok,rdkit,45
+susy:calcium_salicylate,Calcium Salicylate,Ca(C₇H₅O₃)₂,draw,[Ca+2].[O-]C(=O)c1ccccc1O.[O-]C(=O)c1ccccc1O,False,,high,True,,ok,rdkit,21
+susy:capric_acid,Capric Acid,C₁₀H₂₀O₂,draw,CCCCCCCCCC(=O)O,False,,high,True,,ok,rdkit,12
+gregtech:caprolactam,Caprolactam,(CH₂)₅C(O)NH,draw,O=C1CCCCCN1,False,caprolactam,high,True,,ok,og,8
+susy:caprolactam_oxime,Caprolactam Oxime,C₆H₁₁NO,draw,ON=C1CCCCC1,False,cyclohexanone_oxime,low,True,"no 'caprolactam oxime' exists with C6H11NO (2-azepanone oxime would be C6H12N2O); the formula equals cyclohexanone oxime, the oxime that Beckmann-rearranges to caprolactam, so the legacy name almost certainly means it. Material is unused in SuSy recipes; gregtech:cyclohexanone_oxime also exists",ok,og,8
+susy:caprylic_acid,Caprylic Acid,C₈H₁₆O₂,draw,CCCCCCCC(=O)O,False,,high,True,,ok,rdkit,10
+susy:capsaicin,Capsaicin,C₁₈H₂₇NO₃,draw,COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O,False,,high,True,,ok,rdkit,22
+susy:cellulose,Cellulose,[C₆H₇O₂(OH)₃]n,draw,C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*])O,True,,high,True,"beta-1,4-linked anhydroglucose repeat unit C6H10O5",ok,rdkit,13
+susy:cellulose_acetate,Cellulose Acetate,C₇₆H₁₁₄O₄₉,draw,CC(=O)OC[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])OC(C)=O)O)O[*],True,,low,False,"commercial cellulose acetate (fibre/membrane grade, DS ~2.4) drawn as the 2,6-di-O-acetyl anhydroglucose repeat unit C10H14O7; acetyl positions/DS are statistical in reality; SuSy C76H114O49 fits no integer repeat unit (idealized/arbitrary)",ok,rdkit,19
+susy:chlorinated_glycerol,Chlorinated Glycerol,C₃H₆OCl₂,draw,ClCC(O)CCl,False,,medium,True,"1,3-dichloro-2-propanol (dichlorohydrin, epichlorohydrin precursor) assumed; 2,3-dichloro-1-propanol is the minor isomer",ok,rdkit,6
+susy:chloroacetic_acid,Chloroacetic Acid,C₂H₃ClO₂,draw,ClCC(=O)O,False,,high,True,"og ""chloroacetate"" not clearly the free acid, so og_file left null",ok,rdkit,5
+susy:chloroacetic_anhydride,Chloroacetic Anhydride,C₄H₄O₃Cl₂,draw,O=C(CCl)OC(=O)CCl,False,,high,True,,ok,rdkit,9
+susy:chloroauric_acid,Chloroauric Acid,H[AuCl₄],draw,[H+].Cl[Au-](Cl)(Cl)Cl,False,,medium,True,Drawn as H+ [AuCl4]-,ok,rdkit,6
+gregtech:chlorobenzene,Chlorobenzene,C₆H₅Cl,draw,Clc1ccccc1,False,chlorobenzene,high,True,,ok,og,7
+susy:chlorodifluoromethane,Chlorodifluoromethane (R-22),CHClF₂,draw,FC(F)Cl,False,,high,True,,ok,rdkit,4
+susy:chlorodiphenylphosphine,Chlorodiphenylphosphine,C₁₂H₁₀ClP,draw,ClP(c1ccccc1)c1ccccc1,False,,high,True,atoms field P4 is a parse artifact; real P1,ok,rdkit,14
+susy:chloroethane,Chloroethane,C₂H₅Cl,draw,CCCl,False,chloroethane,high,True,,ok,og,3
+gregtech:chloroform,Chloroform,CHCl₃,draw,ClC(Cl)Cl,False,chloroform,high,True,,ok,rdkit (og mismatch: chloroform),4
+gregtech:chloromethane,Chloromethane,CH₃Cl,draw,CCl,False,chloromethane,high,True,,ok,rdkit (og mismatch: chloromethane),2
+susy:chloroprene,Chloroprene,C₄H₅Cl,draw,C=CC(Cl)=C,False,chloroprene,high,True,"2-chlorobuta-1,3-diene",ok,og,5
+susy:cold_chlorodifluoromethane,Cold Chlorodifluoromethane (R-22),CHClF₂,draw,FC(F)Cl,False,,high,True,"same compound, cold state",ok,rdkit,4
+susy:cold_compressed_chlorodifluoromethane,Cold Compressed Chlorodifluoromethane (R-22),CHClF₂,draw,FC(F)Cl,False,,high,True,"same compound, cold compressed state",ok,rdkit,4
+susy:cold_compressed_propane,Cold Compressed Propane,C₃H₈,draw,CCC,False,propane,high,True,"same compound, cold compressed state",ok,og,3
+susy:cold_compressed_tetrafluoroethane,Cold Compressed Tetrafluoroethane (R-134a),C₂H₂F₄,draw,FCC(F)(F)F,False,,high,True,"R-134a = 1,1,1,2-tetrafluoroethane",ok,rdkit,6
+susy:cold_hp_methane,Cold High-Pressure Methane,CH₄,draw,C,False,methane,high,True,"same compound, cold high-pressure state",ok,rdkit (og mismatch: methane),1
+susy:cold_propane,Cold Propane,C₃H₈,draw,CCC,False,propane,high,True,"same compound, cold state",ok,og,3
+susy:cold_tetrafluoroethane,Cold Tetrafluoroethane (R-134a),C₂H₂F₄,draw,FCC(F)(F)F,False,,high,True,"R-134a = 1,1,1,2-tetrafluoroethane",ok,rdkit,6
+susy:compounded_polyisoprene,Compounded Polyisoprene,[C₅H₈]n,draw,[*]CC(C)=CC[*],True,,medium,True,"1,4-polyisoprene repeat unit (natural rubber is cis); stereo omitted; compounded = with additives",ok,rdkit,7
+susy:compressed_chlorodifluoromethane,Compressed Chlorodifluoromethane (R-22),CHClF₂,draw,FC(F)Cl,False,,high,True,"same compound, compressed state",ok,rdkit,4
+susy:compressed_propane,Compressed Propane,C₃H₈,draw,CCC,False,propane,high,True,"same compound, compressed state",ok,og,3
+susy:compressed_tetrafluoroethane,Compressed Tetrafluoroethane (R-134a),C₂H₂F₄,draw,FCC(F)(F)F,False,,high,True,"R-134a = 1,1,1,2-tetrafluoroethane",ok,rdkit,6
+susy:copper_ii_acetate_monohydrate,Copper II Acetate Monohydrate,Cu(C₂H₃O₂)₂*H₂O,draw,[Cu+2].CC([O-])=O.CC([O-])=O.O,False,,medium,True,Matches SuSy formula string Cu(C2H3O2)2*H2O; atoms field is doubled (parse artifact). Real solid is a paddlewheel dimer.,ok,rdkit,10
+susy:cotton,Cotton,C₆H₅(OH)₄OH,draw,OC[C@H]1O[C@@H]([*])[C@H](O)[C@@H](O)[C@@H]1O[*],True,,medium,True,"Cotton is ~90% cellulose; beta-1,4-glucan repeat unit C6H10O5. SuSy string formula C6H5(OH)4OH is idealized.",ok,rdkit,13
+susy:creosol,Creosol,C₈H₁₀O₂,draw,COc1cc(C)ccc1O,False,,high,True,2-methoxy-4-methylphenol,ok,rdkit,10
+susy:cresol,Cresol,C₇H₈O,skip,,False,,medium,False,Cresol is an unspecified mixture of o/m/p isomers; no single structure,skip,,
+susy:crotonaldehyde,Crotonaldehyde,C₄H₆O,draw,C/C=C/C=O,False,,high,True,(E)-but-2-enal,ok,rdkit,5
+gregtech:cumene,Cumene,C₉H₁₂,draw,CC(C)c1ccccc1,False,cumene,high,True,,ok,og,9
+susy:cumene_hydroperoxide,Cumene Hydroperoxide,C₉H₁₂O₂,draw,CC(C)(OO)c1ccccc1,False,,high,True,,ok,rdkit,11
+susy:cyanamide,Cyanamide,CH₂N₂,draw,NC#N,False,,high,True,,ok,rdkit,3
+gregtech:cyclohexane,Cyclohexane,C₆H₁₂,draw,C1CCCCC1,False,cyclohexane,high,True,,ok,og,6
+susy:cyclohexanol,Cyclohexanol,C₆H₁₂O,draw,OC1CCCCC1,False,,high,True,,ok,rdkit,7
+susy:cyclohexanone,Cyclohexanone,C₆H₁₀O,draw,O=C1CCCCC1,False,,high,True,,ok,rdkit,7
+gregtech:cyclohexanone_oxime,Cyclohexanone Oxime,C₆H₁₁NO,draw,ON=C1CCCCC1,False,cyclohexanone_oxime,high,True,,ok,og,8
+susy:cyclohexylamine,Cyclohexylamine,C₆H₁₃N,draw,NC1CCCCC1,False,,high,True,,ok,rdkit,7
+susy:cyclooctadiene,"1,5-Cyclooctadiene",C₈H₁₂,draw,C1CC=CCCC=C1,False,,high,True,"1,5-cyclooctadiene (cis,cis usually); stereo omitted",ok,rdkit,8
+susy:cyclopentadiene,Cyclopentadiene,C₅H₆,draw,C1C=CC=C1,False,,high,True,,ok,rdkit,5
+susy:decanoyl_chloride,Decanoyl Chloride,C₁₀H₁₉ClO,draw,CCCCCCCCCC(=O)Cl,False,,high,True,,ok,rdkit,12
+susy:di_n_hexyl_sulfide,Di-n-hexyl Sulfide,C₁₂H₂₆S,draw,CCCCCCSCCCCCC,False,,high,True,,ok,rdkit,13
+susy:di_tert_butyl_dicarbonate,Di-tert-Butyl Dicarbonate,C₁₀H₁₈O₅,draw,CC(C)(C)OC(=O)OC(=O)OC(C)(C)C,False,,high,True,Boc anhydride,ok,rdkit,15
+susy:di_tert_butyl_peroxide,Di-tert-butyl Peroxide,(CH₃)₃COOC(CH₃)₃,draw,CC(C)(C)OOC(C)(C)C,False,,high,True,,ok,rdkit,10
+susy:di_tert_butylphenol,"2,6-Di-tert-butylphenol",((CH₃)₃C)₂C₆H₃OH,draw,Oc1c(C(C)(C)C)cccc1C(C)(C)C,False,,high,True,,ok,rdkit,15
+susy:di_two_ethylhexyl_phosphoric_acid,Di(2-ethylhexyl)phosphoric Acid,(C₈H₁₇O)₂PO(OH)₂,draw,CCCCC(CC)COP(=O)(O)OCC(CC)CCCC,False,,high,True,"D2EHPA; SuSy string formula (OH)2 is wrong, atoms field C16H35O4 matches (P4 parse artifact)",ok,rdkit,21
+susy:di_two_ethylhexylphosphine,Di(2-Ethylhexyl)phosphine,C₁₆H₃₅P,draw,CCCCC(CC)CPCC(CC)CCCC,False,,high,True,P4 in atoms is parse artifact,ok,rdkit,17
+susy:di_two_ethylhexylphosphinic_acid,Di(2-Ethylhexyl)phosphinic Acid,C₁₆H₃₅O₂P,draw,CCCCC(CC)CP(=O)(O)CC(CC)CCCC,False,,high,True,P4 in atoms is parse artifact,ok,rdkit,19
+susy:diallyldimethylammonium_chloride,Diallyldimethylammonium Chloride (DADMAC),C₈H₁₆NCl,draw,C=CC[N+](C)(C)CC=C.[Cl-],False,,high,True,monomer DADMAC,ok,rdkit,10
+gregtech:diaminobenzidine,"3,3-Diaminobenzidine",(C₆H₃(NH₂)₂)₂,draw,Nc1ccc(cc1N)-c1ccc(N)c(N)c1,False,diaminobenzidine,high,True,,ok,og,16
+susy:diamylamine,Diamylamine,C₁₀H₂₃N,draw,CCCCCNCCCCC,False,,high,True,,ok,rdkit,11
+susy:diazonaphthoquinone,Diazonaphthoquinone (DNQ),C₁₀H₆ON₂,draw,[N-]=[N+]=C1C=Cc2ccccc2C1=O,False,,high,True,"1,2-naphthoquinone-2-diazide",ok,rdkit,13
+susy:diazonaphthoquinone_five_sulfonate_ester,Diazonaphthoquinone-5-Sulfonate Ester,C₂₃H₁₃N₂SO₇,skip,,False,,high,False,Alcohol component undefined (photoresist ester of polyhydroxybenzophenones/mixture); SuSy formula does not match a single defined ester,skip,,
+susy:diazonaphthoquinone_five_sulfonic_acid,Diazonaphthoquinone-5-Sulfonic Acid,C₁₀H₆N₂SO₄,draw,[N-]=[N+]=C1C=Cc2c(cccc2C1=O)S(=O)(=O)O,False,,high,True,"1,2-naphthoquinone-2-diazide-5-sulfonic acid",ok,rdkit,17
+susy:diazonaphthoquinone_five_sulfonyl_chloride,Diazonaphthoquinone-5-Sulfonyl Chloride,C₁₀H₅N₂SO₄Cl,draw,[N-]=[N+]=C1C=Cc2c(cccc2C1=O)S(=O)(=O)Cl,False,,high,False,real formula C10H5ClN2O3S; SuSy O4 is off,ok,rdkit,17
+susy:dibutyl_butylphosphonate,Dibutyl Butylphosphonate,C₁₂H₂₇O₃P,draw,CCCCOP(=O)(CCCC)OCCCC,False,,high,True,,ok,rdkit,16
+susy:dibutyl_carbitol,Dibutyl Carbitol,(C₄H₉OC₂H₄)₂O,draw,CCCCOCCOCCOCCCC,False,,high,True,,ok,rdkit,15
+susy:dibutyldithiophosphoric_acid,Dibutyldithiophosphoric Acid,(C₄H₉O)₂PS₂H,draw,CCCCOP(=S)(S)OCCCC,False,,high,True,drawn as thiono-thiol tautomer,ok,rdkit,13
+gregtech:dichlorobenzene,Dichlorobenzene,C₆H₄Cl₂,draw,Clc1ccc(Cl)cc1,False,dichlorobenzene,medium,True,isomer unspecified; para assumed,ok,og,8
+gregtech:dichlorobenzidine,"3,3-Dichlorobenzidine",(C₆H₃Cl(NH₂))₂,draw,Nc1ccc(cc1Cl)-c1ccc(N)c(Cl)c1,False,dichlorobenzidine,high,True,,ok,og,16
+susy:dichlorobistriphenylphosphinenickel_ii,Dichlorobis(triphenylphosphine)nickel(II),NiCl₂(PPh₃)₂,draw,Cl[Ni](Cl)([P](c1ccccc1)(c1ccccc1)c1ccccc1)[P](c1ccccc1)(c1ccccc1)c1ccccc1,False,,medium,True,P-Ni coordination bonds drawn as single bonds,ok,rdkit,41
+susy:dichlorodiphenyl_sulfone,Dichlorodiphenyl Sulfone,C₁₂H₈Cl₂SO₂,draw,O=S(=O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1,False,,high,True,"4,4-isomer (polysulfone monomer)",ok,rdkit,17
+susy:dichloromethane,Dichloromethane,CH₂Cl₂,draw,ClCCl,False,,high,True,,ok,rdkit,3
+susy:dicyanamide,Dicyanamide,C₂H₄N₄,draw,[N-](C#N)C#N,False,,low,False,SuSy formula C2H4N4 is that of dicyandiamide; real dicyanamide is the anion N(CN)2-,ok,rdkit,5
+susy:dicyandiamide,Dicyandiamide,C₂H₄N₄,draw,N#CN=C(N)N,False,,high,True,,ok,rdkit,6
+susy:dicyclopentadiene,Dicyclopentadiene,C₁₀H₁₂,draw,C1=CC2C(C1)C1CC2C=C1,False,,high,True,,ok,rdkit,10
+susy:didodecylbenzene,Didodecylbenzene,C₃₀H₅₄,draw,CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)cc1,False,,medium,True,isomer/chain branching unspecified; linear para assumed,ok,rdkit,30
+susy:didodecylbenzenesulfonic_acid,Didodecylbenzenesulfonic Acid,C₃₀H₅₄SO₃,draw,CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)c(c1)S(=O)(=O)O,False,,medium,True,isomer unspecified,ok,rdkit,34
+susy:diethanolamine,Diethanolamine,C₄H₁₁NO₂,draw,OCCNCCO,False,,high,True,,ok,rdkit,7
+susy:diethoxymethylsilane,Diethoxymethylsilane (DEMS),C₅H₁₄O₂Si,draw,CCO[SiH](C)OCC,False,,high,True,,ok,rdkit,8
+susy:diethyl_ether,Diethyl Ether,(C₂H₅)₂O,draw,CCOCC,False,,high,True,,ok,rdkit,5
+susy:diethyl_sulfate,Diethyl Sulfate,C₄H₁₀SO₄,draw,CCOS(=O)(=O)OCC,False,,high,True,,ok,rdkit,9
+susy:diethylacetamide,Diethylacetamide,C₆H₁₃ON,draw,CCN(CC)C(C)=O,False,,high,True,"N,N-diethylacetamide",ok,rdkit,8
+susy:diethylacetimidamine,Diethylacetimidamine,C₆H₁₄N₂,draw,CCN(CC)C(C)=N,False,,low,True,"assumed N,N-diethylacetamidine; formula matches",ok,rdkit,8
+susy:diethylaluminium_acetylacetonate,Diethylaluminium Acetylacetonate,(acac)AlEt₂,draw,CC[Al-]1(CC)OC(C)=CC(C)=[O+]1,False,,high,True,chelate drawn with charge-separated dative bond,ok,rdkit,12
+susy:diethylamine,Diethylamine,C₄H₁₁N,draw,CCNCC,False,,high,True,,ok,rdkit,5
+susy:diethylammonium_chloride,Diethylammonium Chloride,(C₂H₅)₂NH₂Cl,draw,CC[NH2+]CC.[Cl-],False,,high,True,,ok,rdkit,6
+susy:diethylbenzene,Diethylbenzene,C₁₀H₁₄,draw,CCc1ccc(CC)cc1,False,,medium,True,isomer unspecified; para assumed,ok,rdkit,10
+susy:diethylene_glycol,Diethylene Glycol,C₄H₁₀O₃,draw,OCCOCCO,False,diethylene_glycol,high,True,,ok,og,7
+susy:diethylenetriamine,Diethylenetriamine,C₄H₁₃N₃,draw,NCCNCCN,False,diethylenetriamine,high,True,,ok,og,7
+susy:diglycolic_acid,Diglycolic Acid,C₄H₆O₅,draw,OC(=O)COCC(O)=O,False,,high,True,,ok,rdkit,9
+susy:diglyme,Diglyme,C₆H₁₄O₃,draw,COCCOCCOC,False,,high,True,,ok,rdkit,9
+susy:dihexadecylamine,Dihexadecylamine,C₃₂H₆₇N,draw,CCCCCCCCCCCCCCCCNCCCCCCCCCCCCCCCC,False,,high,True,,ok,rdkit,33
+susy:dihexadecylamine_phthalate_amide,Dihexadecylamine Phthalate Amide,C₇₂H₁₃₈N₂O₃,skip,,False,,high,False,"Ill-defined salt/amide of two C16 dialkylamines with phthalic acid; about 77 heavy atoms, too large for a tooltip",skip,,
+susy:dihydrooxaphosphaphenanthreneoxide,"9,10-Dihydro-9-oxa-10-phosphaphenanthrene-10-oxide (DOPO)",C₁₂H₉O₂P,draw,O=[PH]1Oc2ccccc2-c2ccccc12,False,,high,True,,ok,rdkit,15
+susy:diiodobenzene,"1,4-Diiodobenzene",C₆H₄I₂,draw,Ic1ccc(I)cc1,False,,high,True,,ok,rdkit,8
+susy:diisobutylene,Diisobutylene,C₈H₁₆,draw,CC(=C)CC(C)(C)C,False,,medium,True,"2,4,4-trimethylpent-1-ene (main isomer of commercial diisobutylene)",ok,rdkit,8
+susy:diisopropyl_dixanthogen_disulfide,Diisopropyl Dixanthogen Disulfide,((CH₃)₂CHOCS₂)₂,draw,CC(C)OC(=S)SSC(=S)OC(C)C,False,,high,True,,ok,rdkit,14
+susy:diisopropyl_para_phenylenediamine,"N,N'-Diisopropyl-p-Phenylenediamine",C₁₂H₂₂N₂,draw,CC(C)Nc1ccc(NC(C)C)cc1,False,,high,False,real formula C12H20N2; SuSy H22 is off,ok,rdkit,14
+susy:diisopropylamine,Diisopropylamine,C₆H₁₅N,draw,CC(C)NC(C)C,False,,high,True,,ok,rdkit,7
+susy:diisopropylamino_ethyl_ethyl_methylphosphonite,2-(Diisopropylamino)ethyl Ethyl Methylphosphonite,C₁₁H₂₆NO₂P,draw,CCOP(C)OCCN(C(C)C)C(C)C,False,,high,True,,ok,rdkit,15
+susy:diisopropylaminoethanol,"N,N-Diisopropylaminoethanol",C₈H₁₉NO,draw,CC(C)N(C(C)C)CCO,False,,high,True,,ok,rdkit,10
+susy:diisopropyldithiophosphoric_acid,Diisopropyldithiophosphoric Acid,(C₃H₇O)₂PS₂H,draw,CC(C)OP(=S)(S)OC(C)C,False,,high,True,drawn as thiono-thiol tautomer,ok,rdkit,11
+susy:dimethoxymethane,Dimethoxymethane,C₃H₈O₂,draw,COCOC,False,,high,True,,ok,rdkit,5
+susy:dimethyl_carbonate,Dimethyl Carbonate,C₃H₆O₃,draw,COC(=O)OC,False,,high,True,,ok,rdkit,6
+susy:dimethyl_one_three_dioxane,"4,4-Dimethyl-1,3-Dioxane",C₆H₁₂O₂,draw,CC1(C)CCOCO1,False,,high,True,,ok,rdkit,8
+susy:dimethyl_sulfide,Dimethyl Sulfide (DMS),C₂H₆S,draw,CSC,False,dimethyl_sulfide,high,True,,ok,og,3
+susy:dimethyl_sulfoxide,Dimethyl Sulfoxide (DMSO),C₂H₆SO,draw,CS(C)=O,False,dimethyl_sulfoxide,high,True,,ok,og,4
+susy:dimethyl_terephthalate,Dimethyl Terephthalate,C₁₀H₁₀O₄,draw,COC(=O)c1ccc(cc1)C(=O)OC,False,,high,True,,ok,rdkit,14
+susy:dimethyl_tert_butylphenol,"2,4/5-Dimethyl-6-tert-butylphenol",(CH₃)₂(CH₃)₃C₇H₂OH,draw,Cc1cc(C)cc(c1O)C(C)(C)C,False,,medium,True,"Name is ambiguous (2,4/5-dimethyl); drew 2,4-dimethyl-6-tert-butylphenol",ok,rdkit,13
+susy:dimethylacetamide,Dimethylacetamide,C₄H₉NO,draw,CC(=O)N(C)C,False,,high,True,,ok,rdkit,6
+gregtech:dimethylamine,Dimethylamine,C₂H₇N,draw,CNC,False,,high,True,,ok,rdkit,3
+susy:dimethylaniline,Dimethylaniline,C₈H₁₁N,draw,CN(C)c1ccccc1,False,,high,True,"N,N-dimethylaniline",ok,rdkit,9
+gregtech:dimethylbenzene,Dimethylbenzene,C₆H₄(CH₃)₂,draw,Cc1ccc(C)cc1,False,dimethylbenzene,medium,True,"Xylene (isomer unspecified in SuSy); smiles is p-xylene, prefer the original drawing",ok,og,8
+gregtech:dimethyldichlorosilane,Dimethyldichlorosilane,Si(CH₃)₂Cl₂,draw,C[Si](C)(Cl)Cl,False,dimethyldichlorosilane,high,True,,ok,og,5
+susy:dimethylformamide,Dimethylformamide,(CH₃)₂NCH,draw,CN(C)C=O,False,dimethylformamide,high,False,SuSy formula string (CH3)2NCH omits the O; real DMF is C3H7NO,ok,og,5
+gregtech:dimethylhydrazine,"1,1-Dimethylhydrazine",C₂H₈N₂,draw,CN(C)N,False,dimethylhydrazine,high,True,,ok,rdkit (og mismatch: dimethylhydrazine),4
+susy:dinonylnaphthalene,Dinonylnaphthalene,C₂₈H₄₄,draw,CCCCCCCCCc1ccc2cc(CCCCCCCCC)ccc2c1,False,,medium,True,"Industrial product is a mixture of branched isomers; drew 2,6-di(n-nonyl)naphthalene as representative",ok,rdkit,28
+susy:dinonylnaphthalene_sulfonic_acid,Dinonylnaphthalene Sulfonic Acid,C₂₈H₄₄SO₃,draw,CCCCCCCCCc1ccc2c(c1)ccc(CCCCCCCCC)c2S(=O)(=O)O,False,,medium,True,"2,6-dinonylnaphthalene-1-sulfonic acid chosen deliberately as representative isomer (nonyls on separate rings, beta positions; C28H44O3S matches). PubChem CID 93829 depicts a 2,3-dinonyl isomer; the real product (SuSy: naphthalene + tripropylene, then sulfonation) is a mixture of isomers with branched nonyls; linear nonyl drawn for readability.",ok,rdkit,32
+susy:dioctylamine,Dioctylamine,C₁₆H₃₅N,draw,CCCCCCCCNCCCCCCCC,False,,high,True,di-n-octylamine,ok,rdkit,17
+gregtech:diphenyl_isophthalate,Diphenyl Isophthalate,C₂₀H₁₄O₄,draw,O=C(Oc1ccccc1)c1cccc(c1)C(=O)Oc1ccccc1,False,diphenyl_isophthalate,high,True,,ok,og,24
+susy:diphenyl_sulfide,Diphenyl Sulfide,C₁₂H₁₀S,draw,c1ccc(Sc2ccccc2)cc1,False,,high,True,,ok,rdkit,13
+susy:diphenyl_sulfone,Diphenyl Sulfone,(C₆H₅)₂SO₂,draw,O=S(=O)(c1ccccc1)c1ccccc1,False,,high,True,,ok,rdkit,15
+susy:diphenyl_sulfoxide,Diphenyl Sulfoxide,C₁₂H₁₀OS,draw,O=S(c1ccccc1)c1ccccc1,False,,high,True,,ok,rdkit,14
+susy:diphenylphosphinoacetic_acid,Diphenylphosphinoacetic Acid,C₁₄H₁₃O₂P,draw,OC(=O)CP(c1ccccc1)c1ccccc1,False,,high,True,Parsed atoms list shows P4 (parse artifact); formula string C14H13O2P matches,ok,rdkit,17
+susy:disproportionated_abietic_acid,Disproportionated Abietic Acid,C₂₀H₃₀O₂,draw,CC(C)c1ccc2c(c1)CC[C@H]1[C@](C)(C(=O)O)CCC[C@]21C,False,,medium,False,"Pd/C disproportionation of abietic acid gives mainly dehydroabietic acid (C20H28O2, drawn, stereo from PubChem CID 94391) plus dihydro/tetrahydroabietic acids; SuSy C20H30O2 is the mixture average (= abietic acid formula). Used in SuSy as rosin-soap emulsifier.",ok,rdkit,22
+gregtech:dissolved_calcium_acetate,Dissolved Calcium Acetate,CaC₄O₄H₆(H₂O),draw,[Ca+2].CC(=O)[O-].CC(=O)[O-].O,False,,medium,True,"Drawn as calcium acetate plus one water, matching SuSy formula CaC4O4H6(H2O) (C4H8CaO5). Distilled to dustCalciumAcetate + water in SuSy.",ok,rdkit,10
+susy:divinylbenzene,Divinylbenzene,C₁₀H₁₀,draw,C=Cc1cccc(C=C)c1,False,,medium,True,"Commercial DVB (from diethylbenzene dehydrogenation, as in SuSy) is ~2:1 meta:para (Wikipedia); 1,3-divinylbenzene (major isomer) drawn instead of para.",ok,rdkit,10
+susy:dodecylbenzene,Dodecylbenzene,C₁₈H₃₀,draw,CCCCCCCCCCCCc1ccccc1,False,,high,True,n-dodecylbenzene,ok,rdkit,18
+susy:dodecylbenzenesulfonic_acid,Dodecylbenzenesulfonic Acid,C₁₈H₃₀SO₃,draw,CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)O,False,,high,True,"linear, para",ok,rdkit,22
+susy:dodecylphenol,Dodecylphenol,C₁₈H₃₀O,draw,CCCCCCCCCCCCc1ccc(O)cc1,False,,medium,True,"4-dodecylphenol drawn (para, used for calcium phenate detergent). SuSy alkylates phenol with 1-dodecene/HF, so real product is mostly para sec-dodecyl isomers; linear chain drawn for readability.",ok,rdkit,19
+susy:dodecylsulfuric_acid,Dodecylsulfuric Acid,C₁₂H₂₆SO₄,draw,CCCCCCCCCCCCOS(=O)(=O)O,False,,high,True,,ok,rdkit,17
+susy:dried_chloroprene,Dried Chloroprene,C₄H₅Cl,draw,C=CC(Cl)=C,False,chloroprene,high,True,"2-chlorobuta-1,3-diene, same compound as chloroprene",ok,og,5
+susy:durene,Durene,C₁₀H₁₄,draw,Cc1cc(C)c(C)cc1C,False,durene,high,True,"1,2,4,5-tetramethylbenzene",ok,og,10
+gregtech:epichlorohydrin,Epichlorohydrin,C₃H₅ClO,draw,ClCC1CO1,False,epichlorohydrin,high,True,,ok,og,5
+gregtech:epoxy,Epoxy Resin,C₂₁H₂₅ClO₅,draw,[*]Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(O)C[*],True,,medium,False,Standard BPA-epichlorohydrin resin repeat unit -[O-C6H4-C(CH3)2-C6H4-O-CH2-CH(OH)-CH2]n- (C18H20O3). SuSy/GTCEu C21H25ClO5 is idealized (BPA + 2 epichlorohydrin - HCl + O); SuSy recipe: BPA + epichlorohydrin + NaOH + curing agent.,ok,rdkit,23
+susy:epoxycyclohexane_carboxylate,"3,4-Epoxycyclohexylmethyl-3',4'-Epoxycyclohexane Carboxylate (ECC)",C₁₄H₂₀O₄,draw,O=C(OCC1CCC2OC2C1)C1CCC2OC2C1,False,,high,True,ECC cycloaliphatic epoxide,ok,rdkit,18
+gregtech:ethane,Ethane,C₂H₆,draw,CC,False,ethane,high,True,,ok,og,2
+gregtech:ethanol,Ethanol,C₂H₆O,draw,CCO,False,ethanol,high,True,,ok,og,3
+susy:ethanolamine,Ethanolamine,C₂H₇NO,draw,NCCO,False,,high,True,2-aminoethanol,ok,rdkit,4
+gregtech:ethenone,Ethenone,C₂H₂O,draw,C=C=O,False,,high,True,ketene,ok,rdkit,3
+susy:ethyl_acetate,Ethyl Acetate,C₄H₈O₂,draw,CCOC(C)=O,False,,high,True,,ok,rdkit,6
+susy:ethyl_lactate,Ethyl Lactate,C₅H₁₀O₃,draw,CCOC(=O)C(C)O,False,,high,True,stereo omitted,ok,rdkit,8
+gregtech:ethyl_tertbutyl_ether,Ethyl Tert-Butyl Ether,C₆H₁₄O,draw,CCOC(C)(C)C,False,ethyl_tertbutyl_ether,high,True,,ok,og,7
+susy:ethylamine,Ethylamine,C₂H₇N,draw,CCN,False,,high,True,,ok,rdkit,3
+gregtech:ethylbenzene,Ethylbenzene,C₈H₁₀,draw,CCc1ccccc1,False,ethylbenzene,high,True,,ok,og,8
+gregtech:ethylene,Ethylene,C₂H₄,draw,C=C,False,ethylene,high,True,,ok,og,2
+susy:ethylene_carbonate,Ethylene Carbonate,C₃H₄O₃,draw,O=C1OCCO1,False,,high,True,,ok,rdkit,6
+susy:ethylene_glycol,Ethylene Glycol,C₂H₆O₂,draw,OCCO,False,ethylene_glycol,high,True,,ok,og,4
+susy:ethylene_oxide,Ethylene Oxide,C₂H₄O,draw,C1CO1,False,ethylene_oxide,high,True,,ok,og,3
+susy:ethylene_propylene_copolymer,Ethylene Propylene Copolymer,[(C₂H₄)(C₃H₆)]n,draw,[*]CCC(C)C[*],True,,medium,True,"One ethylene + one propylene unit (EPM) per SuSy formula [(C2H4)(C3H6)]n; real ratio varies, random sequence.",ok,rdkit,7
+susy:ethylene_vinyl_acetate,Ethylene-Vinyl Acetate (EVA),[C₂H₄]n[C₄H₆O₂]n,draw,[*]CCCC(OC(C)=O)[*],True,,medium,True,One ethylene + one vinyl acetate unit per SuSy formula; real EVA has variable VA content.,ok,rdkit,10
+susy:ethylenediamine,Ethylenediamine,C₂H₈N₂,draw,NCCN,False,ethylenediamine,high,True,,ok,og,4
+susy:ethylenediaminetetraacetic_acid,Ethylenediaminetetraacetic Acid,(H₄EDTA),draw,OC(=O)CN(CC(O)=O)CCN(CC(O)=O)CC(O)=O,False,,high,True,,ok,rdkit,20
+susy:ethylenimine,Ethylenimine,C₂H₅N,draw,C1CN1,False,,high,True,aziridine,ok,rdkit,3
+susy:ethyltoluene,Ethyltoluene,C₉H₁₂,draw,CCc1ccc(C)cc1,False,,medium,True,"SuSy makes it from toluene + ethylene over modified ZSM-5, the shape-selective para-ethyltoluene process (>90% para); 4-ethyltoluene drawn. Used for vinylbenzyl chloride.",ok,rdkit,9
+susy:expanded_polytetrafluoroethylene,Expanded Polytetrafluoroethylene (ePTFE),[C₂F₄]n,draw,[*]C(F)(F)C(F)(F)[*],True,polytetrafluoroethylene,high,True,same repeat unit as PTFE,ok,og,8
+susy:ferrocene,Ferrocene,Fe(C₅H₅)₂,draw,[Fe+2].[cH-]1cccc1.[cH-]1cccc1,False,ferrocene,high,True,,ok,rdkit (og mismatch: ferrocene),11
+susy:flame_retardant_epoxy,Flame Retardant Epoxy,C₂₁H₂₁Br₄ClO₅,draw,[*]Oc1c(Br)cc(cc1Br)C(C)(C)c1cc(Br)c(c(Br)c1)OCC(O)C[*],True,,medium,False,"SuSy makes it from tetrabromobisphenol A + epichlorohydrin + NaOH + curing mixture; drawn as TBBPA analog of the epoxy repeat unit (C18H16Br4O3), consistent with Epoxy Resin. SuSy C21H21Br4ClO5 = Epoxy idealized formula with 4 H -> Br.",ok,rdkit,27
+susy:fluorobenzene,Fluorobenzene,C₆H₅F,draw,Fc1ccccc1,False,fluorobenzene,high,True,,ok,og,7
+susy:fluoroform,Fluoroform,CHF₃,draw,FC(F)F,False,,high,True,,ok,rdkit,4
+susy:fluoromethane,Fluoromethane,CH₃F,draw,CF,False,,high,True,,ok,rdkit,2
+susy:formaldehyde,Formaldehyde,CH₂O,draw,C=O,False,formaldehyde,high,True,,ok,og,2
+susy:formic_acid,Formic Acid,CH₂O₂,draw,OC=O,False,formic_acid,high,True,,ok,og,3
+susy:four_aminophenol,4-Aminophenol,C₆H₇NO,draw,Nc1ccc(O)cc1,False,,high,True,og aminophenol may be a different isomer; not matched,ok,rdkit,8
+susy:four_chloronitrobenzene,4-Chloronitrobenzene,C₆H₄ClNO₂,draw,Clc1ccc(cc1)[N+](=O)[O-],False,,high,True,og nitrochlorobenzene is isomer-unspecified; not matched,ok,rdkit,10
+susy:four_four_difluorobenzophenone,"4,4'-Difluorobenzophenone",(FC₆H₄)₂CO,draw,O=C(c1ccc(F)cc1)c1ccc(F)cc1,False,44_difluorobenzophenone,high,True,,ok,og,16
+susy:four_four_oxydianiline,"4,4-Oxydianiline",C₁₂H₁₂N₂O,draw,Nc1ccc(Oc2ccc(N)cc2)cc1,False,oxydianiline,high,True,"og oxydianiline inspected: both NH2 para to the ether O on their rings, i.e. 4,4'-oxydianiline; identical.",ok,og,15
+susy:four_methylcyclohexanone,4-Methylcyclohexanone,C₇H₁₂O,draw,CC1CCC(=O)CC1,False,,high,True,,ok,rdkit,8
+susy:four_nitro_n_methyl_phthalimide,N-Methyl-4-Nitrophthalimide,C₉H₆O₄N₂,draw,CN1C(=O)c2ccc(cc2C1=O)[N+](=O)[O-],False,,high,True,,ok,rdkit,15
+susy:four_nitroaniline,4-Nitroaniline,C₆H₆N₂O₂,draw,Nc1ccc(cc1)[N+](=O)[O-],False,,high,True,,ok,rdkit,10
+susy:four_nitrophenol,4-Nitrophenol,C₆H₅NO₃,draw,Oc1ccc(cc1)[N+](=O)[O-],False,,high,True,,ok,rdkit,10
+susy:four_nonylphenoxyacetic_acid,4-Nonylphenoxyacetic Acid,C₁₇H₂₆O₃,draw,CCCCCCCCCc1ccc(OCC(=O)O)cc1,False,,high,True,Matches PubChem CID 18380 (linear nonyl). SuSy nonylphenol from tripropylene is branched in reality.,ok,rdkit,20
+susy:four_tert_octylphenol,4-tert-Octylphenol,C₁₄H₂₂O,draw,CC(C)(C)CC(C)(C)c1ccc(O)cc1,False,,high,True,,ok,rdkit,15
+susy:furfural,Furfural,C₅H₄O₂,draw,O=Cc1ccco1,False,,high,True,,ok,rdkit,7
+susy:gallic_acid,Gallic Acid,C₆H₂(OH)₃CO₂H,draw,OC(=O)c1cc(O)c(O)c(O)c1,False,,high,True,,ok,rdkit,12
+susy:gamma_butyrolactone,gamma-Butyrolactone,C₄H₆O₂,draw,O=C1CCCO1,False,,high,True,,ok,rdkit,6
+gregtech:glycerol,Glycerol,C₃H₈O₃,draw,OCC(O)CO,False,glycerol,high,True,,ok,og,6
+gregtech:glyceryl_trinitrate,Glyceryl Trinitrate,C₃H₅N₃O₉,draw,[O-][N+](=O)OCC(CO[N+]([O-])=O)O[N+]([O-])=O,False,glyceryl_trinitrate,high,True,,ok,og,15
+susy:glycidol,Glycidol,C₃H₆O₂,draw,OCC1CO1,False,,high,True,,ok,rdkit,5
+gregtech:gtfo_acetaldehyde,Acetaldehyde,C₂H₄O,draw,CC=O,False,,high,True,,ok,rdkit,3
+gregtech:gtfo_acetic_anhydride,Acetic Anhydride,C₄H₆O₃,draw,CC(=O)OC(C)=O,False,acetic_anhydride,high,True,,ok,og,7
+gregtech:gtfo_aniline,Aniline,C₆H₅NH₂,draw,Nc1ccccc1,False,aniline,high,True,,ok,og,7
+gregtech:gtfo_citric_acid,Citric Acid,HOC(CH₂CO₂H)₂,draw,OC(=O)CC(O)(CC(=O)O)C(=O)O,False,,high,False,SuSy formula HOC(CH2CO2H)2 omits the central CO2H; real citric acid C6H8O7 drawn.,ok,rdkit,13
+gregtech:gtfo_glyoxal,Glyoxal,C₂H₂O₂,draw,O=CC=O,False,,high,True,,ok,rdkit,4
+gregtech:gtfo_glyoxylic_acid,Glyoxylic Acid,C₂H₂O₃,draw,OC(=O)C=O,False,,high,True,,ok,rdkit,5
+gregtech:gtfo_guaiacol,Guaiacol,C₇H₈O₂,draw,COc1ccccc1O,False,,high,True,,ok,rdkit,9
+gregtech:gtfo_hydrogen_cyanide,Hydrogen Cyanide,HCN,draw,C#N,False,,high,True,,ok,rdkit,2
+gregtech:gtfo_isopropyl_chloride,Isopropyl Chloride,(CH₃)₂CHCl,draw,CC(C)Cl,False,,high,True,,ok,rdkit,4
+gregtech:gtfo_nitrophenols,Nitrophenols,(C₆H₅NO₃)(C₆H₅NO₃),draw,Oc1ccccc1[N+](=O)[O-].Oc1ccc(cc1)[N+](=O)[O-],False,,medium,True,Phenol nitration product = 2-nitrophenol + 4-nitrophenol; SuSy formula (C6H5NO3)(C6H5NO3) drawn as the two isomers side by side (C12H10N2O6).,ok,rdkit,20
+gregtech:gtfo_sodium_stearate,Sodium Stearate (Soap),C₁₇H₃₅COONa,draw,[Na+].CCCCCCCCCCCCCCCCCC(=O)[O-],False,,high,True,,ok,rdkit,21
+gregtech:gtfo_stearin,Liquid Fat (Stearin),C₅₇H₁₁₀O₆,draw,CCCCCCCCCCCCCCCCCC(=O)OCC(OC(=O)CCCCCCCCCCCCCCCCC)COC(=O)CCCCCCCCCCCCCCCCC,False,,high,True,Tristearin C57H110O6 matches SuSy,ok,rdkit,63
+gregtech:gtfo_x_phenothiazine_ii_propyl_chloride,10-Phenothiazine-2-propyl chloride,C₁₅H₁₄NSCl,draw,CC(Cl)CN1c2ccccc2Sc2ccccc12,False,,high,True,"10-(2-chloropropyl)phenothiazine: SuSy makes it from phenothiazine + isopropyl (2-propyl) chloride and reacts it with dimethylamine to give promethazine (10-[2-(dimethylamino)propyl]phenothiazine), so Cl is on C2 of the propyl, not C3 (the 3-chloropropyl isomer would give promazine).",ok,rdkit,18
+susy:guanidinium_chloride,Guanidinium Chloride,CH₆ClN₃,draw,NC(N)=[NH2+].[Cl-],False,,high,True,,ok,rdkit,5
+susy:guanidinium_nitrate,Guanidinium Nitrate,CH₆N₄O₃,draw,NC(N)=[NH2+].[O-][N+](=O)[O-],False,,high,True,,ok,rdkit,8
+susy:hexafluorobutadiene,Hexafluorobutadiene,C₄F₆,draw,FC(F)=C(F)C(F)=C(F)F,False,hexafluorobutadiene,high,True,"Hexafluoro-1,3-butadiene",ok,og,10
+susy:hexafluoroisopropanol,Hexafluoroisopropanol,(CF₃)₂CHOH,draw,OC(C(F)(F)F)C(F)(F)F,False,,high,True,,ok,rdkit,10
+susy:hexafluoroisopropyl_methacrylate,Hexafluoroisopropyl Methacrylate,CH₂C(CH₃)CO₂CH(CF₃)₂,draw,C=C(C)C(=O)OC(C(F)(F)F)C(F)(F)F,False,,high,True,,ok,rdkit,15
+susy:hexamethoxymethylmelamine,Hexamethoxymethylmelamine,C₁₅H₃₀N₆O₆,draw,COCN(COC)c1nc(N(COC)COC)nc(N(COC)COC)n1,False,,high,True,,ok,rdkit,27
+susy:hexamethyldisilazane,Hexamethyldisilazane,C₆H₁₉NSi₂,draw,C[Si](C)(C)N[Si](C)(C)C,False,,high,True,,ok,rdkit,9
+susy:hexamethylenetetramine,Hexamethylenetetramine (HMTA),C₆H₁₂N₄,draw,C1N2CN3CN1CN(C2)C3,False,,high,True,,ok,rdkit,10
+susy:hexane,Hexane,C₆H₁₄,draw,CCCCCC,False,,high,True,,ok,rdkit,6
+susy:hot_compressed_chlorodifluoromethane,Hot Compressed Chlorodifluoromethane (R-22),CHClF₂,draw,FC(F)Cl,False,,high,True,Process-state variant of R-22,ok,rdkit,4
+susy:hot_compressed_propane,Hot Compressed Propane,C₃H₈,draw,CCC,False,propane,high,True,Process-state variant of propane,ok,og,3
+susy:hot_compressed_tetrafluoroethane,Hot Compressed Tetrafluoroethane (R-134a),C₂H₂F₄,draw,FCC(F)(F)F,False,,high,True,"1,1,1,2-Tetrafluoroethane (R-134a); process-state variant",ok,rdkit,6
+susy:hot_hp_benzene,Hot High-Pressure Benzene,C₆H₆,draw,c1ccccc1,False,benzene,high,True,Process-state variant of benzene,ok,og,6
+susy:hot_hp_methane,Hot High-Pressure Methane,CH₄,draw,C,False,methane,high,True,Process-state variant of methane,ok,rdkit (og mismatch: methane),1
+susy:hot_hp_propene,Hot High-Pressure Propene,C₃H₆,draw,C=CC,False,propene,high,True,Process-state variant of propene,ok,og,3
+susy:hp_benzene,High-Pressure Benzene,C₆H₆,draw,c1ccccc1,False,benzene,high,True,Process-state variant of benzene,ok,og,6
+susy:hp_methane,High-Pressure Methane,CH₄,draw,C,False,methane,high,True,Process-state variant of methane,ok,rdkit (og mismatch: methane),1
+susy:hp_propene,High-Pressure Propene,C₃H₆,draw,C=CC,False,propene,high,True,Process-state variant of propene,ok,og,3
+susy:hydrogen_dodecyl_sulfate,Hydrogen Dodecyl Sulfate,C₁₂H₂₆SO₄,draw,CCCCCCCCCCCCOS(=O)(=O)O,False,,high,True,,ok,rdkit,17
+susy:hydrogenated_styrene_butadiene_rubber,Hydrogenated Styrene-Butadiene Rubber,(C₄H₈)₃C₈H₈,draw,[*]CC(c1ccccc1)CCCCCCCCCCCC[*],True,,medium,True,"One styrene + three hydrogenated 1,4-butadiene (-CH2CH2CH2CH2-) units per SuSy (C4H8)3C8H8; real material is random/block with some 1,2 (ethyl-branched) units.",ok,rdkit,22
+susy:hydrogenated_styrene_isoprene_rubber,Hydrogenated Styrene-Isoprene Rubber,(C₅H₁₀)₃(C₈H₈),draw,[*]CC(c1ccccc1)CC(C)CCCC(C)CCCC(C)CC[*],True,,medium,True,"One styrene + three hydrogenated 1,4-isoprene (-CH2CH(CH3)CH2CH2-) units per SuSy (C5H10)3(C8H8); real material is a block copolymer.",ok,rdkit,25
+susy:hydroquinone,Hydroquinone,C₆H₆O₂,draw,Oc1ccc(O)cc1,False,hydroquinone,high,True,,ok,og,8
+susy:hydroxypropyl_methacrylate,2-Hydroxypropyl Methacrylate,CH₂C(CH₃)CO₂CH₂CH(OH)CH₃,draw,C=C(C)C(=O)OCC(C)O,False,,high,True,,ok,rdkit,10
+susy:hydrozincite,Hydrozincite,Zn₅(CO₃)₂(OH)₆,skip,,False,,high,True,Zn5(CO3)2(OH)6.,skip,,
+susy:iridium_acetylacetonate,Iridium Acetylacetonate,Ir(acac)₃,draw,[Ir+3].CC([O-])=CC(C)=O.CC([O-])=CC(C)=O.CC([O-])=CC(C)=O,False,,medium,True,"Ir(acac)3 is a neutral octahedral tris-chelate; the chelate SMILES (dative O->Ir) lays out unreadably in 2D (tested), so Ir3+ + three acac- enolates drawn, consistent with Ni(acac)2 elsewhere.",ok,rdkit,22
+susy:iron_oxalate_dihydrate,Iron Oxalate Dihydrate,FeC₂O₄*(H₂O)₂,draw,[Fe+2].[O-]C(=O)C(=O)[O-].O.O,False,,medium,True,"Iron(II) oxalate dihydrate (humboldtine composition, made from Fe + oxalate leach in SuSy germanium chain); solid is a coordination polymer, drawn ionic like ammonium oxalate.",ok,rdkit,9
+susy:isoamyl_alcohol,Isoamyl Alcohol,(CH₃)₂CHCH₂CH₂OH,draw,CC(C)CCO,False,,high,True,3-Methylbutan-1-ol,ok,rdkit,6
+susy:isobutane,Isobutane,C₄H₁₀,draw,CC(C)C,False,,high,True,,ok,rdkit,4
+susy:isobutyl_alcohol,Isobutyl Alcohol,(CH₃)₂CHCH₂OH,draw,CC(C)CO,False,,high,True,,ok,rdkit,5
+susy:isobutylene,Isobutylene,C₄H₈,draw,C=C(C)C,False,,high,True,,ok,rdkit,4
+susy:isobutyraldehyde,Isobutyraldehyde,C₄H₈O,draw,CC(C)C=O,False,,high,True,,ok,rdkit,5
+susy:isodecanal,Isodecanal,C₁₀H₂₀O,draw,CC(C)CCCCCCC=O,False,,medium,True,"PubChem ""isodecanal"" (CID 14862) = 8-methylnonanal, drawn. SuSy makes it by hydroformylation of tripropylene, so the real product is a mixture of branched (mostly trimethylheptanal) C10 aldehydes.",ok,rdkit,11
+susy:isodecanol,Isodecanol,C₁₀H₂₂O,draw,CC(C)CCCCCCCO,False,,low,True,Industrial isodecanol is a mixture of branched C10 alcohols; 8-methylnonan-1-ol drawn as representative isomer,ok,rdkit,11
+susy:isooctane,iso-Octane,(CH₃)₃CCH₂CH(CH₃)₂,draw,CC(C)CC(C)(C)C,False,,high,True,"2,2,4-Trimethylpentane",ok,rdkit,8
+susy:isophthalic_acid,Isophthalic Acid,C₈H₆O₄,draw,OC(=O)c1cccc(c1)C(O)=O,False,,high,True,,ok,rdkit,12
+susy:isophthaloyl_chloride,Isophthaloyl Chloride,C₈H₄Cl₂O₂,draw,ClC(=O)c1cccc(c1)C(Cl)=O,False,,high,True,,ok,rdkit,12
+gregtech:isoprene,Isoprene,C₅H₈,draw,C=C(C)C=C,False,isoprene,high,True,,ok,og,5
+susy:isopropenyl_acetate,Isopropenyl Acetate,C₅H₈O₂,draw,CC(=O)OC(C)=C,False,,high,True,,ok,rdkit,7
+susy:isopropyl_alcohol,Isopropyl Alcohol,(CH₃)₂CHOH,draw,CC(C)O,False,,high,True,,ok,rdkit,4
+susy:isopropyl_thiol,Isopropyl Thiol,(CH₃)₂CHSH,draw,CC(C)S,False,,high,True,Propane-2-thiol,ok,rdkit,4
+susy:isopropylamine,Isopropylamine,C₃H₉N,draw,CC(C)N,False,,high,True,,ok,rdkit,4
+susy:kapton_e,Kapton E,[C₂₂H₁₀N₂O₅]n,draw,[*]N1C(=O)c2cc3C(=O)N(C(=O)c3cc2C1=O)c1ccc(Oc2ccc([*])cc2)cc1,True,,high,True,Same PMDA-ODA repeat unit as Kapton K in SuSy,ok,rdkit,31
+susy:kapton_k,Kapton K,[C₂₂H₁₀N₂O₅]n,draw,[*]N1C(=O)c2cc3C(=O)N(C(=O)c3cc2C1=O)c1ccc(Oc2ccc([*])cc2)cc1,True,kapton_k,high,True,PMDA-ODA polyimide repeat unit,ok,og,31
+susy:kevlar,Kevlar,[COC₆H₄CONHC₆H₄NH]n,draw,[*]C(=O)c1ccc(cc1)C(=O)Nc1ccc(cc1)N[*],True,,high,True,poly(p-phenylene terephthalamide),ok,rdkit,20
+susy:lactic_acid,Lactic Acid,C₃H₆O₃,draw,CC(O)C(=O)O,False,,high,True,,ok,rdkit,6
+susy:lauric_acid,Lauric Acid,C₁₂H₂₄O₂,draw,CCCCCCCCCCCC(=O)O,False,,high,True,,ok,rdkit,14
+susy:limonene,Limonene,C₁₀H₁₆,draw,CC1=CCC(CC1)C(C)=C,False,,high,True,stereo omitted,ok,rdkit,10
+susy:linoleic_acid,Linoleic Acid,C₁₈H₃₂O₂,draw,CCCCC/C=C\C/C=C\CCCCCCCC(=O)O,False,,high,True,"(9Z,12Z)",ok,rdkit,20
+susy:liquid_methane,Liquid Methane,CH₄,draw,C,False,methane,high,True,Liquid form of methane,ok,rdkit (og mismatch: methane),1
+susy:lithium_dioctylcopper,Lithium Dioctylcopper (Gilman Reagent),C₁₆H₃₄CuLi,draw,[Li+].CCCCCCCC[Cu-]CCCCCCCC,False,,medium,True,"Gilman cuprate drawn as ion pair, n-octyl",ok,rdkit,18
+susy:loaded_carbon,Loaded Carbon,(Na[Au(CN)₂])C,skip,,False,,high,False,"Gold cyanide complex adsorbed on activated carbon; mixture/adsorbate, no single structure",skip,,
+susy:maleic_anhydride,Maleic Anhydride,C₄H₂O₃,draw,O=C1C=CC(=O)O1,False,maleic_anhydride,high,True,,ok,og,7
+susy:melamine,Melamine,C₃H₆N₆,draw,Nc1nc(N)nc(N)n1,False,,high,True,,ok,rdkit,9
+susy:mercaptobenzothiazole,Mercaptobenzothiazole,C₇H₅NS₂,draw,Sc1nc2ccccc2s1,False,,high,True,2-mercaptobenzothiazole (thiol tautomer),ok,rdkit,10
+susy:meta_chlorobenzoyl_chloride,m-Chlorobenzoyl Chloride,C₇H₄OCl₂,draw,O=C(Cl)c1cccc(Cl)c1,False,,high,True,,ok,rdkit,10
+susy:meta_chloroperoxybenzoic_acid,m-Chloroperoxybenzoic Acid,C₇H₅ClO₃,draw,OOC(=O)c1cccc(Cl)c1,False,,high,True,,ok,rdkit,11
+susy:meta_cresol,m-Cresol,C₇H₈O,draw,Cc1cccc(O)c1,False,,high,True,,ok,rdkit,8
+susy:meta_diisopropylbenzene,m-Diisopropylbenzene,C₁₂H₁₈,draw,CC(C)c1cccc(c1)C(C)C,False,,high,True,,ok,rdkit,12
+susy:meta_phenylenediamine,m-Phenylenediamine,C₆H₄(NH₂)₂,draw,Nc1cccc(N)c1,False,,high,True,,ok,rdkit,8
+susy:meta_xylene,m-Xylene,C₈H₁₀,draw,Cc1cccc(C)c1,False,,high,True,,ok,rdkit,8
+susy:metallized_bopet,Metallized BOPET,C₁₀H₆O₄Au,skip,,False,,high,False,Gold-metallized PET film; composite without a single defined structure,skip,,
+susy:methacrylamide_sulfate,Methacrylamide Sulfate,C₄H₉NO₅S,draw,CC(=C)C(=O)[NH3+].OS(=O)(=O)[O-],False,,medium,True,Methacrylamide hydrogen sulfate salt (O-protonated amide may also be drawn),ok,rdkit,11
+susy:methacrylic_acid,Methacrylic Acid,C₄H₆O₂,draw,CC(=C)C(=O)O,False,,high,True,,ok,rdkit,6
+susy:methacryloyl_chloride,Methacryloyl Chloride,CH₂C(CH₃)COCl,draw,CC(=C)C(Cl)=O,False,,high,True,,ok,rdkit,6
+gregtech:methane,Methane,CH₄,draw,C,False,methane,high,True,,ok,rdkit (og mismatch: methane),1
+susy:methanesulfonic_acid,Methanesulfonic Acid,CH₄O₃S,draw,CS(=O)(=O)O,False,,high,True,,ok,rdkit,5
+gregtech:methanol,Methanol,CH₄O,draw,CO,False,methanol,high,True,,ok,og,2
+susy:methoxyperfluorobutane,Methoxyperfluorobutane,C₄F₉OCH₃,draw,COC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,,medium,True,n-isomer (HFE-7100 also contains isobutyl isomer),ok,rdkit,15
+gregtech:methyl_acetate,Methyl Acetate,C₃H₆O₂,draw,COC(C)=O,False,methyl_acetate,high,True,,ok,og,5
+susy:methyl_carbitol,Methyl Carbitol,C₅H₁₂O₃,draw,COCCOCCO,False,,high,True,Diethylene glycol monomethyl ether,ok,rdkit,8
+susy:methyl_diethylphosphinate,Methyl Diethylphosphinate,C₅H₁₃O₂P,draw,CCP(=O)(CC)OC,False,,high,True,SuSy atom parse shows P4 but formula C5H13O2P matches,ok,rdkit,8
+susy:methyl_isobutyl_carbinol,Methyl Isobutyl Carbinol (MIBC),C₆H₁₄O,draw,CC(O)CC(C)C,False,,high,True,4-methyl-2-pentanol,ok,rdkit,7
+susy:methyl_isobutyl_ketone,Methyl Isobutyl Ketone (MIBK),C₆H₁₂O,draw,CC(=O)CC(C)C,False,,high,True,4-methyl-2-pentanone,ok,rdkit,7
+susy:methyl_methacrylate,Methyl Methacrylate,C₅H₈O₂,draw,COC(=O)C(C)=C,False,methyl_methacrylate,high,True,,ok,og,7
+susy:methyl_para_toluate,Methyl p-Toluate,C₉H₁₀O₂,draw,COC(=O)c1ccc(C)cc1,False,,high,True,,ok,rdkit,11
+susy:methyl_tert_butyl_ether,Methyl tert-Butyl Ether (MTBE),C₅H₁₂O,draw,COC(C)(C)C,False,,high,True,,ok,rdkit,6
+susy:methyl_vinyl_ether,Methyl Vinyl Ether,C₃H₆O,draw,COC=C,False,,high,True,,ok,rdkit,4
+susy:methylamine,Methylamine,CH₃NH₂,draw,CN,False,methylamine,high,True,,ok,og,2
+susy:methylbutenol,Methylbutenol,C₅H₁₀O,draw,CC(C)(O)C=C,False,,high,True,2-methyl-3-buten-2-ol,ok,rdkit,6
+susy:methylbutynol,Methylbutynol,C₅H₈O,draw,CC(C)(O)C#C,False,,high,True,2-methyl-3-butyn-2-ol,ok,rdkit,6
+susy:methylcyclopentadiene,Methylcyclopentadiene,C₅H₄CH₃,draw,CC1=CC=CC1,False,,high,True,5-/1-/2-methyl isomers interconvert; 1-methyl drawn,ok,rdkit,6
+susy:methylcyclopentadienylmanganese_tricarbonyl,Methylcyclopentadienylmanganese Tricarbonyl,(C₅H₄CH₃)Mn(CO)₃,draw,C[C-]1C=CC=C1.[Mn+].[C-]#[O+].[C-]#[O+].[C-]#[O+],False,,medium,True,Half-sandwich complex drawn as ionic approximation,ok,rdkit,13
+susy:methyldichlorophosphine,Methyl Dichlorophosphine,CH₃Cl₂P,draw,CP(Cl)Cl,False,,high,True,SuSy atom parse shows P4 but formula CH3Cl2P matches,ok,rdkit,4
+susy:methyldichlorosilane,Methyldichlorosilane,CH₃Cl₂SiH,draw,C[SiH](Cl)Cl,False,,high,True,,ok,rdkit,4
+susy:methylene_diphenyl_diisocyanate,Methylene Diphenyl Diisocyanate,C₁₅H₁₀N₂O₂,draw,O=C=Nc1ccc(Cc2ccc(N=C=O)cc2)cc1,False,,high,True,"4,4-MDI",ok,rdkit,19
+susy:methylenedianiline,Methylenedianiline,C₁₃H₁₄N₂,draw,Nc1ccc(Cc2ccc(N)cc2)cc1,False,,high,True,,ok,rdkit,15
+susy:methylphenyldichlorosilane,Methylphenyldichlorosilane,C₆H₅Si(CH₃)Cl₂,draw,C[Si](Cl)(Cl)c1ccccc1,False,,high,True,,ok,rdkit,10
+susy:methylphosphonyl_dichloride,Methylphosphonyl Dichloride,CH₃Cl₂OP,draw,CP(=O)(Cl)Cl,False,,high,True,SuSy atom parse P4 is an artifact; formula string matches,ok,rdkit,5
+susy:methylphosphonyl_difluoride,Methylphosphonyl Difluoride,CH₃POF₂,draw,CP(=O)(F)F,False,,high,True,SuSy atom parse P4 is an artifact; formula string matches,ok,rdkit,5
+susy:methyltrichlorosilane,Methyltrichlorosilane,CH₃SiCl₃,draw,C[Si](Cl)(Cl)Cl,False,,high,True,,ok,rdkit,5
+susy:methyltrioctylammonium_chloride,Methyltrioctylammonium Chloride,C₂₅H₅₄NCl,draw,CCCCCCCC[N+](C)(CCCCCCCC)CCCCCCCC.[Cl-],False,,high,True,,ok,rdkit,27
+susy:michlers_ketone,Michler's Ketone,[(CH₃)₂NC₆H₄]₂CO,draw,CN(C)c1ccc(cc1)C(=O)c1ccc(cc1)N(C)C,False,,high,True,"4,4-bis(dimethylamino)benzophenone; SuSy formula string gives C17H20N2O, parsed atoms C19 are a parse artifact",ok,rdkit,20
+susy:mono_two_ethylhexyl_phosphoric_acid,Mono(2-ethylhexyl)phosphoric Acid,(C₈H₁₇O)₂PO(OH),draw,CCCCC(CC)COP(=O)(O)O,False,,low,False,Name says mono-ester (C8H19O4P) but SuSy formula is the di-ester D2EHPA (C16H35O4P); drawn per name,ok,rdkit,13
+susy:monomethylhydrazine,Monomethylhydrazine (MMH),CH₆N₂,draw,CNN,False,,high,True,,ok,rdkit,3
+susy:monoxide_rich_syngas,Monoxide Rich Syngas,(H₂)₂(CO),skip,,False,,high,False,"Gas mixture (syngas), no single structure",skip,,
+susy:myristic_acid,Myristic Acid,C₁₄H₂₈O₂,draw,CCCCCCCCCCCCCC(=O)O,False,,high,True,,ok,rdkit,16
+susy:n_acetylsulfanilyl_chloride,N-Acetylsulfanilyl Chloride,C₈H₈ClNO₃S,draw,CC(=O)Nc1ccc(cc1)S(=O)(=O)Cl,False,,high,True,,ok,rdkit,14
+susy:n_acryloxyethyl_n_methyl_perfluorobutanesulfonamide,N-Acryloxyethyl-N-Methylperfluorobutanesulfonamide,C₄F₉SO₂N(CH₃)CH₂CH₂OCOCHCH₂,draw,C=CC(=O)OCCN(C)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,,high,False,Real compound C10H10F9NO4S; SuSy atoms count (C9 H11) inconsistent with its own formula string,ok,rdkit,25
+susy:n_butanol,n-Butanol,C₄H₁₀O,draw,CCCCO,False,n-butanol,high,True,,ok,og,5
+susy:n_butyl_iodide,n-Butyl Iodide,C₄H₉I,draw,CCCCI,False,,high,True,,ok,rdkit,5
+susy:n_decanol,n-Decanol,C₁₀H₂₁OH,draw,CCCCCCCCCCO,False,,high,True,,ok,rdkit,11
+susy:n_dodecanol,n-Dodecanol,C₁₂H₂₅OH,draw,CCCCCCCCCCCCO,False,,high,True,,ok,rdkit,13
+susy:n_hexadecanol,n-Hexadecanol,C₁₆H₃₃OH,draw,CCCCCCCCCCCCCCCCO,False,,high,True,,ok,rdkit,17
+susy:n_hexadecylamine,n-Hexadecylamine,C₁₆H₃₅N,draw,CCCCCCCCCCCCCCCCN,False,,high,True,,ok,rdkit,17
+susy:n_hexadecylammonium_acetate,n-Hexadecylammonium Acetate,C₁₆H₃₉NO₂,draw,CCCCCCCCCCCCCCCC[NH3+].CC([O-])=O,False,,high,False,Real salt is C18H39NO2; SuSy formula C16H39NO2 is wrong,ok,rdkit,21
+susy:n_hexanol,n-Hexanol,C₆H₁₃OH,draw,CCCCCCO,False,,high,True,,ok,rdkit,7
+susy:n_hydroxyethyl_ethylenediamine,N-Hydroxyethyl Ethylenediamine,C₄H₁₂N₂O,draw,NCCNCCO,False,,high,True,,ok,rdkit,7
+susy:n_hydroxyethyl_ethylenediaminetriacetic_acid,N-Hydroxyethyl Ethylenediaminetriacetic Acid,C₁₀H₁₈N₂O₇,draw,OCCN(CCN(CC(=O)O)CC(=O)O)CC(=O)O,False,,high,True,HEDTA,ok,rdkit,19
+susy:n_hydroxyethyl_n_methyl_perfluorobutanesulfonamide,N-Hydroxyethyl-N-Methylperfluorobutanesulfonamide,C₄F₉SO₂N(CH₃)CH₂CH₂OH,draw,OCCN(C)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,,high,True,,ok,rdkit,21
+susy:n_methyl_phthalimide,N-Methylphthalimide,C₉H₇O₂N,draw,CN1C(=O)c2ccccc2C1=O,False,,high,True,,ok,rdkit,12
+susy:n_methyl_two_pyrrolidone,N-methyl-2-pyrrolidone,C₅H₉NO,draw,CN1CCCC1=O,False,,high,True,,ok,rdkit,7
+susy:n_methylethanolamine,N-Methylethanolamine,CH₃NHCH₂CH₂OH,draw,CNCCO,False,,high,True,,ok,rdkit,5
+susy:n_octanol,n-Octanol,C₈H₁₇OH,draw,CCCCCCCCO,False,,high,True,,ok,rdkit,9
+susy:n_octylamine,n-Octylamine,C₈H₁₉N,draw,CCCCCCCCN,False,,high,True,,ok,rdkit,9
+susy:n_pentanol,n-Pentanol,C₅H₁₂O,draw,CCCCCO,False,,high,True,,ok,rdkit,6
+susy:n_phenyl_one_naphthylamine,N-phenyl-1-naphthylamine,C₁₆H₁₃N,draw,c1ccc(cc1)Nc1cccc2ccccc12,False,,high,True,,ok,rdkit,17
+susy:n_propanol,n-Propanol,CH₃CH₂CH₂OH,draw,CCCO,False,,high,True,,ok,rdkit,4
+susy:n_tetradecanol,n-Tetradecanol,C₁₄H₂₉OH,draw,CCCCCCCCCCCCCCO,False,,high,True,,ok,rdkit,15
+susy:n_vinylpyrrolidone,N-Vinylpyrrolidone,C₆H₉NO,draw,C=CN1CCCC1=O,False,,high,True,,ok,rdkit,8
+susy:nafion,Nafion,[(C₂F₄)(C₇HF₁₃O₅S)]n,draw,[*]C(F)(F)C(F)(F)C(F)(F)C([*])(F)OC(F)(F)C(F)(C(F)(F)F)OC(F)(F)C(F)(F)S(=O)(=O)O,True,,medium,True,Idealized repeat unit: TFE unit plus perfluorovinyl ether sulfonic acid side chain; real Nafion has variable ratio,ok,rdkit,34
+susy:nanoparticle_modified_nafion,Nanoparticle-Modified Nafion,[(C₂F₄)(C₇HF₁₃O₅S)]n,skip,,False,,high,False,"Nafion composite with nanoparticles, ill-defined material",skip,,
+gregtech:naphthalene,Naphthalene,C₁₀H₈,draw,c1ccc2ccccc2c1,False,naphthalene,high,True,,ok,og,10
+susy:neoprene,Neoprene,[C₄H₅Cl]n,draw,[*]CC(Cl)=CC[*],True,neoprene,high,True,"Polychloroprene 1,4-repeat",ok,og,7
+susy:nickel_conductive_ink,Nickel Conductive Ink,Ni(C₂H₆O),skip,,False,,high,False,"Conductive ink mixture, not a single compound",skip,,
+susy:nickel_hydrotalcite,Nickel Hydrotalcite,[Ni₃Al(OH)₈]Cl,skip,,False,,high,False,"Layered double hydroxide mineral-like lattice, no discrete molecule",skip,,
+susy:nickel_ii_bisacetylacetonate,Nickel(II) Bis(acetylacetonate),Ni(acac)₂,draw,CC(=O)C=C(C)[O-].CC(=O)C=C(C)[O-].[Ni+2],False,,medium,True,Ni(acac)2 drawn as ion pair,ok,rdkit,15
+susy:nine_octadecanone,9-Octadecanone,C₁₈H₃₆O,draw,CCCCCCCCCC(=O)CCCCCCCC,False,,high,True,,ok,rdkit,19
+gregtech:nitrobenzene,Nitrobenzene,C₆H₅NO₂,draw,[O-][N+](=O)c1ccccc1,False,nitrobenzene,high,True,,ok,og,9
+gregtech:nitrochlorobenzene,2-Nitrochlorobenzene,C₆H₄ClNO₂,draw,[O-][N+](=O)c1ccccc1Cl,False,nitrochlorobenzene,medium,True,og drawing name does not state isomer; check it is ortho,ok,rdkit (og mismatch: nitrochlorobenzene),10
+susy:nitromethane,Nitromethane,CH₃NO₂,draw,C[N+](=O)[O-],False,,high,True,,ok,rdkit,4
+susy:nomex,Nomex,[COC₆H₄CONHC₆H₄NH]n,draw,[*]C(=O)c1cccc(c1)C(=O)Nc1cccc(c1)N[*],True,,high,True,meta-aramid repeat unit; SuSy formula omits meta substitution,ok,rdkit,20
+susy:nonaflic_acid,Nonaflic Acid,C₄F₉SO₃H,draw,OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,,high,True,,ok,rdkit,17
+susy:nonylphenol,Nonylphenol,C₁₅H₂₄O,draw,CCCCCCCCCc1ccc(O)cc1,False,,medium,True,commercial product is a branched isomer mixture; linear 4-n-nonylphenol drawn as representative,ok,rdkit,16
+susy:norbornene,Norbornene,C₇H₁₀,draw,C1=CC2CCC1C2,False,,high,True,,ok,rdkit,7
+susy:novichok,Novichok A-230 Nerve Agent,C₇H₁₆FN₂OP,skip,,False,,high,False,chemical warfare nerve agent (Schedule 1); structure deliberately not provided,skip,,
+susy:octamethylcyclotetrasiloxane,Octamethylcyclotetrasiloxane (OMCTS),C₈H₂₄O₄Si₄,draw,C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1,False,,high,True,,ok,rdkit,16
+gregtech:octane,Octane,C₈H₁₈,draw,CCCCCCCC,False,octane,high,True,,ok,og,8
+susy:octanoyl_chloride,Octanoyl Chloride,C₈H₁₅ClO,draw,CCCCCCCC(=O)Cl,False,,high,True,,ok,rdkit,10
+susy:octyl_hydroxamic_acid,Octyl Hydroxamic Acid,C₈H₁₇O₂N,draw,CCCCCCCC(=O)NO,False,,high,True,,ok,rdkit,11
+susy:oleic_acid,Oleic Acid,C₁₈H₃₄O₂,draw,CCCCCCCC/C=C\CCCCCCCC(=O)O,False,,high,True,,ok,rdkit,20
+susy:oleylamide,Oleylamide,C₁₈H₃₅NO,draw,CCCCCCCC/C=C\CCCCCCCC(N)=O,False,,high,True,,ok,rdkit,20
+susy:one_adamantyl_methacrylate,1-Adamantyl Methacrylate,C₁₄H₂₀O₂,draw,C=C(C)C(=O)OC12CC3CC(CC(C3)C1)C2,False,,high,True,,ok,rdkit,16
+susy:one_bromoadamantane,1-Bromoadamantane,C₁₀H₁₅Br,draw,BrC12CC3CC(CC(C3)C1)C2,False,,high,True,,ok,rdkit,11
+susy:one_bromobutane,1-Bromobutane,C₄H₉Br,draw,CCCCBr,False,,high,True,,ok,rdkit,5
+susy:one_bromohexane,1-Bromohexane,C₆H₁₃Br,draw,CCCCCCBr,False,,high,True,,ok,rdkit,7
+susy:one_bromopropane,1-Bromopropane,C₃H₇Br,draw,CCCBr,False,,high,True,,ok,rdkit,4
+susy:one_butene,1-Butene,C₄H₈,draw,C=CCC,False,,high,True,,ok,rdkit,4
+susy:one_chloro_two_two_difluoroethane,"1-Chloro-1,1-difluoroethane",C₂H₃ClF₂,draw,CC(F)(F)Cl,False,,high,True,,ok,rdkit,5
+susy:one_decene,1-Decene,C₁₀H₂₀,draw,C=CCCCCCCCC,False,,high,True,,ok,rdkit,10
+susy:one_docosene,1-Docosene,C₂₂H₄₄,draw,C=CCCCCCCCCCCCCCCCCCCCC,False,,high,True,,ok,rdkit,22
+susy:one_dodecene,1-Dodecene,C₁₂H₂₄,draw,C=CCCCCCCCCCC,False,,high,True,,ok,rdkit,12
+susy:one_five_naphthalenedisulfonic_acid,"1,5-Naphthalenedisulfonic Acid",C₁₀H₆(SO₂OH)₂,draw,OS(=O)(=O)c1cccc2c1cccc2S(=O)(=O)O,False,,high,True,,ok,rdkit,18
+susy:one_hexadecene,1-Hexadecene,C₁₆H₃₂,draw,C=CCCCCCCCCCCCCCC,False,,high,True,,ok,rdkit,16
+susy:one_hexanethiol,1-Hexanethiol,C₆H₁₄S,draw,CCCCCCS,False,,high,True,,ok,rdkit,7
+susy:one_hexene,1-Hexene,C₆H₁₂,draw,C=CCCCC,False,,high,True,,ok,rdkit,6
+susy:one_hydroxyadamantane,1-Hydroxyadamantane,C₁₀H₁₅OH,draw,OC12CC3CC(CC(C3)C1)C2,False,,high,True,,ok,rdkit,11
+susy:one_icosene,1-Icosene,C₂₀H₄₀,draw,C=CCCCCCCCCCCCCCCCCCC,False,,high,True,,ok,rdkit,20
+susy:one_naphthol,1-Naphthol,C₁₀H₈O,draw,Oc1cccc2ccccc12,False,,high,True,,ok,rdkit,11
+susy:one_naphthol_two_diazonium_chloride,1-Napthol-2-Diazonium Chloride,C₁₀H₇ON₂Cl,draw,[Cl-].N#[N+]c1ccc2ccccc2c1O,False,,high,True,diazonium chloride salt drawn as ion pair,ok,rdkit,14
+susy:one_naphthylamine,1-Naphthylamine,C₁₀H₉N,draw,Nc1cccc2ccccc12,False,,high,True,,ok,rdkit,11
+susy:one_nitronaphthalene,1-Nitronaphthalene,C₁₀H₇NO₂,draw,[O-][N+](=O)c1cccc2ccccc12,False,,high,True,,ok,rdkit,13
+susy:one_octadecene,1-Octadecene,C₁₈H₃₆,draw,C=CCCCCCCCCCCCCCCCC,False,,high,True,,ok,rdkit,18
+susy:one_octene,1-Octene,C₈H₁₆,draw,C=CCCCCCC,False,,high,True,,ok,rdkit,8
+susy:one_one_dichloroethane,"1,1-Dichloroethane",C₂H₄Cl₂,draw,CC(Cl)Cl,False,,high,True,,ok,rdkit,4
+susy:one_one_one_trichloroethane,"1,1,1-Trichloroethane",C₂H₃Cl₃,draw,CC(Cl)(Cl)Cl,False,,high,True,,ok,rdkit,5
+susy:one_one_two_two_tetrachloroethane,"1,1,2,2-Tetrachloroethane (TeCA)",C₂H₂Cl₄,draw,ClC(Cl)C(Cl)Cl,False,,high,True,,ok,rdkit,6
+susy:one_tetracosene,1-Tetracosene,C₂₄H₄₈,draw,C=CCCCCCCCCCCCCCCCCCCCCCC,False,,high,True,,ok,rdkit,24
+susy:one_tetradecene,1-Tetradecene,C₁₄H₂₈,draw,C=CCCCCCCCCCCCC,False,,high,True,,ok,rdkit,14
+susy:one_tetralone,1-Tetralone,C₁₀H₁₀O,draw,O=C1CCCc2ccccc12,False,,high,True,,ok,rdkit,11
+susy:one_three_dinitrobenzene,"1,3-Dinitrobenzene",C₆H₄(NO₂)₂,draw,[O-][N+](=O)c1cccc(c1)[N+]([O-])=O,False,,high,True,,ok,rdkit,12
+susy:one_two_dichlorobenzene,"1,2-Dichlorobenzene",C₆H₄Cl₂,draw,Clc1ccccc1Cl,False,,high,True,,ok,rdkit,8
+susy:one_two_dichloroethane,"1,2-Dichloroethane (EDC)",C₂H₄Cl₂,draw,ClCCCl,False,,high,True,,ok,rdkit,4
+susy:one_two_dichloroethylene,"1,2-Dichloroethylene (1,2-DCE)",C₂H₂Cl₂,draw,ClC=CCl,False,,high,True,,ok,rdkit,4
+susy:ortho_cresol,o-Cresol,C₇H₈O,draw,Cc1ccccc1O,False,,high,True,,ok,rdkit,8
+susy:ortho_nitrotoluene,o-Nitrotoluene,C₇H₇NO₂,draw,Cc1ccccc1[N+](=O)[O-],False,,high,True,,ok,rdkit,10
+susy:ortho_phenylenediamine,o-Phenylenediamine,C₆H₈N₂,draw,Nc1ccccc1N,False,,high,True,,ok,rdkit,8
+susy:ortho_xylene,o-Xylene,C₈H₁₀,draw,Cc1ccccc1C,False,ortho_xylene,high,True,,ok,og,8
+susy:oxalic_acid,Oxalic Acid,H₂C₂O₄,draw,OC(=O)C(=O)O,False,oxalic_acid,high,True,,ok,og,6
+susy:palmitic_acid,Palmitic Acid,C₁₆H₃₂O₂,draw,CCCCCCCCCCCCCCCC(=O)O,False,,high,True,,ok,rdkit,18
+susy:para_aminobenzaldehyde,p-Aminobenzaldehyde,C₇H₇ON,draw,Nc1ccc(C=O)cc1,False,,high,True,,ok,rdkit,9
+susy:para_aminobenzoic_acid,p-Aminobenzoic Acid,C₇H₇NO₂,draw,Nc1ccc(cc1)C(=O)O,False,,high,True,,ok,rdkit,10
+susy:para_aminobenzyl_ethyl_ester,p-Aminobenzyl Ethyl Ester,C₉H₁₁NO₂,draw,CCOC(=O)c1ccc(N)cc1,False,,medium,True,Name is odd; C9H11NO2 matches ethyl 4-aminobenzoate (benzocaine),ok,rdkit,12
+susy:para_azidobenzaldehyde,p-Azidobenzaldehyde,C₇H₅N₃O,draw,[N-]=[N+]=Nc1ccc(C=O)cc1,False,,high,True,,ok,rdkit,11
+susy:para_cresol,p-Cresol,C₇H₈O,draw,Cc1ccc(O)cc1,False,,high,True,,ok,rdkit,8
+susy:para_diazoniobenzyl_ethyl_ester_fluoride,p-Diazoniobenzyl Ethyl Ester Fluoride,C₉H₉N₂O₂F,draw,CCOC(=O)c1ccc(cc1)[N+]#N.[F-],False,,medium,True,Interpreted as 4-(ethoxycarbonyl)benzenediazonium fluoride; formula matches,ok,rdkit,14
+susy:para_diisopropylbenzene,p-Diisopropylbenzene,C₆H₄(C₃H₇)₂,draw,CC(C)c1ccc(cc1)C(C)C,False,,high,True,,ok,rdkit,12
+susy:para_diisopropylbenzene_dihydroperoxide,p-Diisopropylbenzene Dihydroperoxide,C₁₂H₁₈O₄,draw,CC(C)(OO)c1ccc(cc1)C(C)(C)OO,False,,high,True,,ok,rdkit,16
+susy:para_ethylbenzenesulfonic_acid,p-Ethylbenzenesulfonic Acid,C₈H₁₀O₃S,draw,CCc1ccc(cc1)S(=O)(=O)O,False,,high,False,Real acid is C8H10O3S; SuSy C8H12O4S looks like a hydrate/idealized. Not a mixture.,ok,rdkit,12
+susy:para_ethylphenol,p-Ethylphenol,C₈H₉OH,draw,CCc1ccc(O)cc1,False,,high,True,,ok,rdkit,9
+susy:para_fluorobenzoic_acid,p-Fluorobenzoic Acid,C₇H₅FO₂,draw,OC(=O)c1ccc(F)cc1,False,,high,True,,ok,rdkit,10
+susy:para_fluorobenzoic_acid_ethyl_ester,p-Fluorobenzoic Acid Ethyl Ester,C₉H₉FO₂,draw,CCOC(=O)c1ccc(F)cc1,False,,high,True,,ok,rdkit,12
+susy:para_fluorobenzoyl_chloride,p-Fluorobenzoyl Chloride,C₇H₄ClFO,draw,ClC(=O)c1ccc(F)cc1,False,4_fluorobenzoyl_chloride,high,True,,ok,og,10
+susy:para_nitrobenzoic_acid,p-Nitrobenzoic Acid,C₇H₅NO₄,draw,OC(=O)c1ccc(cc1)[N+](=O)[O-],False,,high,True,,ok,rdkit,12
+susy:para_nitrotoluene,p-Nitrotoluene,C₇H₇NO₂,draw,Cc1ccc(cc1)[N+](=O)[O-],False,,high,True,,ok,rdkit,10
+susy:para_phenylenediamine,p-Phenylenediamine,C₆H₈N₂,draw,Nc1ccc(N)cc1,False,,high,True,,ok,rdkit,8
+susy:para_tert_butylaniline,p-tert-Butylaniline,C₁₀H₁₅N,draw,CC(C)(C)c1ccc(N)cc1,False,,high,True,,ok,rdkit,11
+susy:para_tertbutyliodobenzene,p-tert-Butyliodobenzene,C₁₀H₁₃I,draw,CC(C)(C)c1ccc(I)cc1,False,,high,True,,ok,rdkit,11
+susy:para_toluic_acid,p-Toluic Acid,C₈H₈O₂,draw,Cc1ccc(cc1)C(=O)O,False,,high,True,,ok,rdkit,10
+susy:para_vinylphenol,p-Vinylphenol,C₈H₈O,draw,C=Cc1ccc(O)cc1,False,,high,True,,ok,rdkit,9
+susy:para_xylene,p-Xylene,C₈H₁₀,draw,Cc1ccc(C)cc1,False,,high,True,,ok,rdkit,8
+gregtech:paracetamol,Paracetamol,C₈H₉NO₂,draw,CC(=O)Nc1ccc(O)cc1,False,,high,True,,ok,rdkit,11
+susy:pentaerythritol,Pentaerythritol,C₅H₁₂O₄,draw,OCC(CO)(CO)CO,False,,high,True,,ok,rdkit,9
+susy:pentaerythritol_tetranitrate,Pentaerythritol Tetranitrate (PETN),C₅H₈N₄O₁₂,draw,[O-][N+](=O)OCC(CO[N+]([O-])=O)(CO[N+]([O-])=O)CO[N+]([O-])=O,False,,high,True,,ok,rdkit,21
+susy:pentane,Pentane,C₅H₁₂,draw,CCCCC,False,,high,True,,ok,rdkit,5
+susy:pentetic_acid,Pentetic Acid,C₁₄H₂₃N₃O₁₀,draw,OC(=O)CN(CCN(CC(=O)O)CC(=O)O)CCN(CC(=O)O)CC(=O)O,False,diethylenetriaminepentaacetic_acid,high,True,DTPA,ok,og,27
+susy:perfluorooctanoic_acid,Perfluorooctanoic Acid,C₈HF₁₅O₂,draw,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,False,,high,True,,ok,rdkit,25
+gregtech:phenol,Phenol,C₆H₆O,draw,Oc1ccccc1,False,phenol,high,True,,ok,og,7
+susy:phosphomolybdic_acid,Phosphomolybdic Acid,H₃[PMo₁₂O₄₀],skip,,False,,high,True,SuSy formula string H3[PMo12O40] is correct; the parsed atoms P4 is the known parser quirk,skip,,
+gregtech:phthalic_acid,Phthalic Acid,C₆H₄(CO₂H)₂,draw,OC(=O)c1ccccc1C(=O)O,False,phthalic_acid,high,True,,ok,og,12
+susy:phthalic_anhydride,Phthalic Anhydride,C₈H₄O₃,draw,O=C1OC(=O)c2ccccc12,False,phthalic_anhydride,high,True,,ok,og,11
+susy:phthalimide,Phthalimide,C₈H₅O₂N,draw,O=C1NC(=O)c2ccccc12,False,,high,True,,ok,rdkit,11
+susy:picric_acid,Picric Acid (TNP),C₆H₃N₃O₇,draw,Oc1c(cc(cc1[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-],False,,high,True,,ok,rdkit,16
+susy:piperazine,Piperazine,C₄H₁₀N₂,draw,C1CNCCN1,False,,high,True,,ok,rdkit,6
+gregtech:plastic,Polyethylene (PE),[C₂H₄]n,draw,[*]CC[*],True,polyethylene,high,True,Polyethylene,ok,og,4
+susy:polyacrylic_acid,Polyacrylic Acid,[C₃H₄O₂]n,draw,[*]CC([*])C(=O)O,True,,high,True,,ok,rdkit,7
+susy:polyacrylonitrile,Polyacrylonitrile (PAN),[C₃H₃N]n,draw,[*]CC([*])C#N,True,,high,True,,ok,rdkit,6
+gregtech:polybenzimidazole,Polybenzimidazole (PBI),[C₂₀H₁₂N₄]n,draw,[*]c1cccc(c1)-c1nc2cc(ccc2[nH]1)-c1ccc2nc([*])[nH]c2c1,True,polybenzimidazole,high,True,"poly[2,2-(m-phenylene)-5,5-bibenzimidazole]; repeat unit C20H12N4",ok,rdkit (og mismatch: polybenzimidazole),26
+susy:polybutene,Polybutene,[C₄H₈]n,draw,[*]CC([*])CC,True,,medium,True,"Real polybutene is a copolymer of 1-butene, 2-butene and isobutylene (Wikipedia). SuSy makes it from mixed C4 ""butene"" with a BF3/butanol initiator and keeps a separate Polyisobutene material, so poly(1-butene) is shown as the representative unit, not PIB. Formula [C4H8]n matches.",ok,rdkit,6
+gregtech:polycaprolactam,Polycaprolactam (Nylon-6),[C₆H₁₁NO]n,draw,[*]NCCCCCC(=O)[*],True,polycaprolactam,high,True,,ok,og,10
+susy:polycarbonate,Polycarbonate,[C₁₆H₁₄O₃]n,draw,[*]OC(=O)Oc1ccc(cc1)C(C)(C)c1ccc(cc1)[*],True,,high,True,,ok,rdkit,21
+gregtech:polychlorinated_biphenyl,Polychlorinated Biphenyl (PCB),(C₆H₄Cl)₂,draw,Clc1ccc(cc1)-c1ccc(Cl)cc1,False,,medium,True,"Representative congener 4,4'-dichlorobiphenyl (PCB-15), C12H8Cl2, matches the formula exactly. No original-mod drawing exists.",ok,rdkit,14
+gregtech:polydimethylsiloxane,Polydimethylsiloxane Mixture,Si(CH₃)₂O,draw,[*][Si](C)(C)O[*],True,polydimethylsiloxane,high,True,repeat unit of PDMS,ok,og,6
+susy:polyether_ether_ketone,Polyether Ether Ketone (PEEK),[C₁₉H₁₂O₃]n,draw,[*]Oc1ccc(Oc2ccc(cc2)C(=O)c2ccc([*])cc2)cc1,True,polyether_ether_ketone,high,True,,ok,rdkit (og mismatch: polyether_ether_ketone),24
+susy:polyethylene_glycol,Polyethylene Glycol (PEG),C₂H₄O,draw,[*]CCO[*],True,,high,True,"Repeat unit -CH2CH2O- = C2H4O, matching SuSy. Made in SuSy from ethylene oxide with NaOH, which is the standard PEG route.",ok,rdkit,5
+susy:polyethylene_terephthalate,Polyethylene Terephthalate,[C₁₀H₈O₄]n,draw,[*]OCCOC(=O)c1ccc(cc1)C(=O)[*],True,,high,True,,ok,rdkit,16
+susy:polyethylenimine,Polyethylenimine,(C₂H₅N)n,draw,[*]CCN[*],True,,medium,True,"Linear PEI repeat C2H5N matches the formula. Commercial PEI from aziridine is branched (primary/secondary/tertiary N), but the linear unit is the usual depiction and has the same empirical formula.",ok,rdkit,5
+susy:polyhydroxystyrene,Polyhydroxystyrene,[C₈H₇OH]n,draw,[*]CC([*])c1ccc(O)cc1,True,,high,True,poly(4-hydroxystyrene),ok,rdkit,11
+susy:polyisobutene,Polyisobutene,[C₄H₈]n,draw,[*]CC(C)(C)[*],True,,high,True,,ok,rdkit,6
+susy:polyisoprene,Polyisoprene,[C₅H₈]n,draw,[*]CC=C(C)C[*],True,,high,True,"1,4-polyisoprene, double-bond geometry omitted",ok,rdkit,7
+susy:polymethyl_methacrylate,Polymethyl Methacrylate (PMMA),[C₅H₈O₂]n,draw,[*]CC([*])(C)C(=O)OC,True,polymethyl_methacrylate,high,True,,ok,rdkit (og mismatch: polymethyl_methacrylate),9
+susy:polyphenylene_oxide,Polyphenylene Oxide (PPO),[C₈H₈O]n[C₈H₈]n,draw,[*]Oc1c(C)cc([*])cc1C,True,,high,False,The PPO repeat unit is C8H8O. SuSy's formula [C8H8O]n[C8H8]n (components include Polystyrene) describes the commercial PPO/polystyrene blend (Noryl-type modified PPO). Only the PPO polymer named by the material is drawn.,ok,rdkit,11
+gregtech:polyphenylene_sulfide,Polyphenylene Sulfide,[C₆H₄S]n,draw,[*]Sc1ccc(cc1)[*],True,polyphenylene_sulfide,high,True,,ok,og,9
+susy:polypropylene,Polypropylene,[C₃H₆]n,draw,[*]CC([*])C,True,,high,True,,ok,rdkit,5
+susy:polystyrene,Polystyrene,[C₈H₈]n,draw,[*]CC([*])c1ccccc1,True,,high,True,,ok,rdkit,10
+susy:polystyrene_sulfonate,Polystyrene Sulfonate,[C₈H₇SO₃]n,draw,[*]CC([*])c1ccc(cc1)S(=O)(=O)[O-],True,,medium,True,"The name (sulfonate) and the formula [C8H7SO3]n both describe the anionic repeat unit (para-sulfonated), so it is drawn with SO3-. The SuSy recipe (polystyrene + SO3) would really give polystyrenesulfonic acid, C8H8O3S, the protonated form.",ok,rdkit,14
+susy:polysulfone,Polysulfone,C₂₇H₂₂SO₂,draw,[*]Oc1ccc(cc1)C(C)(C)c1ccc(cc1)Oc1ccc(cc1)S(=O)(=O)c1ccc([*])cc1,True,,high,False,"The real PSU repeat unit is C27H22O4S (two ether O + two sulfonyl O). SuSy's C27H22SO2 omits two oxygens, so the real structure is drawn.",ok,rdkit,34
+gregtech:polytetrafluoroethylene,Polytetrafluoroethylene (PTFE),[C₂F₄]n,draw,[*]C(F)(F)C(F)(F)[*],True,polytetrafluoroethylene,high,True,,ok,og,8
+susy:polyurethane,Polyurethane Foam,(C₁₅H₁₀N₂O₂)(C₂H₆O₂),draw,[*]C(=O)Nc1ccc(Cc2ccc(NC(=O)OCCO[*])cc2)cc1,True,,high,True,(C15H10N2O2)(C2H6O2) = MDI + ethylene glycol. Repeat unit C17H16N2O4 = -C(O)NH-C6H4-CH2-C6H4-NH-C(O)-O-CH2CH2-O-. Foam is idealized as this linear unit.,ok,rdkit,25
+gregtech:polyvinyl_acetate,Polyvinyl Acetate,[C₄H₆O₂]n,draw,[*]CC([*])OC(C)=O,True,polyvinyl_acetate,high,True,,ok,rdkit (og mismatch: polyvinyl_acetate),8
+susy:polyvinyl_alcohol,Polyvinyl Alcohol,[C₂H₄O]n,draw,[*]CC([*])O,True,,high,True,,ok,rdkit,5
+gregtech:polyvinyl_butyral,Polyvinyl Butyral,[C₈H₁₄O₂]n,draw,[*]CC1CC([*])OC(CCC)O1,True,polyvinyl_butyral,high,True,butyral acetal ring unit; SuSy atom parse shows O3 but formula string says O2,ok,og,12
+gregtech:polyvinyl_chloride,Polyvinyl Chloride (PVC),[C₂H₃Cl]n,draw,[*]CC([*])Cl,True,polyvinyl_chloride,high,True,,ok,og,5
+susy:polyvinylidene_fluoride,Polyvinylidene Fluoride (PVDF),[C₂H₂F₂]n,draw,[*]CC(F)(F)[*],True,,high,True,,ok,rdkit,6
+susy:polyvinylpyrrolidone,Polyvinylpyrrolidone (PVP),C₆H₉NO,draw,[*]CC([*])N1CCCC1=O,True,,high,True,,ok,rdkit,10
+susy:potassium_amyl_xanthate,Potassium Amyl Xanthate,C₅H₁₁OCS₂K,draw,CCCCCOC(=S)[S-].[K+],False,,high,True,,ok,rdkit,10
+susy:potassium_butyl_xanthate,Potassium Butyl Xanthate,C₄H₉OCS₂K,draw,CCCCOC(=S)[S-].[K+],False,,high,True,,ok,rdkit,9
+susy:potassium_ethyl_xanthate,Potassium Ethyl Xanthate,CH₃CH₂OCS₂K,draw,CCOC(=S)[S-].[K+],False,,high,True,,ok,rdkit,7
+susy:potassium_isopropyl_xanthate,Potassium Isopropyl Xanthate,(CH₃)₂CHOCS₂K,draw,CC(C)OC(=S)[S-].[K+],False,,high,True,,ok,rdkit,8
+susy:potassium_octyl_hydroxamate,Potassium Octyl Hydroxamate,C₈H₁₆O₂NK,draw,CCCCCCCC(=O)N[O-].[K+],False,,high,True,,ok,rdkit,12
+susy:potassium_osmate,Potassium Osmate,K₂[OsO₂(OH)₄],draw,[K+].[K+].O[Os-2](O)(O)(O)(=O)=O,False,,high,True,trans-[OsO2(OH)4]2- anion with two K+ counterions. H4K2O6Os matches SuSy exactly.,ok,rdkit,9
+susy:potassium_phthalimide,Potassium Phthalimide,C₈H₄NO₂K,draw,[K+].O=C1c2ccccc2C(=O)[N-]1,False,,high,True,,ok,rdkit,12
+susy:potassium_tert_butoxide,Potassium Tert-Butoxide,KC₄H₉O,draw,CC(C)(C)[O-].[K+],False,,high,True,,ok,rdkit,6
+susy:primary_amine_n,Primary Amine N-1923,C₂₀H₄₃N,draw,CCCCCCCCCC(N)CCCCCCCCCC,False,,low,True,"Representative only. The supplier listing confirms N1923 is a ""secondary carbon primary amine"". The R1R2CHNH2 form with C9-C11 straight chains (C19-C23 total) is from recall and was not verified online. Icosan-10-amine (C9H19/C10H21 on the alpha carbon) is drawn because it matches SuSy C20H43N. SuSy's recipe (lauric + capric acid ketonization, then amination) would really give the C21 homologue, henicosan-11-amine, C21H45N. Both are within the N1923 range.",ok,rdkit,21
+gregtech:propane,Propane,C₃H₈,draw,CCC,False,propane,high,True,,ok,og,3
+susy:propane_one_three_sultone,"Propane-1,3-Sultone",C₃H₆O₃S,draw,O=S1(=O)CCCO1,False,,high,True,,ok,rdkit,7
+gregtech:propene,Propene,C₃H₆,draw,C=CC,False,propene,high,True,,ok,og,3
+susy:propionaldehyde,Propionaldehyde,C₃H₆O,draw,CCC=O,False,,high,True,,ok,rdkit,4
+susy:propylene,Propylene,C₃H₆,draw,C=CC,False,propene,high,True,,ok,og,3
+susy:propylene_carbonate,Propylene Carbonate,C₄H₆O₃,draw,CC1COC(=O)O1,False,,high,True,,ok,rdkit,7
+susy:propylene_chlorohydrin,Propylene Chlorohydrin,C₃H₇ClO,draw,CC(O)CCl,False,,high,True,"Wikipedia: ""propylene chlorohydrin"" usually means CH3CH(OH)CH2Cl, and propene + Cl2 + H2O gives it and CH3CH(Cl)CH2OH in a 10:1 ratio. The major isomer is drawn. Note that PubChem maps this name to the minor isomer 2-chloropropan-1-ol (CID 6566). C3H7ClO matches.",ok,rdkit,5
+susy:propylene_glycol,Propylene Glycol,C₃H₈O₂,draw,CC(O)CO,False,,high,True,"propane-1,2-diol",ok,rdkit,5
+susy:propylene_glycol_methyl_ether,Propylene Glycol Methyl Ether (PGME),C₄H₁₀O₂,draw,COC(C)CO,False,,high,True,1-methoxy-2-propanol,ok,rdkit,6
+susy:propylene_glycol_methyl_ether_acetate,Propylene Glycol Methyl Ether Acetate (PGMEA),C₆H₁₂O₃,draw,COCC(C)OC(C)=O,False,,high,True,2-methoxy-1-methylethyl acetate,ok,rdkit,9
+susy:propylene_oxide,Propylene Oxide,C₃H₆O,draw,CC1CO1,False,,high,True,,ok,rdkit,4
+susy:pseudocumene,Pseudocumene,C₉H₁₂,draw,Cc1ccc(C)c(C)c1,False,,high,True,"1,2,4-trimethylbenzene",ok,rdkit,9
+susy:purified_isoprene,Purified Isoprene,C₅H₈,draw,C=CC(C)=C,False,isoprene,high,True,"2-methylbuta-1,3-diene",ok,og,5
+susy:pyrazine,Pyrazine,C₄H₄N₂,draw,c1cnccn1,False,,high,True,,ok,rdkit,6
+susy:pyridine,Pyridine,C₅H₅N,draw,c1ccncc1,False,,high,True,,ok,rdkit,6
+susy:pyridinium_tosylate,Pyridinium Tosylate,(C₅H₅NH)(C₇H₇SO₃),draw,c1cc[nH+]cc1.Cc1ccc(cc1)S([O-])(=O)=O,False,,high,True,pyridinium 4-toluenesulfonate,ok,rdkit,17
+susy:pyrocatechol,Pyrocatechol,C₆H₆O₂,draw,Oc1ccccc1O,False,,high,True,catechol,ok,rdkit,8
+susy:pyrogallol,Pyrogallol,C₆H₃(OH)₃,draw,Oc1cccc(O)c1O,False,,high,True,atoms field parsed wrong (O1); formula C6H3(OH)3 = C6H6O3 matches,ok,rdkit,9
+susy:pyromellitic_dianhydride,Pyromellitic Dianhydride,C₁₀H₂O₆,draw,O=C1OC(=O)c2cc3C(=O)OC(=O)c3cc12,False,pyromellitic_dianhydride,high,True,,ok,og,16
+susy:quinoline,Quinoline,C₉H₇N,draw,c1ccc2ncccc2c1,False,,high,True,,ok,rdkit,10
+gregtech:raw_rubber,Raw Rubber,C₅H₈,draw,[*]C/C(C)=C\C[*],True,raw_rubber,high,True,"The original raw_rubber drawing is the same isoprene repeat unit (CH2-CH=C(CH3)-CH2 in brackets), so og_file is set. The SMILES encodes cis (Z) geometry.",ok,og,7
+gregtech:raw_styrene_butadiene_rubber,Raw Styrene-Butadiene Rubber,(C₄H₆)₃C₈H₈,draw,[*]C(c1ccccc1)CCC=CCC(c1ccccc1)CCC(C=C)C(c1ccccc1)CC(c1ccccc1)C[*],True,raw_styrene_butadiene_rubber,medium,False,"The SMILES reproduces the original raw_styrene_butadiene_rubber drawing exactly: 4 styrene, 1 1,4-butadiene and 1 1,2-(vinyl) butadiene unit = C40H44 repeat. SuSy/GT formula (C4H6)3C8H8 = C20H26 (3:1 BD:St) does not match this drawing. Both are idealizations of a random copolymer; the original art is kept for consistency with Styrene-Butadiene Rubber. Alternative if the formula must match: [*]CC=CCCC=CCCC=CCCC(c1ccccc1)[*].",ok,og,42
+susy:rayon,Rayon,C₆H₅(OH)₄OH,draw,C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*])O,True,,high,True,Checked with RDKit: capping the stereocentres gives beta-D-glucopyranose. C6H10O5 matches C6H5(OH)4OH.,ok,rdkit,13
+susy:rdx,RDX,C₃H₆N₆O₆,draw,C1N(CN(CN1[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-],False,,high,True,"hexahydro-1,3,5-trinitro-1,3,5-triazine",ok,rdkit,15
+susy:reformed_monoxide_rich_syngas,Reformed Monoxide Rich Syngas,(H₂)₃(CO₂),skip,,False,,high,False,The formula (H2)3(CO2) is an idealized mixture composition.,skip,,
+gregtech:reinforced_epoxy_resin,Fiber-Reinforced Epoxy Resin,C₆H₄O,skip,,False,,high,False,The formula C6H4O is a placeholder and matches no real epoxy component.,skip,,
+gregtech:rubber,Rubber,[C₅H₈]n,draw,[*]C/C(C)=C\C[*],True,rubber,high,True,"The original rubber drawing is the identical isoprene repeat unit, so og_file is set. Sulfur crosslinks are not shown, as in the original.",ok,og,7
+susy:salicylaldehyde,Salicylaldehyde,C₇H₆O₂,draw,O=Cc1ccccc1O,False,,high,True,2-hydroxybenzaldehyde,ok,rdkit,9
+susy:salicylidene_ethylenediamine,"N,N'-bis(salicylidene)ethylenediamine (SALEN)",C₁₆H₁₆N₂O₂,draw,Oc1ccccc1C=NCCN=Cc1ccccc1O,False,,high,True,SALEN,ok,rdkit,20
+susy:salicylidene_one_two_propanediamine,"N,N'-bis(salicylidene)-1,2-propanediamine (SALPN)",C₁₇H₁₈N₂O₂,draw,Oc1ccccc1C=NCC(C)N=Cc1ccccc1O,False,,high,True,SALPN,ok,rdkit,21
+susy:sarin,Sarin Nerve Agent,C₄H₁₀FO₂P,draw,CC(C)OP(C)(F)=O,False,,high,True,"isopropyl methylphosphonofluoridate; atoms field parsed P4 in error, formula C4H10FO2P matches",ok,rdkit,8
+susy:scandium_oxalate,Scandium Oxalate,Sc₂(C₂O₄)₃(H₂O)₆,draw,[Sc+3].[Sc+3].[O-]C(=O)C(=O)[O-].[O-]C(=O)C(=O)[O-].[O-]C(=O)C(=O)[O-].O.O.O.O.O.O,False,,medium,True,"C6H12O18Sc2 matches. The solid is really a coordination polymer, but the ionic depiction matches other hydrated oxalates in this set (e.g. iron oxalate dihydrate). 26 heavy atoms, somewhat busy.",ok,rdkit,26
+gregtech:silicone_rubber,Silicone Rubber,[SiC₂H₆O]n,draw,[*][Si](C)(C)O[*],True,silicone_rubber,high,True,polydimethylsiloxane repeat unit,ok,og,6
+susy:silver_sulfadiazine,Silver Sulfadiazine,AgC₁₀H₉N₄O₂S,draw,[Ag+].Nc1ccc(cc1)S(=O)(=O)[N-]c1ncccn1,False,,high,True,,ok,rdkit,18
+susy:sodium_bisphenolate,Sodium Bisphenolate,C₁₅H₁₄O₂Na₂,draw,[Na+].[Na+].CC(C)(c1ccc([O-])cc1)c1ccc([O-])cc1,False,,high,True,disodium salt of bisphenol A,ok,rdkit,19
+susy:sodium_carboxymethyl_cellulose,Sodium Carboxymethyl Cellulose (CMC),[C₆H₇O₂(OH)₂OCH₂COONa]n,draw,C(OCC(=O)[O-])[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*].[Na+],True,,medium,True,"C8H11NaO7 matches the SuSy formula string [C6H7O2(OH)2OCH2COONa]n. The SuSy components/atoms field (O6) is one O short. Real CMC has DS 0.6-1.2 spread over O2/O3/O6; the idealized DS 1 at O6 is the textbook depiction. Beta-1,4 stereo checked.",ok,rdkit,18
+susy:sodium_cellulose_xanthate,Sodium Cellulose Xanthate,C₆H₉O₅CS₂Na,draw,C(OC(=S)[S-])[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*].[Na+],True,,medium,True,"C7H9NaO5S2 matches SuSy C6H9O5CS2Na. Real viscose DS is about 0.5 and spread over positions. Beta-1,4 stereo checked.",ok,rdkit,17
+susy:sodium_cyanoborohydride,Sodium Cyanoborohydride,Na[BH₃(CN)],draw,[Na+].[BH3-]C#N,False,,high,True,kind 'polymer' is wrong; discrete salt,ok,rdkit,4
+susy:sodium_dodecyl_sulfate,Sodium Dodecyl Sulfate,C₁₂H₂₅SO₄Na,draw,[Na+].CCCCCCCCCCCCOS(=O)(=O)[O-],False,,high,True,,ok,rdkit,18
+susy:sodium_ethoxide,Sodium Ethoxide,C₂H₅ONa,draw,[Na+].CC[O-],False,,high,True,,ok,rdkit,4
+susy:sodium_ethyl_xanthate,Sodium Ethyl Xanthate (SEX),CH₃CH₂OCS₂Na,draw,[Na+].CCOC([S-])=S,False,,high,True,,ok,rdkit,7
+susy:sodium_isobutyl_xanthate,Sodium Isobutyl Xanthate,(CH₃)₂CHCH₂OCS₂Na,draw,[Na+].CC(C)COC([S-])=S,False,,high,True,,ok,rdkit,9
+susy:sodium_methylcyclopentadienide,Sodium Methylcyclopentadienide,Na(MeCp),draw,[Na+].C[c-]1cccc1,False,,high,True,ionic depiction of methylcyclopentadienyl anion,ok,rdkit,7
+susy:sodium_naphthalene_two_sulfonate,Sodium 2-Naphthalenesulfonate,C₁₀H₇NaSO₃,draw,[Na+].[O-]S(=O)(=O)c1ccc2ccccc2c1,False,,high,True,,ok,rdkit,15
+susy:sodium_one_naphthol_five_sulfonate,Sodium 1-Naphthol-5-Sulfonate,C₁₀H₆OHSO₃Na,draw,[Na+].Oc1cccc2c1cccc2S([O-])(=O)=O,False,,high,True,1-hydroxynaphthalene-5-sulfonate,ok,rdkit,16
+susy:sodium_phenoxide,Sodium Phenoxide,C₆H₅NaO,draw,[Na+].[O-]c1ccccc1,False,,high,True,,ok,rdkit,8
+susy:sodium_polyacrylate,Sodium Polyacrylate,[C₃H₃NaO₂]n,draw,[*]CC([*])C(=O)[O-].[Na+],True,,high,True,,ok,rdkit,8
+susy:sodium_sulfadiazine,Sodium Sulfadiazine,NaC₁₀H₉N₄O₂S,draw,[Na+].Nc1ccc(cc1)S(=O)(=O)[N-]c1ncccn1,False,,high,True,,ok,rdkit,18
+susy:sodium_triflate,Sodium Triflate,CF₃SO₃Na,draw,[Na+].[O-]S(=O)(=O)C(F)(F)F,False,,high,True,"kind 'mixture' is wrong; formula string CF3SO3Na matches, atoms field has extra H2O (hydrate?) not in formula",ok,rdkit,9
+susy:stearic_acid,Stearic Acid,C₁₈H₃₆O₂,draw,CCCCCCCCCCCCCCCCCC(=O)O,False,,high,True,octadecanoic acid,ok,rdkit,20
+gregtech:styrene,Styrene,C₈H₈,draw,C=Cc1ccccc1,False,styrene,high,True,,ok,og,8
+gregtech:styrene_butadiene_rubber,Styrene-Butadiene Rubber,[C₄₀H₄₄]n,draw,[*]C(c1ccccc1)CCC=CCC(c1ccccc1)CCC(C=C)C(c1ccccc1)CC(c1ccccc1)C[*],True,styrene_butadiene_rubber,medium,True,"The original styrene_butadiene_rubber drawing is 4 styrene + one 1,4-butadiene + one 1,2-(vinyl) butadiene unit = C40H44, exactly SuSy's [C40H44]n, and this SMILES reproduces it. The atoms field C20H26 comes from the components and disagrees with the formula string. Real SBR is a random copolymer with about 25 wt% styrene; this unit is idealized and styrene-rich.",ok,og,42
+gregtech:sugar,Sugar,C₆H₁₂O₆,draw,OCC(O)C(O)C(O)C(O)C=O,False,sugar,high,True,"Same GregTech material as the original mod's 'sugar' drawing, which shows an open-chain aldohexose (glucose, no stereo). The SMILES matches that og drawing exactly, C6H12O6.",ok,og,12
+susy:sulfolane,Sulfolane,(CH₂)₄SO₂,draw,O=S1(=O)CCCC1,False,,high,True,,ok,rdkit,7
+susy:sulfolene,Sulfolene,C₄H₆O₂S,draw,O=S1(=O)CC=CC1,False,,high,True,3-sulfolene,ok,rdkit,7
+susy:terephthalic_acid,Terephthalic Acid,C₈H₆O₄,draw,OC(=O)c1ccc(cc1)C(O)=O,False,,high,True,,ok,rdkit,12
+susy:terephthaloyl_chloride,Terephthaloyl Chloride,C₈H₄Cl₂O₂,draw,ClC(=O)c1ccc(cc1)C(Cl)=O,False,,high,True,,ok,rdkit,12
+susy:tert_butanol,tert-Butanol,(CH₃)₃COH,draw,CC(C)(C)O,False,,high,True,,ok,rdkit,5
+susy:tert_butyl_hydroperoxide,tert-Butyl Hydroperoxide,(CH₃)₃COOH,draw,CC(C)(C)OO,False,,high,True,,ok,rdkit,6
+susy:tert_butylbenzene,tert-Butylbenzene,C₁₀H₁₄,draw,CC(C)(C)c1ccccc1,False,,high,True,,ok,rdkit,10
+susy:tetrabromobisphenol_a,Tetrabromobisphenol A,C₁₅H₁₂Br₄O₂,draw,CC(C)(c1cc(Br)c(O)c(Br)c1)c1cc(Br)c(O)c(Br)c1,False,,high,True,,ok,rdkit,21
+susy:tetrachloroethylene,Tetrachloroethylene,C₂Cl₄,draw,ClC(Cl)=C(Cl)Cl,False,tetrachloroethylene,high,True,,ok,og,6
+susy:tetraethyl_orthosilicate,Tetraethyl Orthosilicate (TEOS),Si(C₂H₅)₄,draw,CCO[Si](OCC)(OCC)OCC,False,,high,True,SuSy formula string Si(C2H5)4 omits the O4; atom counts match TEOS,ok,rdkit,13
+susy:tetraethyllead,Tetraethyl Lead,Pb(CH₃CH₂)₄,draw,CC[Pb](CC)(CC)CC,False,,high,True,,ok,rdkit,9
+susy:tetrafluoroethane,"1,1,1,2-Tetrafluoroethane (R-134a)",C₂H₂F₄,draw,FCC(F)(F)F,False,,high,True,R-134a,ok,rdkit,6
+gregtech:tetrafluoroethylene,Tetrafluoroethylene,C₂F₄,draw,FC(F)=C(F)F,False,tetrafluoroethylene,high,True,,ok,og,6
+susy:tetrahydrobenzaldehyde,Tetrahydrobenzaldehyde,C₇H₁₀O,draw,O=CC1CCC=CC1,False,,high,True,"3-Cyclohexene-1-carboxaldehyde, confirmed by the SuSy recipe (acrolein + butadiene Diels-Alder in EpoxyResins.groovy), then epoxidized to the cycloaliphatic epoxy carboxylate.",ok,rdkit,8
+susy:tetrahydrofuran,Tetrahydrofuran,C₄H₈O,draw,C1CCOC1,False,,high,True,,ok,rdkit,5
+susy:tetrakis_dimethylamido_hafnium,Tetrakis(dimethylamido)hafnium,Hf(N(CH₃)₂)₄,draw,CN(C)[Hf](N(C)C)(N(C)C)N(C)C,False,,high,True,TDMAH,ok,rdkit,13
+susy:tetralin,Tetralin,C₁₀H₁₂,draw,c1ccc2CCCCc2c1,False,,high,True,,ok,rdkit,10
+susy:tetramethoxypropane,Tetramethoxypropane,C₇H₁₆O₄,draw,COC(OC)CC(OC)OC,False,,high,True,"1,1,3,3-tetramethoxypropane",ok,rdkit,11
+susy:tetramethylammonium_chloride,Tetramethylammonium Chloride,C₄H₁₂NCl,draw,C[N+](C)(C)C.[Cl-],False,,high,True,,ok,rdkit,6
+susy:tetramethylammonium_hydroxide,Tetramethylammonium Hydroxide,C₄H₁₃NO,draw,C[N+](C)(C)C.[OH-],False,,high,True,,ok,rdkit,6
+gregtech:tetranitromethane,Tetranitromethane,CN₄O₈,draw,[O-][N+](=O)C([N+](=O)[O-])([N+](=O)[O-])[N+](=O)[O-],False,tetranitromethane,high,True,,ok,og,13
+susy:tetraoctyl_diglycolamide,Tetraoctyl Diglycolamide,C₃₆H₇₂N₂O₃,draw,CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(CCCCCCCC)CCCCCCCC,False,,high,True,"TODGA, 42 heavy atoms",ok,rdkit,41
+susy:tetrapropylammonium_bromide,Tetrapropylammonium Bromide,C₁₂H₂₈BrN,draw,CCC[N+](CCC)(CCC)CCC.[Br-],False,,high,True,,ok,rdkit,14
+susy:tetrapropylammonium_triflate,Tetrapropylammonium Triflate,(C₁₂H₂₈N)(CF₃SO₃),draw,CCC[N+](CCC)(CCC)CCC.[O-]S(=O)(=O)C(F)(F)F,False,,high,True,Parsed atom counts omit F3 but formula string (C12H28N)(CF3SO3) includes it,ok,rdkit,21
+susy:tetrasodium_ethylenediaminetetraacetate,Tetrasodium Ethylenediaminetetraacetate,(Na₄EDTA),draw,[Na+].[Na+].[Na+].[Na+].[O-]C(=O)CN(CCN(CC([O-])=O)CC([O-])=O)CC([O-])=O,False,,high,True,,ok,rdkit,24
+susy:thioglycerol,Thioglycerol,HSCH₂CH(OH)CH₂OH,draw,OCC(O)CS,False,,high,True,"3-mercapto-1,2-propanediol (1-thioglycerol)",ok,rdkit,6
+susy:three_four_dichloro_one_butene,"3,4-Dichloro-1-butene",C₄H₆Cl₂,draw,C=CC(Cl)CCl,False,,high,True,,ok,rdkit,6
+susy:titanium_ethoxide,Titanium Ethoxide,Ti₄C₃₂H₈₀O₁₆,draw,CCO[Ti](OCC)(OCC)OCC,False,,high,False,"Titanium(IV) ethoxide. The SuSy formula Ti4C32H80O16 is the real tetramer [Ti(OEt)4]4 (52 heavy atoms, too big and unreadable), so the monomer Ti(OEt)4 (C8H20O4Ti) is drawn.",ok,rdkit,13
+susy:tnt,Trinitrotoluene (TNT),C₇H₅N₃O₆,draw,Cc1c(cc(cc1[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-],False,,high,True,"2,4,6-trinitrotoluene",ok,rdkit,16
+gregtech:toluene,Toluene,C₇H₈,draw,Cc1ccccc1,False,toluene,high,True,,ok,og,7
+susy:tri_octyl_decyl_amine,Tri(octyl-decyl)amine,C₅₄H₁₁₁N,draw,CCCCCCCCC(CCCCCCCCC)N(C(CCCCCCCC)CCCCCCCCC)C(CCCCCCCC)CCCCCCCCC,False,,high,True,From Extractants.groovy: 9-octadecanone reductive amination; C54H111N,ok,rdkit,55
+susy:tri_two_ethylhexyl_phosphite,Tri(2-Ethylhexyl) Phosphite,C₂₄H₅₁O₃P,draw,CCCCC(CC)COP(OCC(CC)CCCC)OCC(CC)CCCC,False,,high,True,Atom string P4 is a parse artifact; formula C24H51O3P,ok,rdkit,28
+susy:triarylsulfonium_hexafluoroantimonate,Triarylsulfonium Hexafluoroantimonate,C₂₄H₁₉F₆S₂Sb,draw,c1ccc(cc1)[S+](c1ccccc1)c1ccc(Sc2ccccc2)cc1.F[Sb-](F)(F)(F)(F)F,False,,high,True,[4-(Phenylthio)phenyl]diphenylsulfonium hexafluoroantimonate. Confirmed by the SuSy recipe (diphenyl sulfoxide + diphenyl sulfide in P2O5/MsOH (Eaton's reagent) with NaSbF6). Formula C24H19F6S2Sb matches.,ok,rdkit,33
+susy:tributyl_phosphate,Tributyl Phosphate,C₁₂H₂₇O₄P,draw,CCCCOP(=O)(OCCCC)OCCCC,False,tributyl_phosphate,high,True,Atom string P4 is a parse artifact,ok,og,17
+susy:tributyl_phosphite,Tributyl Phosphite,C₁₂H₂₇O₃P,draw,CCCCOP(OCCCC)OCCCC,False,,high,True,,ok,rdkit,16
+susy:trichloroethylene,Trichloroethylene (TCE),C₂HCl₃,draw,ClC=C(Cl)Cl,False,,high,True,,ok,rdkit,5
+susy:tricresyl_phosphate,Tricresyl Phosphate,C₂₁H₂₁O₄P,draw,Cc1ccc(OP(=O)(Oc2ccc(C)cc2)Oc2ccc(C)cc2)cc1,False,,medium,True,"SuSy makes 'tri-(m/p)-cresyl phosphate' from the meta/para cresol mixture + POCl3 (Lubricants.groovy), so it is an isomer mixture. Tri-p-cresyl phosphate is drawn as the representative. C21H21O4P (the parser's P4 is the known quirk).",ok,rdkit,26
+susy:tricyclodecane,Tricyclodecane,C₁₀H₁₆,draw,C1CC2C(C1)C1CCC2C1,False,,high,True,"Tricyclo[5.2.1.0(2,6)]decane (tetrahydrodicyclopentadiene). Confirmed by the SuSy recipe: Pt hydrogenation of dicyclopentadiene, then AlCl3 isomerization to adamantane. Stereo (endo/exo) not shown.",ok,rdkit,10
+susy:triethanolamine,Triethanolamine,C₆H₁₅NO₃,draw,OCCN(CCO)CCO,False,,high,True,,ok,rdkit,10
+susy:triethyl_borate,Triethyl Borate,C₆H₁₅BO₃,draw,CCOB(OCC)OCC,False,,high,True,,ok,rdkit,10
+susy:triethyl_phosphate,Triethyl Phosphate,C₆H₁₅O₄P,draw,CCOP(=O)(OCC)OCC,False,,high,True,,ok,rdkit,11
+susy:triethylaluminium,Triethylaluminium,Al₂(C₂H₅)₆,draw,CC[Al](CC)CC,False,,high,False,"Triethylaluminium. The SuSy formula Al2(C2H5)6 is the real bridged dimer. The monomer AlEt3 (C6H15Al) is drawn for readability, matching how trimethylaluminium is drawn.",ok,rdkit,7
+susy:triethylamine,Triethylamine,C₆H₁₅N,draw,CCN(CC)CC,False,,high,True,,ok,rdkit,7
+susy:triethylene_glycol,Triethylene Glycol,C₆H₁₄O₄,draw,OCCOCCOCCO,False,triethylene_glycol,high,True,,ok,og,10
+susy:triethylenediamine,Triethylenediamine,C₆H₁₂N₂,draw,C1CN2CCN1CC2,False,,high,True,,ok,rdkit,8
+susy:triethylenetetramine,Triethylenetetramine,C₆H₁₈N₄,draw,NCCNCCNCCN,False,,high,True,,ok,rdkit,10
+susy:triflic_acid,Triflic Acid,CF₃SO₃H,draw,OS(=O)(=O)C(F)(F)F,False,,high,True,SuSy formula CF3SO3H equals real.,ok,rdkit,8
+susy:trifluoroethanol,"2,2,2-Trifluoroethanol",CF₃CH₂OH,draw,OCC(F)(F)F,False,,high,True,,ok,rdkit,6
+susy:trifluoroethyl_methacrylate,"2,2,2-Trifluoroethyl Methacrylate",CH₂C(CH₃)CO₂CH₂CF₃,draw,CC(=C)C(=O)OCC(F)(F)F,False,,high,True,,ok,rdkit,11
+susy:trimellitic_acid,Trimellitic Acid,C₉H₆O₆,draw,OC(=O)c1ccc(C(=O)O)c(C(=O)O)c1,False,,high,True,,ok,rdkit,15
+susy:trimellitic_anhydride,Trimellitic Anhydride,C₉H₄O₅,draw,O=C1OC(=O)c2ccc(C(=O)O)cc12,False,,high,True,,ok,rdkit,14
+susy:trimethyl_borate,Trimethyl Borate,B(OCH₃)₃,draw,B(OC)(OC)OC,False,,high,True,,ok,rdkit,7
+susy:trimethyl_gallium,Trimethylgallium,Ga(CH₃)₃,draw,C[Ga](C)C,False,,high,True,Monomeric organometallic.,ok,rdkit,4
+susy:trimethyl_indium,Trimethylindium,In(CH₃)₃,draw,C[In](C)C,False,,high,True,,ok,rdkit,4
+susy:trimethyl_orthoformate,Trimethyl Orthoformate,C₄H₁₀O₃,draw,COC(OC)OC,False,,high,True,,ok,rdkit,7
+susy:trimethyl_phosphite,Trimethyl Phosphite,C₃H₉O₃P,draw,COP(OC)OC,False,,high,True,,ok,rdkit,7
+susy:trimethylaluminium,Trimethylaluminium,Al(CH₃)₃,draw,C[Al](C)C,False,,high,True,Drawn as monomer; real compound exists as Al2Me6 dimer with bridging methyls.,ok,rdkit,4
+susy:trimethylamine,Trimethylamine,C₃H₉N,draw,CN(C)C,False,,high,True,,ok,rdkit,4
+susy:trimethylolpropane,Trimethylolpropane,C₆H₁₄O₃,draw,CCC(CO)(CO)CO,False,,high,True,,ok,rdkit,9
+susy:trimethylolpropane_triacrylate,Trimethylolpropane Triacrylate,C₁₅H₂₀O₆,draw,CCC(COC(=O)C=C)(COC(=O)C=C)COC(=O)C=C,False,,high,True,,ok,rdkit,21
+susy:trimethylpentylphosphinic_acid,Trimethylpentylphosphinic Acid,C₁₆H₃₅O₂P,draw,CC(C)(C)CC(C)CP(=O)(O)CC(C)CC(C)(C)C,False,,high,True,,ok,rdkit,19
+susy:trimethylsilane,Trimethylsilane,(CH₃)₃SiH,draw,C[SiH](C)C,False,,high,True,SuSy formula string (CH3)3SiH = C3H10Si matches; parsed atoms (H9) dropped the Si-H.,ok,rdkit,4
+susy:trimethylsilyl_chloride,Trimethylsilyl Chloride,C₃H₉SiCl,draw,C[Si](C)(C)Cl,False,,high,True,,ok,rdkit,5
+susy:trioctylamine,Trioctylamine,C₂₄H₅₁N,draw,CCCCCCCCN(CCCCCCCC)CCCCCCCC,False,,high,True,,ok,rdkit,25
+susy:triphenylphosphine,Triphenylphosphine,C₁₈H₁₅P,draw,P(c1ccccc1)(c1ccccc1)c1ccccc1,False,,high,True,,ok,rdkit,19
+susy:triphenylphosphine_dichloride,Triphenylphosphine Dichloride,C₁₈H₁₅Cl₂P,draw,ClP(Cl)(c1ccccc1)(c1ccccc1)c1ccccc1,False,,high,True,"Ph3PCl2 drawn as the covalent pentavalent phosphorane, its usual textbook depiction (ionic [Ph3PCl]+Cl- in polar media and the solid). C18H15Cl2P (the parser's P4 is the quirk).",ok,rdkit,21
+susy:triphenylphosphine_oxide,Triphenylphosphine Oxide,C₁₈H₁₅OP,draw,O=P(c1ccccc1)(c1ccccc1)c1ccccc1,False,,high,True,,ok,rdkit,20
+susy:triphenylsulfonium_triflate,Triphenylsulfonium Triflate,(C₁₈H₁₅S)(CF₃SO₃),draw,[S+](c1ccccc1)(c1ccccc1)c1ccccc1.[O-]S(=O)(=O)C(F)(F)F,False,,high,True,Ion pair as sulfonium cation + triflate anion.,ok,rdkit,27
+susy:tripropylamine,Tripropylamine,C₉H₂₁N,draw,CCCN(CCC)CCC,False,,high,True,,ok,rdkit,10
+susy:tripropylene,Tripropylene,C₉H₁₈,draw,CC=CC(C)CC(C)C,False,,low,True,"Propylene trimer (nonenes, from propene over supported polyphosphoric acid in SuSy) is a mixture of branched C9 olefins. 4,6-Dimethylhept-2-ene, the head-to-tail trimer skeleton (PubChem's tripropylene entry lists 2,4-dimethylheptane-type skeletons), is drawn as the representative. C9H18.",ok,rdkit,9
+susy:tris_two_ethylhexyl_phosphate,Tris(2-Ethylhexyl) Phosphate,C₂₄H₅₁O₄P,draw,CCCCC(CC)COP(=O)(OCC(CC)CCCC)OCC(CC)CCCC,False,,high,True,,ok,rdkit,29
+gregtech:trona,Trona,Na₃C₂H(H₂O)₂O₆,skip,,False,,high,False,"Trona is the mineral sodium sesquicarbonate dihydrate Na3H(CO3)2.2H2O, a double salt hydrate lattice with no discrete molecule. Skipped per the mineral rule.",skip,,
+susy:two_amino_one_naphthol,2-Amino-1-Naphthol,C₁₀H₉ON,draw,Nc1ccc2ccccc2c1O,False,,high,True,,ok,rdkit,12
+susy:two_aminoanthracene,2-Aminoanthracene,C₁₄H₁₁N,draw,Nc1ccc2cc3ccccc3cc2c1,False,,high,True,,ok,rdkit,15
+susy:two_aminoanthraquinone,2-Aminoanthraquinone,C₁₄H₉NO₂,draw,Nc1ccc2C(=O)c3ccccc3C(=O)c2c1,False,,high,True,,ok,rdkit,17
+susy:two_aminopyrimidine,2-Aminopyrimidine,C₄H₅N₃,draw,Nc1ncccn1,False,,high,True,,ok,rdkit,7
+susy:two_butanol,2-Butanol,C₄H₁₀O,draw,CCC(C)O,False,,high,True,,ok,rdkit,5
+susy:two_butene,2-Butene,C₄H₈,draw,CC=CC,False,,high,True,Double-bond geometry omitted (cis/trans mixture).,ok,rdkit,4
+susy:two_butoxyethanol,2-Butoxyethanol,C₆H₁₄O₂,draw,CCCCOCCO,False,,high,True,,ok,rdkit,8
+susy:two_chloroanthraquinone,2-Chloroanthraquinone,C₁₄H₇O₂Cl,draw,Clc1ccc2C(=O)c3ccccc3C(=O)c2c1,False,,high,True,,ok,rdkit,17
+susy:two_chloronitrobenzene,2-Chloronitrobenzene,C₆H₄ClNO₂,draw,[O-][N+](=O)c1ccccc1Cl,False,,high,True,,ok,rdkit,10
+susy:two_cyclohexenylcyclohexanone,2-(1-Cyclohexenyl)cyclohexanone,C₁₂H₁₈O,draw,O=C1CCCCC1C1=CCCCC1,False,,high,True,,ok,rdkit,13
+susy:two_ethyl_one_hexene,2-Ethyl-1-hexene,C₈H₁₆,draw,C=C(CC)CCCC,False,,high,True,,ok,rdkit,8
+susy:two_ethyl_one_three_hexanediol,"2-Ethyl-1,3-Hexanediol",C₈H₁₈O₂,draw,CCCC(O)C(CC)CO,False,,high,True,,ok,rdkit,10
+susy:two_ethyl_two_hexenal,2-Ethyl-2-Hexenal,C₈H₁₄O,draw,CCCC=C(CC)C=O,False,,high,True,,ok,rdkit,9
+susy:two_ethylanthrahydroquinone,2-Ethylanthrahydroquinone,C₁₆H₁₄O₂,draw,CCc1ccc2c(O)c3ccccc3c(O)c2c1,False,ethyl_anthra_hydro_quinone,high,True,"2-Ethyl-9,10-dihydroxyanthracene. Identical to the og drawing 'ethyl_anthra_hydro_quinone' (checked: 2-ethyl, 9,10-diol).",ok,og,18
+susy:two_ethylanthraquinone,2-Ethylanthraquinone,C₁₆H₁₂O₂,draw,CCc1ccc2c(c1)C(=O)c1ccccc1C2=O,False,ethyl_anthra_quinone,high,True,2-Ethylanthraquinone. og files 'ethyl_anthra_quinone' and 'ethylanthraquinone' are byte-identical and both show the 2-ethyl isomer. The former is chosen to pair with ethyl_anthra_hydro_quinone.,ok,og,18
+susy:two_ethylhexanol,2-Ethylhexanol,C₈H₁₈O,draw,CCCCC(CC)CO,False,,high,True,,ok,rdkit,9
+susy:two_ethylhexyl_iodide,2-Ethylhexyl Iodide,C₈H₁₇I,draw,CCCCC(CC)CI,False,,high,True,,ok,rdkit,9
+susy:two_ethylhexyl_nitrate,2-Ethylhexyl Nitrate,C₈H₁₇NO₃,draw,CCCCC(CC)CO[N+](=O)[O-],False,,high,True,,ok,rdkit,12
+susy:two_ethylhexyl_phosphonic_acid_di_two_ethylhexyl_ester,2-Ethylhexylphosphonic Acid Di(2-Ethylhexyl) Ester,C₂₄H₅₁O₃P,draw,CCCCC(CC)CP(=O)(OCC(CC)CCCC)OCC(CC)CCCC,False,,high,True,SuSy atom parse shows P4 but formula has P1,ok,rdkit,28
+susy:two_ethylhexyl_phosphonic_acid_mono_two_ethylhexyl_ester,2-Ethylhexylphosphonic Acid Mono(2-Ethylhexyl) Ester,C₁₆H₃₅O₃P,draw,CCCCC(CC)CP(=O)(O)OCC(CC)CCCC,False,,high,True,PC-88A type extractant; atom parse P4 is a parse quirk,ok,rdkit,20
+susy:two_methyl_two_adamantanol,2-Methyl-2-Adamantanol,C₁₁H₁₈O,draw,CC1(O)C2CC3CC(C2)CC1C3,False,,high,True,,ok,rdkit,12
+susy:two_methyl_two_adamantyl_methacrylate,2-Methyl-2-Adamantyl Methacrylate,C₁₅H₂₂O₂,draw,CC(=C)C(=O)OC1(C)C2CC3CC(C2)CC1C3,False,,high,True,,ok,rdkit,17
+susy:two_methylimidazole,2-Methylimidazole,C₄H₆N₂,draw,Cc1ncc[nH]1,False,,high,True,,ok,rdkit,6
+susy:two_naphthol,2-Naphthol,C₁₀H₈O,draw,Oc1ccc2ccccc2c1,False,,high,True,,ok,rdkit,11
+susy:two_nitro_one_naphthol,2-Nitro-1-Naphthol,C₁₀H₇O₃N,draw,Oc1c([N+](=O)[O-])ccc2ccccc12,False,,high,True,,ok,rdkit,14
+susy:two_phenylphenol,2-Phenylphenol,C6H5-C6H4OH,draw,Oc1ccccc1-c1ccccc1,False,,high,True,,ok,rdkit,13
+susy:two_pyrrolidone,2-Pyrrolidone,C₄H₇NO,draw,O=C1CCCN1,False,,high,True,,ok,rdkit,6
+susy:two_six_xylenol,"2,6-Xylenol",C₈H₁₀O,draw,Cc1cccc(C)c1O,False,,high,True,,ok,rdkit,9
+susy:two_three_four_trihydroxybenzophenone,"2,3,4-Trihydroxybenzophenone",C₁₃H₁₀O₄,draw,O=C(c1ccccc1)c1ccc(O)c(O)c1O,False,,high,True,,ok,rdkit,17
+susy:two_two_dichlorohydrazobenzene,"2,2'-Dichlorohydrazobenzene",C₁₂H₁₀Cl₂N₂,draw,Clc1ccccc1NNc1ccccc1Cl,False,,high,True,,ok,rdkit,16
+susy:ultem,Ultem,[C₃₇H₂₄O₆N₂]n,draw,[*]N1C(=O)c2ccc(Oc3ccc(cc3)C(C)(C)c3ccc(Oc4ccc5C(=O)N(c6cccc(c6)[*])C(=O)c5c4)cc3)cc2C1=O,True,,high,True,Ultem polyetherimide (BPADA + m-phenylenediamine). Repeat unit C37H24N2O6 matches SuSy [C37H24O6N2]n. Ether at phthalimide 4-position and meta-phenylene checked visually. 45 heavy atoms plus 2 dummies.,ok,rdkit,47
+susy:ultra_high_molecular_weight_polyethylene,Ultra High Molecular Weight Polyethylene (UHMWPE),[C₂H₄]n,draw,[*]CC[*],True,polyethylene,high,True,,ok,og,4
+susy:urea,Urea,CO(NH₂)₂,draw,NC(N)=O,False,,high,True,,ok,rdkit,4
+susy:valeraldehyde,Valeraldehyde,C₅H₁₀O,draw,CCCCC=O,False,,high,True,,ok,rdkit,6
+gregtech:vinyl_acetate,Vinyl Acetate,C₄H₆O₂,draw,CC(=O)OC=C,False,vinyl_acetate,high,True,,ok,og,6
+gregtech:vinyl_chloride,Vinyl Chloride,C₂H₃Cl,draw,C=CCl,False,vinyl_chloride,high,True,,ok,og,3
+susy:vinylbenzyl_chloride,Vinylbenzyl Chloride,C₉H₉Cl,draw,C=Cc1ccc(CCl)cc1,False,,medium,True,Commercial vinylbenzyl chloride is a meta/para mixture (SuSy route: chlorination of ethyltoluene). The 4-isomer is drawn as the representative. C9H9Cl.,ok,rdkit,10
+susy:vinylidene_fluoride,Vinylidene Fluoride,C₂H₂F₂,draw,C=C(F)F,False,,high,True,,ok,rdkit,4
+susy:viton,Viton,[C₃F₆]n[C₂H₂F₂]n,draw,[*]CC(F)(F)C(F)(F)C(F)(C(F)(F)F)[*],True,,medium,True,"FKM: vinylidene fluoride/hexafluoropropylene copolymer. SuSy components are HFP + VDF 1:1, so one VDF + one HFP unit is drawn (C5H2F8). Real Viton A is a statistical copolymer with more VDF.",ok,rdkit,15
+susy:vx,VX Nerve Agent,C₁₁H₂₆NO₂PS,draw,CCOP(C)(=O)SCCN(C(C)C)C(C)C,False,,high,True,,ok,rdkit,16
+susy:warm_ethylene_glycol,Warm Ethylene Glycol,C₂H₆O₂,draw,OCCO,False,ethylene_glycol,high,True,warm (hot) state variant of ethylene glycol,ok,og,4
+susy:warm_polychlorinated_biphenyl,Warm Polychlorinated Biphenyl,(C₆H₄Cl)₂,draw,Clc1ccc(cc1)-c1ccc(Cl)cc1,False,,medium,True,"Heated coolant state of the same PCB material, so it is drawn identically to gregtech:polychlorinated_biphenyl: 4,4'-dichlorobiphenyl as the representative congener matching (C6H4Cl)2.",ok,rdkit,14
+susy:wet_epoxy,Wet Epoxy,C₂₁H₂₅ClO₅,draw,[*]Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(O)C[*],True,,medium,False,"SuSy WetEpoxy = components(Epoxy), the undried bisphenol A + epichlorohydrin resin (EpoxyResins.groovy). Drawn as the BPA-glycerol ether repeat unit (C18H20O3), like gregtech:epoxy, so keep it in sync with that entry's final answer. GT's C21H25ClO5 is an idealized formula.",ok,rdkit,23
+susy:wet_flame_retardant_epoxy,Wet Flame Retardant Epoxy,C₂₁H₂₁Br₄ClO₅,draw,[*]Oc1c(Br)cc(cc1Br)C(C)(C)c1cc(Br)c(c(Br)c1)OCC(O)C[*],True,,medium,False,"SuSy WetFlameRetardantEpoxy = components(FlameRetardantEpoxy), made from tetrabromobisphenol A + epichlorohydrin (+ curing mixture). Drawn as the TBBPA-glycerol ether repeat unit (C18H16Br4O3), the brominated analogue of the epoxy repeat unit. SuSy C21H21Br4ClO5 is idealized. Keep consistent with susy:flame_retardant_epoxy.",ok,rdkit,27
+susy:wet_isophthalic_acid,Wet Isophthalic Acid,C₈H₆O₄,draw,OC(=O)c1cccc(c1)C(O)=O,False,,high,True,wet (water-containing) form of isophthalic acid; structure is the acid,ok,rdkit,12
+susy:wet_sodium_polyacrylate,Wet Sodium Polyacrylate,[C₃H₃NaO₂]n.H₂O,draw,[*]CC([*])C(=O)[O-].[Na+],True,,high,True,Same polymer as sodium_polyacrylate (repeat unit C3H3NaO2). The .H2O in SuSy's formula is absorbed water and is not drawn.,ok,rdkit,8
+susy:wet_terephthalic_acid,Wet Terephthalic Acid,C₈H₆O₄,draw,OC(=O)c1ccc(cc1)C(O)=O,False,,high,True,wet (water-containing) form of terephthalic acid; structure is the acid,ok,rdkit,12
+susy:xylenol,Xylenol,C₈H₁₀O,draw,Cc1ccc(O)c(C)c1,False,,low,True,"SuSy xylenol (from creosote) is a dimethylphenol isomer mixture: its DT recipe splits it into a 2,4/2,5 mixture (41%), 3,5 (32%), 2,3 (14%), 2,6 and 3,4. 2,4-Xylenol (2,4-dimethylphenol), from the largest fraction, is drawn as the representative. C8H10O.",ok,rdkit,9
+susy:zinc_bisdiamyldithiocarbamate,Zinc Bis(diamyldithiocarbamate),Zn(C₁₁H₂₂NS₂)₂,draw,CCCCCN(CCCCC)C(=S)S[Zn]SC(=S)N(CCCCC)CCCCC,False,,high,True,,ok,rdkit,29
+susy:zirconocene_dichloride,Zirconocene Dichloride,Zr(C₅H₅)₂Cl₂,draw,Cl[Zr+2]Cl.[cH-]1cccc1.[cH-]1cccc1,False,,medium,True,"Cp2ZrCl2: Cl-Zr-Cl with two cyclopentadienide rings as separate ions, the same style as the ferrocene entry ([Fe+2] + 2 Cp-). Readable. C10H10Cl2Zr. The identity is certain; medium only reflects the depiction choice.",ok,rdkit,13

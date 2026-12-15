@@ -1,0 +1,1 @@
+{"contents": [{"type": "atom", "index": 0, "x": -1.714286, "y": 3.2e-05, "element": "Br"}, {"type": "benzene", "indices": [1, 2, 3, 4, 5, 6], "x0": -0.714252, "y0": 7.1e-05, "x1": -0.21437, "y1": -0.866069, "angle": 0.0}, {"type": "bond", "a": 0, "b": 1, "lines": ["solid"]}]}

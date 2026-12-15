@@ -1,0 +1,459 @@
+[
+ {
+  "id": "gregtech:diaminobenzidine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc(cc1N)-c1ccc(N)c(N)c1",
+  "polymer": false,
+  "og_file": "diaminobenzidine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diamylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCNCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diazonaphthoquinone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[N-]=[N+]=C1C=Cc2ccccc2C1=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1,2-naphthoquinone-2-diazide"
+ },
+ {
+  "id": "susy:diazonaphthoquinone_five_sulfonate_ester",
+  "verdict": "skip",
+  "reason": "Alcohol component undefined (photoresist ester of polyhydroxybenzophenones/mixture); SuSy formula does not match a single defined ester",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diazonaphthoquinone_five_sulfonic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[N-]=[N+]=C1C=Cc2c(cccc2C1=O)S(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1,2-naphthoquinone-2-diazide-5-sulfonic acid"
+ },
+ {
+  "id": "susy:diazonaphthoquinone_five_sulfonyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[N-]=[N+]=C1C=Cc2c(cccc2C1=O)S(=O)(=O)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "real formula C10H5ClN2O3S; SuSy O4 is off"
+ },
+ {
+  "id": "susy:dibutyl_butylphosphonate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCOP(=O)(CCCC)OCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dibutyl_carbitol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCOCCOCCOCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dibutyldithiophosphoric_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCOP(=S)(S)OCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "drawn as thiono-thiol tautomer"
+ },
+ {
+  "id": "gregtech:dichlorobenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Clc1ccc(Cl)cc1",
+  "polymer": false,
+  "og_file": "dichlorobenzene",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "isomer unspecified; para assumed"
+ },
+ {
+  "id": "gregtech:dichlorobenzidine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc(cc1Cl)-c1ccc(N)c(Cl)c1",
+  "polymer": false,
+  "og_file": "dichlorobenzidine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dichlorobistriphenylphosphinenickel_ii",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cl[Ni](Cl)([P](c1ccccc1)(c1ccccc1)c1ccccc1)[P](c1ccccc1)(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "P-Ni coordination bonds drawn as single bonds"
+ },
+ {
+  "id": "susy:dichlorodiphenyl_sulfone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=S(=O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "4,4-isomer (polysulfone monomer)"
+ },
+ {
+  "id": "susy:dichloromethane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "ClCCl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dicyanamide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[N-](C#N)C#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "low",
+  "note": "SuSy formula C2H4N4 is that of dicyandiamide; real dicyanamide is the anion N(CN)2-"
+ },
+ {
+  "id": "susy:dicyandiamide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "N#CN=C(N)N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dicyclopentadiene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C1=CC2C(C1)C1CC2C=C1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:didodecylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "isomer/chain branching unspecified; linear para assumed"
+ },
+ {
+  "id": "susy:didodecylbenzenesulfonic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)c(c1)S(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "isomer unspecified"
+ },
+ {
+  "id": "susy:diethanolamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCCNCCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethoxymethylsilane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCO[SiH](C)OCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethyl_ether",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCOCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethyl_sulfate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCOS(=O)(=O)OCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethylacetamide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCN(CC)C(C)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "N,N-diethylacetamide"
+ },
+ {
+  "id": "susy:diethylacetimidamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCN(CC)C(C)=N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "low",
+  "note": "assumed N,N-diethylacetamidine; formula matches"
+ },
+ {
+  "id": "susy:diethylaluminium_acetylacetonate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC[Al-]1(CC)OC(C)=CC(C)=[O+]1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "chelate drawn with charge-separated dative bond"
+ },
+ {
+  "id": "susy:diethylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCNCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethylammonium_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC[NH2+]CC.[Cl-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCc1ccc(CC)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "isomer unspecified; para assumed"
+ },
+ {
+  "id": "susy:diethylene_glycol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCCOCCO",
+  "polymer": false,
+  "og_file": "diethylene_glycol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diethylenetriamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "NCCNCCN",
+  "polymer": false,
+  "og_file": "diethylenetriamine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diglycolic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)COCC(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diglyme",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COCCOCCOC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dihexadecylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCCCCCNCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dihexadecylamine_phthalate_amide",
+  "verdict": "skip",
+  "reason": "Ill-defined salt/amide of two C16 dialkylamines with phthalic acid; about 77 heavy atoms, too large for a tooltip",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dihydrooxaphosphaphenanthreneoxide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=[PH]1Oc2ccccc2-c2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diiodobenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Ic1ccc(I)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diisobutylene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=C)CC(C)(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "2,4,4-trimethylpent-1-ene (main isomer of commercial diisobutylene)"
+ },
+ {
+  "id": "susy:diisopropyl_dixanthogen_disulfide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)OC(=S)SSC(=S)OC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diisopropyl_para_phenylenediamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)Nc1ccc(NC(C)C)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "real formula C12H20N2; SuSy H22 is off"
+ },
+ {
+  "id": "susy:diisopropylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)NC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diisopropylamino_ethyl_ethyl_methylphosphonite",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCOP(C)OCCN(C(C)C)C(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diisopropylaminoethanol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)N(C(C)C)CCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diisopropyldithiophosphoric_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)OP(=S)(S)OC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "drawn as thiono-thiol tautomer"
+ }
+]

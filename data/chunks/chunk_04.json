@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:dimethoxymethane",
+"name": "Dimethoxymethane",
+"formula": "C₃H₈O₂",
+"atoms": "C3 H8 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dimethyl_carbonate",
+"name": "Dimethyl Carbonate",
+"formula": "C₃H₆O₃",
+"atoms": "C3 H6 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dimethyl_one_three_dioxane",
+"name": "4,4-Dimethyl-1,3-Dioxane",
+"formula": "C₆H₁₂O₂",
+"atoms": "C6 H12 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dimethyl_sulfide",
+"name": "Dimethyl Sulfide (DMS)",
+"formula": "C₂H₆S",
+"atoms": "C2 H6 S1",
+"kind": "organic",
+"og": "dimethyl_sulfide",
+"props": "fluid"
+},
+{
+"id": "susy:dimethyl_sulfoxide",
+"name": "Dimethyl Sulfoxide (DMSO)",
+"formula": "C₂H₆SO",
+"atoms": "C2 H6 O1 S1",
+"kind": "organic",
+"og": "dimethyl_sulfoxide",
+"props": "fluid"
+},
+{
+"id": "susy:dimethyl_terephthalate",
+"name": "Dimethyl Terephthalate",
+"formula": "C₁₀H₁₀O₄",
+"atoms": "C10 H10 O4",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:dimethyl_tert_butylphenol",
+"name": "2,4/5-Dimethyl-6-tert-butylphenol",
+"formula": "(CH₃)₂(CH₃)₃C₇H₂OH",
+"atoms": "C12 H18 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dimethylacetamide",
+"name": "Dimethylacetamide",
+"formula": "C₄H₉NO",
+"atoms": "C4 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:dimethylamine",
+"name": "Dimethylamine",
+"formula": "C₂H₇N",
+"atoms": "C2 H7 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dimethylaniline",
+"name": "Dimethylaniline",
+"formula": "C₈H₁₁N",
+"atoms": "C8 H11 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:dimethylbenzene",
+"name": "Dimethylbenzene",
+"formula": "C₆H₄(CH₃)₂",
+"atoms": "C8 H10",
+"kind": "organic",
+"og": "dimethylbenzene",
+"props": "fluid"
+},
+{
+"id": "gregtech:dimethyldichlorosilane",
+"name": "Dimethyldichlorosilane",
+"formula": "Si(CH₃)₂Cl₂",
+"atoms": "C2 Cl2 H6 Si1",
+"kind": "organic",
+"og": "dimethyldichlorosilane",
+"props": "fluid"
+},
+{
+"id": "susy:dimethylformamide",
+"name": "Dimethylformamide",
+"formula": "(CH₃)₂NCH",
+"atoms": "C3 H7 N1",
+"kind": "organic",
+"og": "dimethylformamide",
+"props": "fluid"
+},
+{
+"id": "gregtech:dimethylhydrazine",
+"name": "1,1-Dimethylhydrazine",
+"formula": "C₂H₈N₂",
+"atoms": "C2 H8 N2",
+"kind": "organic",
+"og": "dimethylhydrazine",
+"props": "fluid"
+},
+{
+"id": "susy:dinonylnaphthalene",
+"name": "Dinonylnaphthalene",
+"formula": "C₂₈H₄₄",
+"atoms": "C28 H44",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dinonylnaphthalene_sulfonic_acid",
+"name": "Dinonylnaphthalene Sulfonic Acid",
+"formula": "C₂₈H₄₄SO₃",
+"atoms": "C28 H44 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dioctylamine",
+"name": "Dioctylamine",
+"formula": "C₁₆H₃₅N",
+"atoms": "C16 H35 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:diphenyl_isophthalate",
+"name": "Diphenyl Isophthalate",
+"formula": "C₂₀H₁₄O₄",
+"atoms": "C20 H14 O4",
+"kind": "organic",
+"og": "diphenyl_isophthalate",
+"props": "dust+fluid"
+},
+{
+"id": "susy:diphenyl_sulfide",
+"name": "Diphenyl Sulfide",
+"formula": "C₁₂H₁₀S",
+"atoms": "C12 H10 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diphenyl_sulfone",
+"name": "Diphenyl Sulfone",
+"formula": "(C₆H₅)₂SO₂",
+"atoms": "C12 H10 O2 S1",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:diphenyl_sulfoxide",
+"name": "Diphenyl Sulfoxide",
+"formula": "C₁₂H₁₀OS",
+"atoms": "C12 H10 O1 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diphenylphosphinoacetic_acid",
+"name": "Diphenylphosphinoacetic Acid",
+"formula": "C₁₄H₁₃O₂P",
+"atoms": "C14 H13 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:disproportionated_abietic_acid",
+"name": "Disproportionated Abietic Acid",
+"formula": "C₂₀H₃₀O₂",
+"atoms": "C20 H30 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:dissolved_calcium_acetate",
+"name": "Dissolved Calcium Acetate",
+"formula": "CaC₄O₄H₆(H₂O)",
+"atoms": "C4 Ca1 H8 O5",
+"kind": "mixture",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:divinylbenzene",
+"name": "Divinylbenzene",
+"formula": "C₁₀H₁₀",
+"atoms": "C10 H10",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dodecylbenzene",
+"name": "Dodecylbenzene",
+"formula": "C₁₈H₃₀",
+"atoms": "C18 H30",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dodecylbenzenesulfonic_acid",
+"name": "Dodecylbenzenesulfonic Acid",
+"formula": "C₁₈H₃₀SO₃",
+"atoms": "C18 H30 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dodecylphenol",
+"name": "Dodecylphenol",
+"formula": "C₁₈H₃₀O",
+"atoms": "C18 H30 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dodecylsulfuric_acid",
+"name": "Dodecylsulfuric Acid",
+"formula": "C₁₂H₂₆SO₄",
+"atoms": "C12 H26 O4 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dried_chloroprene",
+"name": "Dried Chloroprene",
+"formula": "C₄H₅Cl",
+"atoms": "C4 Cl1 H5",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:durene",
+"name": "Durene",
+"formula": "C₁₀H₁₄",
+"atoms": "C10 H14",
+"kind": "organic",
+"og": "durene",
+"props": "dust"
+},
+{
+"id": "gregtech:epichlorohydrin",
+"name": "Epichlorohydrin",
+"formula": "C₃H₅ClO",
+"atoms": "C3 Cl1 H5 O1",
+"kind": "organic",
+"og": "epichlorohydrin",
+"props": "fluid"
+},
+{
+"id": "gregtech:epoxy",
+"name": "Epoxy Resin",
+"formula": "C₂₁H₂₅ClO₅",
+"atoms": "C21 Cl1 H25 O5",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:epoxycyclohexane_carboxylate",
+"name": "3,4-Epoxycyclohexylmethyl-3',4'-Epoxycyclohexane Carboxylate (ECC)",
+"formula": "C₁₄H₂₀O₄",
+"atoms": "C14 H20 O4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:ethane",
+"name": "Ethane",
+"formula": "C₂H₆",
+"atoms": "C2 H6",
+"kind": "organic",
+"og": "ethane",
+"props": "fluid"
+},
+{
+"id": "gregtech:ethanol",
+"name": "Ethanol",
+"formula": "C₂H₆O",
+"atoms": "C2 H6 O1",
+"kind": "organic",
+"og": "ethanol",
+"props": "fluid"
+},
+{
+"id": "susy:ethanolamine",
+"name": "Ethanolamine",
+"formula": "C₂H₇NO",
+"atoms": "C2 H7 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:ethenone",
+"name": "Ethenone",
+"formula": "C₂H₂O",
+"atoms": "C2 H2 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:ethyl_acetate",
+"name": "Ethyl Acetate",
+"formula": "C₄H₈O₂",
+"atoms": "C4 H8 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:ethyl_lactate",
+"name": "Ethyl Lactate",
+"formula": "C₅H₁₀O₃",
+"atoms": "C5 H10 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:ethyl_tertbutyl_ether",
+"name": "Ethyl Tert-Butyl Ether",
+"formula": "C₆H₁₄O",
+"atoms": "C6 H14 O1",
+"kind": "organic",
+"og": "ethyl_tertbutyl_ether",
+"props": "fluid"
+},
+{
+"id": "susy:ethylamine",
+"name": "Ethylamine",
+"formula": "C₂H₇N",
+"atoms": "C2 H7 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:ethylbenzene",
+"name": "Ethylbenzene",
+"formula": "C₈H₁₀",
+"atoms": "C8 H10",
+"kind": "organic",
+"og": "ethylbenzene",
+"props": "fluid"
+},
+{
+"id": "gregtech:ethylene",
+"name": "Ethylene",
+"formula": "C₂H₄",
+"atoms": "C2 H4",
+"kind": "organic",
+"og": "ethylene",
+"props": "fluid"
+}
+]

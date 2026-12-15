@@ -1,0 +1,453 @@
+[
+ {
+  "id": "susy:ethylene_carbonate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C1OCCO1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylene_glycol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCCO",
+  "polymer": false,
+  "og_file": "ethylene_glycol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylene_oxide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C1CO1",
+  "polymer": false,
+  "og_file": "ethylene_oxide",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylene_propylene_copolymer",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]CCC(C)C[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "idealized 1:1 ethylene/propylene repeat unit (EPM)"
+ },
+ {
+  "id": "susy:ethylene_vinyl_acetate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]CCCC(OC(C)=O)[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "one ethylene + one vinyl acetate unit; real EVA has variable ratio"
+ },
+ {
+  "id": "susy:ethylenediamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "NCCN",
+  "polymer": false,
+  "og_file": "ethylenediamine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylenediamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "NCCN",
+  "polymer": false,
+  "og_file": "ethylenediamine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylenediaminetetraacetic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)CN(CC(O)=O)CCN(CC(O)=O)CC(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylenimine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C1CN1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "aziridine"
+ },
+ {
+  "id": "susy:ethyltoluene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCc1ccc(C)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "low",
+  "note": "isomer not specified by name; 4-ethyltoluene (para) chosen as the main industrial isomer"
+ },
+ {
+  "id": "susy:expanded_polytetrafluoroethylene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]C(F)(F)C(F)(F)[*]",
+  "polymer": true,
+  "og_file": "polytetrafluoroethylene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "same repeat unit as PTFE"
+ },
+ {
+  "id": "susy:ferrocene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[Fe+2].[cH-]1cccc1.[cH-]1cccc1",
+  "polymer": false,
+  "og_file": "ferrocene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:flame_retardant_epoxy",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "BrC1=C(OCC2CO2)C(Br)=CC(=C1)C(C)(C)C1=CC(Br)=C(OCC2CO2)C(Br)=C1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "low",
+  "note": "drawn as tetrabromobisphenol A diglycidyl ether (the standard brominated epoxy resin monomer); SuSy formula is an idealized Cl-containing variant"
+ },
+ {
+  "id": "susy:fluorobenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Fc1ccccc1",
+  "polymer": false,
+  "og_file": "fluorobenzene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:fluoroform",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "FC(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:fluoromethane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CF",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:formaldehyde",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=O",
+  "polymer": false,
+  "og_file": "formaldehyde",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:formic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC=O",
+  "polymer": false,
+  "og_file": "formic_acid",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:four_aminophenol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc(O)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "og aminophenol may be a different isomer; not matched"
+ },
+ {
+  "id": "susy:four_chloronitrobenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Clc1ccc(cc1)[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "og nitrochlorobenzene is isomer-unspecified; not matched"
+ },
+ {
+  "id": "susy:four_four_difluorobenzophenone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C(c1ccc(F)cc1)c1ccc(F)cc1",
+  "polymer": false,
+  "og_file": "44_difluorobenzophenone",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:four_four_oxydianiline",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc(Oc2ccc(N)cc2)cc1",
+  "polymer": false,
+  "og_file": "oxydianiline",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "og oxydianiline presumed to be the 4,4 isomer"
+ },
+ {
+  "id": "susy:four_methylcyclohexanone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC1CCC(=O)CC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:four_nitro_n_methyl_phthalimide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CN1C(=O)c2ccc(cc2C1=O)[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:four_nitroaniline",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc(cc1)[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:four_nitrophenol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Oc1ccc(cc1)[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:four_nonylphenoxyacetic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCc1ccc(OCC(O)=O)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "linear nonyl drawn; technical material has branched nonyl"
+ },
+ {
+  "id": "susy:four_tert_octylphenol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)(C)CC(C)(C)c1ccc(O)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:furfural",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=Cc1ccco1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:gallic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)c1cc(O)c(O)c(O)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:gamma_butyrolactone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C1CCCO1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:glycerol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCC(O)CO",
+  "polymer": false,
+  "og_file": "glycerol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:glyceryl_trinitrate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[O-][N+](=O)OCC(CO[N+]([O-])=O)O[N+]([O-])=O",
+  "polymer": false,
+  "og_file": "glyceryl_trinitrate",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:glycidol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCC1CO1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_acetaldehyde",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_acetic_anhydride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=O)OC(C)=O",
+  "polymer": false,
+  "og_file": "acetic_anhydride",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_aniline",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccccc1",
+  "polymer": false,
+  "og_file": "aniline",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_citric_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)CC(O)(CC(O)=O)C(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "SuSy formula HOC(CH2CO2H)2 is missing a CO2H; real citric acid is C6H8O7"
+ },
+ {
+  "id": "gregtech:gtfo_glyoxal",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=CC=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_glyoxylic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)C=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_guaiacol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COc1ccccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_hydrogen_cyanide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_isopropyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_nitrophenols",
+  "verdict": "skip",
+  "reason": "mixture of isomeric nitrophenols (ortho/para), no single structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ }
+]

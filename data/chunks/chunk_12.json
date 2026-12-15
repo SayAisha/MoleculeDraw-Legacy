@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:propylene_glycol_methyl_ether",
+"name": "Propylene Glycol Methyl Ether (PGME)",
+"formula": "C₄H₁₀O₂",
+"atoms": "C4 H10 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:propylene_glycol_methyl_ether_acetate",
+"name": "Propylene Glycol Methyl Ether Acetate (PGMEA)",
+"formula": "C₆H₁₂O₃",
+"atoms": "C6 H12 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:propylene_oxide",
+"name": "Propylene Oxide",
+"formula": "C₃H₆O",
+"atoms": "C3 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:pseudocumene",
+"name": "Pseudocumene",
+"formula": "C₉H₁₂",
+"atoms": "C9 H12",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:purified_isoprene",
+"name": "Purified Isoprene",
+"formula": "C₅H₈",
+"atoms": "C5 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:pyrazine",
+"name": "Pyrazine",
+"formula": "C₄H₄N₂",
+"atoms": "C4 H4 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:pyridine",
+"name": "Pyridine",
+"formula": "C₅H₅N",
+"atoms": "C5 H5 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:pyridinium_tosylate",
+"name": "Pyridinium Tosylate",
+"formula": "(C₅H₅NH)(C₇H₇SO₃)",
+"atoms": "C12 H13 N1 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:pyrocatechol",
+"name": "Pyrocatechol",
+"formula": "C₆H₆O₂",
+"atoms": "C6 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:pyrogallol",
+"name": "Pyrogallol",
+"formula": "C₆H₃(OH)₃",
+"atoms": "C6 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:pyromellitic_dianhydride",
+"name": "Pyromellitic Dianhydride",
+"formula": "C₁₀H₂O₆",
+"atoms": "C10 H2 O6",
+"kind": "organic",
+"og": "pyromellitic_dianhydride",
+"props": "dust"
+},
+{
+"id": "susy:quinoline",
+"name": "Quinoline",
+"formula": "C₉H₇N",
+"atoms": "C9 H7 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:raw_rubber",
+"name": "Raw Rubber",
+"formula": "C₅H₈",
+"atoms": "C5 H8",
+"kind": "mixture",
+"og": "raw_rubber",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "gregtech:raw_styrene_butadiene_rubber",
+"name": "Raw Styrene-Butadiene Rubber",
+"formula": "(C₄H₆)₃C₈H₈",
+"atoms": "C20 H26",
+"kind": "mixture",
+"og": "raw_styrene_butadiene_rubber",
+"props": "dust"
+},
+{
+"id": "susy:rayon",
+"name": "Rayon",
+"formula": "C₆H₅(OH)₄OH",
+"atoms": "C6 H10 O5",
+"kind": "organic",
+"og": "",
+"props": ""
+},
+{
+"id": "susy:rdx",
+"name": "RDX",
+"formula": "C₃H₆N₆O₆",
+"atoms": "C3 H6 N6 O6",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:reformed_monoxide_rich_syngas",
+"name": "Reformed Monoxide Rich Syngas",
+"formula": "(H₂)₃(CO₂)",
+"atoms": "C1 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:reinforced_epoxy_resin",
+"name": "Fiber-Reinforced Epoxy Resin",
+"formula": "C₆H₄O",
+"atoms": "C6 H4 O1",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "gregtech:rubber",
+"name": "Rubber",
+"formula": "[C₅H₈]n",
+"atoms": "C5 H8",
+"kind": "polymer",
+"og": "rubber",
+"props": "dust+fluid+fluid_pipe+ingot+polymer"
+},
+{
+"id": "susy:salicylaldehyde",
+"name": "Salicylaldehyde",
+"formula": "C₇H₆O₂",
+"atoms": "C7 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:salicylidene_ethylenediamine",
+"name": "N,N'-bis(salicylidene)ethylenediamine (SALEN)",
+"formula": "C₁₆H₁₆N₂O₂",
+"atoms": "C16 H16 N2 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:salicylidene_one_two_propanediamine",
+"name": "N,N'-bis(salicylidene)-1,2-propanediamine (SALPN)",
+"formula": "C₁₇H₁₈N₂O₂",
+"atoms": "C17 H18 N2 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sarin",
+"name": "Sarin Nerve Agent",
+"formula": "C₄H₁₀FO₂P",
+"atoms": "C4 F1 H10 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:scandium_oxalate",
+"name": "Scandium Oxalate",
+"formula": "Sc₂(C₂O₄)₃(H₂O)₆",
+"atoms": "C6 H12 O18 Sc2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:silicone_rubber",
+"name": "Silicone Rubber",
+"formula": "[SiC₂H₆O]n",
+"atoms": "C2 H6 O1 Si1",
+"kind": "polymer",
+"og": "silicone_rubber",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:silver_sulfadiazine",
+"name": "Silver Sulfadiazine",
+"formula": "AgC₁₀H₉N₄O₂S",
+"atoms": "Ag1 C10 H9 N4 O2 S1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_bisphenolate",
+"name": "Sodium Bisphenolate",
+"formula": "C₁₅H₁₄O₂Na₂",
+"atoms": "C15 H14 Na2 O2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_carboxymethyl_cellulose",
+"name": "Sodium Carboxymethyl Cellulose (CMC)",
+"formula": "[C₆H₇O₂(OH)₂OCH₂COONa]n",
+"atoms": "C8 H11 Na1 O6",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_cellulose_xanthate",
+"name": "Sodium Cellulose Xanthate",
+"formula": "C₆H₉O₅CS₂Na",
+"atoms": "C7 H9 Na1 O5 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_cyanoborohydride",
+"name": "Sodium Cyanoborohydride",
+"formula": "Na[BH₃(CN)]",
+"atoms": "B1 C1 H3 N1 Na1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_dodecyl_sulfate",
+"name": "Sodium Dodecyl Sulfate",
+"formula": "C₁₂H₂₅SO₄Na",
+"atoms": "C12 H25 Na1 O4 S1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_ethoxide",
+"name": "Sodium Ethoxide",
+"formula": "C₂H₅ONa",
+"atoms": "C2 H5 Na1 O1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_ethyl_xanthate",
+"name": "Sodium Ethyl Xanthate (SEX)",
+"formula": "CH₃CH₂OCS₂Na",
+"atoms": "C3 H5 Na1 O1 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_isobutyl_xanthate",
+"name": "Sodium Isobutyl Xanthate",
+"formula": "(CH₃)₂CHCH₂OCS₂Na",
+"atoms": "C5 H9 Na1 O1 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_methylcyclopentadienide",
+"name": "Sodium Methylcyclopentadienide",
+"formula": "Na(MeCp)",
+"atoms": "C6 H7 Na1",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:sodium_naphthalene_two_sulfonate",
+"name": "Sodium 2-Naphthalenesulfonate",
+"formula": "C₁₀H₇NaSO₃",
+"atoms": "C10 H7 Na1 O3 S1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_one_naphthol_five_sulfonate",
+"name": "Sodium 1-Naphthol-5-Sulfonate",
+"formula": "C₁₀H₆OHSO₃Na",
+"atoms": "C10 H7 Na1 O4 S1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_phenoxide",
+"name": "Sodium Phenoxide",
+"formula": "C₆H₅NaO",
+"atoms": "C6 H5 Na1 O1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_polyacrylate",
+"name": "Sodium Polyacrylate",
+"formula": "[C₃H₃NaO₂]n",
+"atoms": "C3 H3 Na1 O2",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_sulfadiazine",
+"name": "Sodium Sulfadiazine",
+"formula": "NaC₁₀H₉N₄O₂S",
+"atoms": "C10 H9 N4 Na1 O2 S1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:sodium_triflate",
+"name": "Sodium Triflate",
+"formula": "CF₃SO₃Na",
+"atoms": "C1 F3 H2 Na1 O4 S1",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:stearic_acid",
+"name": "Stearic Acid",
+"formula": "C₁₈H₃₆O₂",
+"atoms": "C18 H36 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:styrene",
+"name": "Styrene",
+"formula": "C₈H₈",
+"atoms": "C8 H8",
+"kind": "organic",
+"og": "styrene",
+"props": "fluid"
+},
+{
+"id": "gregtech:styrene_butadiene_rubber",
+"name": "Styrene-Butadiene Rubber",
+"formula": "[C₄₀H₄₄]n",
+"atoms": "C20 H26",
+"kind": "polymer",
+"og": "styrene_butadiene_rubber",
+"props": "dust+fluid+ingot+polymer"
+}
+]

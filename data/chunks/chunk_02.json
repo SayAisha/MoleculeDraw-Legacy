@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:chloroacetic_anhydride",
+"name": "Chloroacetic Anhydride",
+"formula": "C₄H₄O₃Cl₂",
+"atoms": "C4 Cl2 H4 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:chloroauric_acid",
+"name": "Chloroauric Acid",
+"formula": "H[AuCl₄]",
+"atoms": "Au1 Cl4 H1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:chlorobenzene",
+"name": "Chlorobenzene",
+"formula": "C₆H₅Cl",
+"atoms": "C6 Cl1 H5",
+"kind": "organic",
+"og": "chlorobenzene",
+"props": "fluid"
+},
+{
+"id": "susy:chlorodifluoromethane",
+"name": "Chlorodifluoromethane (R-22)",
+"formula": "CHClF₂",
+"atoms": "C1 Cl1 F2 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:chlorodiphenylphosphine",
+"name": "Chlorodiphenylphosphine",
+"formula": "C₁₂H₁₀ClP",
+"atoms": "C12 Cl1 H10 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:chloroethane",
+"name": "Chloroethane",
+"formula": "C₂H₅Cl",
+"atoms": "C2 Cl1 H5",
+"kind": "organic",
+"og": "chloroethane",
+"props": "fluid"
+},
+{
+"id": "gregtech:chloroform",
+"name": "Chloroform",
+"formula": "CHCl₃",
+"atoms": "C1 Cl3 H1",
+"kind": "organic",
+"og": "chloroform",
+"props": "fluid"
+},
+{
+"id": "gregtech:chloromethane",
+"name": "Chloromethane",
+"formula": "CH₃Cl",
+"atoms": "C1 Cl1 H3",
+"kind": "organic",
+"og": "chloromethane",
+"props": "fluid"
+},
+{
+"id": "susy:chloroprene",
+"name": "Chloroprene",
+"formula": "C₄H₅Cl",
+"atoms": "C4 Cl1 H5",
+"kind": "organic",
+"og": "chloroprene",
+"props": "fluid"
+},
+{
+"id": "susy:cold_chlorodifluoromethane",
+"name": "Cold Chlorodifluoromethane (R-22)",
+"formula": "CHClF₂",
+"atoms": "C1 Cl1 F2 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cold_compressed_chlorodifluoromethane",
+"name": "Cold Compressed Chlorodifluoromethane (R-22)",
+"formula": "CHClF₂",
+"atoms": "C1 Cl1 F2 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cold_compressed_propane",
+"name": "Cold Compressed Propane",
+"formula": "C₃H₈",
+"atoms": "C3 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cold_compressed_tetrafluoroethane",
+"name": "Cold Compressed Tetrafluoroethane (R-134a)",
+"formula": "C₂H₂F₄",
+"atoms": "C2 F4 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cold_hp_methane",
+"name": "Cold High-Pressure Methane",
+"formula": "CH₄",
+"atoms": "C1 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cold_propane",
+"name": "Cold Propane",
+"formula": "C₃H₈",
+"atoms": "C3 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cold_tetrafluoroethane",
+"name": "Cold Tetrafluoroethane (R-134a)",
+"formula": "C₂H₂F₄",
+"atoms": "C2 F4 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:compounded_polyisoprene",
+"name": "Compounded Polyisoprene",
+"formula": "[C₅H₈]n",
+"atoms": "C5 H8",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:compressed_chlorodifluoromethane",
+"name": "Compressed Chlorodifluoromethane (R-22)",
+"formula": "CHClF₂",
+"atoms": "C1 Cl1 F2 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:compressed_propane",
+"name": "Compressed Propane",
+"formula": "C₃H₈",
+"atoms": "C3 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:compressed_tetrafluoroethane",
+"name": "Compressed Tetrafluoroethane (R-134a)",
+"formula": "C₂H₂F₄",
+"atoms": "C2 F4 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:copper_ii_acetate_monohydrate",
+"name": "Copper II Acetate Monohydrate",
+"formula": "Cu(C₂H₃O₂)₂*H₂O",
+"atoms": "C8 Cu2 H16 O10",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:cotton",
+"name": "Cotton",
+"formula": "C₆H₅(OH)₄OH",
+"atoms": "C6 H10 O5",
+"kind": "organic",
+"og": "",
+"props": ""
+},
+{
+"id": "susy:creosol",
+"name": "Creosol",
+"formula": "C₈H₁₀O₂",
+"atoms": "C8 H10 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cresol",
+"name": "Cresol",
+"formula": "C₇H₈O",
+"atoms": "C7 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:crotonaldehyde",
+"name": "Crotonaldehyde",
+"formula": "C₄H₆O",
+"atoms": "C4 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:cumene",
+"name": "Cumene",
+"formula": "C₉H₁₂",
+"atoms": "C9 H12",
+"kind": "organic",
+"og": "cumene",
+"props": "fluid"
+},
+{
+"id": "susy:cumene_hydroperoxide",
+"name": "Cumene Hydroperoxide",
+"formula": "C₉H₁₂O₂",
+"atoms": "C9 H12 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cyanamide",
+"name": "Cyanamide",
+"formula": "CH₂N₂",
+"atoms": "C1 H2 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:cyclohexane",
+"name": "Cyclohexane",
+"formula": "C₆H₁₂",
+"atoms": "C6 H12",
+"kind": "organic",
+"og": "cyclohexane",
+"props": "fluid"
+},
+{
+"id": "susy:cyclohexanol",
+"name": "Cyclohexanol",
+"formula": "C₆H₁₂O",
+"atoms": "C6 H12 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cyclohexanone",
+"name": "Cyclohexanone",
+"formula": "C₆H₁₀O",
+"atoms": "C6 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:cyclohexanone_oxime",
+"name": "Cyclohexanone Oxime",
+"formula": "C₆H₁₁NO",
+"atoms": "C6 H11 N1 O1",
+"kind": "organic",
+"og": "cyclohexanone_oxime",
+"props": "dust"
+},
+{
+"id": "susy:cyclohexylamine",
+"name": "Cyclohexylamine",
+"formula": "C₆H₁₃N",
+"atoms": "C6 H13 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cyclooctadiene",
+"name": "1,5-Cyclooctadiene",
+"formula": "C₈H₁₂",
+"atoms": "C8 H12",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:cyclopentadiene",
+"name": "Cyclopentadiene",
+"formula": "C₅H₆",
+"atoms": "C5 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:decanoyl_chloride",
+"name": "Decanoyl Chloride",
+"formula": "C₁₀H₁₉ClO",
+"atoms": "C10 Cl1 H19 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_n_hexyl_sulfide",
+"name": "Di-n-hexyl Sulfide",
+"formula": "C₁₂H₂₆S",
+"atoms": "C12 H26 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_tert_butyl_dicarbonate",
+"name": "Di-tert-Butyl Dicarbonate",
+"formula": "C₁₀H₁₈O₅",
+"atoms": "C10 H18 O5",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_tert_butyl_peroxide",
+"name": "Di-tert-butyl Peroxide",
+"formula": "(CH₃)₃COOC(CH₃)₃",
+"atoms": "C8 H18 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_tert_butylphenol",
+"name": "2,6-Di-tert-butylphenol",
+"formula": "((CH₃)₃C)₂C₆H₃OH",
+"atoms": "C14 H22 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_two_ethylhexyl_phosphoric_acid",
+"name": "Di(2-ethylhexyl)phosphoric Acid",
+"formula": "(C₈H₁₇O)₂PO(OH)₂",
+"atoms": "C16 H35 O4 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_two_ethylhexylphosphine",
+"name": "Di(2-Ethylhexyl)phosphine",
+"formula": "C₁₆H₃₅P",
+"atoms": "C16 H35 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:di_two_ethylhexylphosphinic_acid",
+"name": "Di(2-Ethylhexyl)phosphinic Acid",
+"formula": "C₁₆H₃₅O₂P",
+"atoms": "C16 H35 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diallyldimethylammonium_chloride",
+"name": "Diallyldimethylammonium Chloride (DADMAC)",
+"formula": "C₈H₁₆NCl",
+"atoms": "C8 Cl1 H16 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

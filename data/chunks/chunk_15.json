@@ -1,0 +1,317 @@
+[
+{
+"id": "susy:two_ethylhexanol",
+"name": "2-Ethylhexanol",
+"formula": "C₈H₁₈O",
+"atoms": "C8 H18 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethylhexyl_iodide",
+"name": "2-Ethylhexyl Iodide",
+"formula": "C₈H₁₇I",
+"atoms": "C8 H17 I1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethylhexyl_nitrate",
+"name": "2-Ethylhexyl Nitrate",
+"formula": "C₈H₁₇NO₃",
+"atoms": "C8 H17 N1 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethylhexyl_phosphonic_acid_di_two_ethylhexyl_ester",
+"name": "2-Ethylhexylphosphonic Acid Di(2-Ethylhexyl) Ester",
+"formula": "C₂₄H₅₁O₃P",
+"atoms": "C24 H51 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethylhexyl_phosphonic_acid_mono_two_ethylhexyl_ester",
+"name": "2-Ethylhexylphosphonic Acid Mono(2-Ethylhexyl) Ester",
+"formula": "C₁₆H₃₅O₃P",
+"atoms": "C16 H35 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_methyl_two_adamantanol",
+"name": "2-Methyl-2-Adamantanol",
+"formula": "C₁₁H₁₈O",
+"atoms": "C11 H18 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_methyl_two_adamantyl_methacrylate",
+"name": "2-Methyl-2-Adamantyl Methacrylate",
+"formula": "C₁₅H₂₂O₂",
+"atoms": "C15 H22 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_methylimidazole",
+"name": "2-Methylimidazole",
+"formula": "C₄H₆N₂",
+"atoms": "C4 H6 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_naphthol",
+"name": "2-Naphthol",
+"formula": "C₁₀H₈O",
+"atoms": "C10 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_nitro_one_naphthol",
+"name": "2-Nitro-1-Naphthol",
+"formula": "C₁₀H₇O₃N",
+"atoms": "C10 H7 N1 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_phenylphenol",
+"name": "2-Phenylphenol",
+"formula": "C6H5-C6H4OH",
+"atoms": "C12 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_pyrrolidone",
+"name": "2-Pyrrolidone",
+"formula": "C₄H₇NO",
+"atoms": "C4 H7 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_six_xylenol",
+"name": "2,6-Xylenol",
+"formula": "C₈H₁₀O",
+"atoms": "C8 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_three_four_trihydroxybenzophenone",
+"name": "2,3,4-Trihydroxybenzophenone",
+"formula": "C₁₃H₁₀O₄",
+"atoms": "C13 H10 O4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_two_dichlorohydrazobenzene",
+"name": "2,2'-Dichlorohydrazobenzene",
+"formula": "C₁₂H₁₀Cl₂N₂",
+"atoms": "C12 Cl2 H10 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:ultem",
+"name": "Ultem",
+"formula": "[C₃₇H₂₄O₆N₂]n",
+"atoms": "C37 H24 N2 O6",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:ultra_high_molecular_weight_polyethylene",
+"name": "Ultra High Molecular Weight Polyethylene (UHMWPE)",
+"formula": "[C₂H₄]n",
+"atoms": "C2 H4",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:urea",
+"name": "Urea",
+"formula": "CO(NH₂)₂",
+"atoms": "C1 H4 N2 O1",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:valeraldehyde",
+"name": "Valeraldehyde",
+"formula": "C₅H₁₀O",
+"atoms": "C5 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:vinyl_acetate",
+"name": "Vinyl Acetate",
+"formula": "C₄H₆O₂",
+"atoms": "C4 H6 O2",
+"kind": "organic",
+"og": "vinyl_acetate",
+"props": "fluid"
+},
+{
+"id": "gregtech:vinyl_chloride",
+"name": "Vinyl Chloride",
+"formula": "C₂H₃Cl",
+"atoms": "C2 Cl1 H3",
+"kind": "organic",
+"og": "vinyl_chloride",
+"props": "fluid"
+},
+{
+"id": "susy:vinylbenzyl_chloride",
+"name": "Vinylbenzyl Chloride",
+"formula": "C₉H₉Cl",
+"atoms": "C9 Cl1 H9",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:vinylidene_fluoride",
+"name": "Vinylidene Fluoride",
+"formula": "C₂H₂F₂",
+"atoms": "C2 F2 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:viton",
+"name": "Viton",
+"formula": "[C₃F₆]n[C₂H₂F₂]n",
+"atoms": "C5 F8 H2",
+"kind": "mixture",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:vx",
+"name": "VX Nerve Agent",
+"formula": "C₁₁H₂₆NO₂PS",
+"atoms": "C11 H26 N1 O2 P4 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:warm_ethylene_glycol",
+"name": "Warm Ethylene Glycol",
+"formula": "C₂H₆O₂",
+"atoms": "C2 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:warm_polychlorinated_biphenyl",
+"name": "Warm Polychlorinated Biphenyl",
+"formula": "(C₆H₄Cl)₂",
+"atoms": "C12 Cl2 H8",
+"kind": "mixture",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:wet_epoxy",
+"name": "Wet Epoxy",
+"formula": "C₂₁H₂₅ClO₅",
+"atoms": "C21 Cl1 H25 O5",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:wet_flame_retardant_epoxy",
+"name": "Wet Flame Retardant Epoxy",
+"formula": "C₂₁H₂₁Br₄ClO₅",
+"atoms": "Br4 C21 Cl1 H21 O5",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:wet_isophthalic_acid",
+"name": "Wet Isophthalic Acid",
+"formula": "C₈H₆O₄",
+"atoms": "C8 H6 O4",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:wet_sodium_polyacrylate",
+"name": "Wet Sodium Polyacrylate",
+"formula": "[C₃H₃NaO₂]n.H₂O",
+"atoms": "C3 H3 Na1 O2",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:wet_terephthalic_acid",
+"name": "Wet Terephthalic Acid",
+"formula": "C₈H₆O₄",
+"atoms": "C8 H6 O4",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:xylenol",
+"name": "Xylenol",
+"formula": "C₈H₁₀O",
+"atoms": "C8 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:zinc_bisdiamyldithiocarbamate",
+"name": "Zinc Bis(diamyldithiocarbamate)",
+"formula": "Zn(C₁₁H₂₂NS₂)₂",
+"atoms": "C22 H44 N2 S4 Zn1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:zirconocene_dichloride",
+"name": "Zirconocene Dichloride",
+"formula": "Zr(C₅H₅)₂Cl₂",
+"atoms": "C10 Cl2 H10 Zr1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+}
+]

@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:methylenedianiline",
+"name": "Methylenedianiline",
+"formula": "C₁₃H₁₄N₂",
+"atoms": "C13 H14 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:methylphenyldichlorosilane",
+"name": "Methylphenyldichlorosilane",
+"formula": "C₆H₅Si(CH₃)Cl₂",
+"atoms": "C7 Cl2 H8 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylphosphonyl_dichloride",
+"name": "Methylphosphonyl Dichloride",
+"formula": "CH₃Cl₂OP",
+"atoms": "C1 Cl2 H3 O1 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylphosphonyl_difluoride",
+"name": "Methylphosphonyl Difluoride",
+"formula": "CH₃POF₂",
+"atoms": "C1 F2 H3 O1 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyltrichlorosilane",
+"name": "Methyltrichlorosilane",
+"formula": "CH₃SiCl₃",
+"atoms": "C1 Cl3 H3 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyltrioctylammonium_chloride",
+"name": "Methyltrioctylammonium Chloride",
+"formula": "C₂₅H₅₄NCl",
+"atoms": "C25 Cl1 H54 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:michlers_ketone",
+"name": "Michler's Ketone",
+"formula": "[(CH₃)₂NC₆H₄]₂CO",
+"atoms": "C19 H20 N2 O1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:mono_two_ethylhexyl_phosphoric_acid",
+"name": "Mono(2-ethylhexyl)phosphoric Acid",
+"formula": "(C₈H₁₇O)₂PO(OH)",
+"atoms": "C16 H34 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:monomethylhydrazine",
+"name": "Monomethylhydrazine (MMH)",
+"formula": "CH₆N₂",
+"atoms": "C1 H6 N2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:monoxide_rich_syngas",
+"name": "Monoxide Rich Syngas",
+"formula": "(H₂)₂(CO)",
+"atoms": "C1 H4 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:myristic_acid",
+"name": "Myristic Acid",
+"formula": "C₁₄H₂₈O₂",
+"atoms": "C14 H28 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_acetylsulfanilyl_chloride",
+"name": "N-Acetylsulfanilyl Chloride",
+"formula": "C₈H₈ClNO₃S",
+"atoms": "C8 Cl1 H8 N1 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_acryloxyethyl_n_methyl_perfluorobutanesulfonamide",
+"name": "N-Acryloxyethyl-N-Methylperfluorobutanesulfonamide",
+"formula": "C₄F₉SO₂N(CH₃)CH₂CH₂OCOCHCH₂",
+"atoms": "C9 F9 H11 N1 O4 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_butanol",
+"name": "n-Butanol",
+"formula": "C₄H₁₀O",
+"atoms": "C4 H10 O1",
+"kind": "organic",
+"og": "n-butanol",
+"props": "fluid"
+},
+{
+"id": "susy:n_butyl_iodide",
+"name": "n-Butyl Iodide",
+"formula": "C₄H₉I",
+"atoms": "C4 H9 I1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_decanol",
+"name": "n-Decanol",
+"formula": "C₁₀H₂₁OH",
+"atoms": "C10 H22 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_dodecanol",
+"name": "n-Dodecanol",
+"formula": "C₁₂H₂₅OH",
+"atoms": "C12 H26 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_hexadecanol",
+"name": "n-Hexadecanol",
+"formula": "C₁₆H₃₃OH",
+"atoms": "C16 H34 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_hexadecylamine",
+"name": "n-Hexadecylamine",
+"formula": "C₁₆H₃₅N",
+"atoms": "C16 H35 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_hexadecylammonium_acetate",
+"name": "n-Hexadecylammonium Acetate",
+"formula": "C₁₆H₃₉NO₂",
+"atoms": "C16 H39 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_hexanol",
+"name": "n-Hexanol",
+"formula": "C₆H₁₃OH",
+"atoms": "C6 H14 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_hydroxyethyl_ethylenediamine",
+"name": "N-Hydroxyethyl Ethylenediamine",
+"formula": "C₄H₁₂N₂O",
+"atoms": "C4 H12 N2 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_hydroxyethyl_ethylenediaminetriacetic_acid",
+"name": "N-Hydroxyethyl Ethylenediaminetriacetic Acid",
+"formula": "C₁₀H₁₈N₂O₇",
+"atoms": "C10 H18 N2 O7",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_hydroxyethyl_n_methyl_perfluorobutanesulfonamide",
+"name": "N-Hydroxyethyl-N-Methylperfluorobutanesulfonamide",
+"formula": "C₄F₉SO₂N(CH₃)CH₂CH₂OH",
+"atoms": "C7 F9 H8 N1 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_methyl_phthalimide",
+"name": "N-Methylphthalimide",
+"formula": "C₉H₇O₂N",
+"atoms": "C9 H7 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_methyl_two_pyrrolidone",
+"name": "N-methyl-2-pyrrolidone",
+"formula": "C₅H₉NO",
+"atoms": "C5 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_methylethanolamine",
+"name": "N-Methylethanolamine",
+"formula": "CH₃NHCH₂CH₂OH",
+"atoms": "C3 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_octanol",
+"name": "n-Octanol",
+"formula": "C₈H₁₇OH",
+"atoms": "C8 H18 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_octylamine",
+"name": "n-Octylamine",
+"formula": "C₈H₁₉N",
+"atoms": "C8 H19 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_pentanol",
+"name": "n-Pentanol",
+"formula": "C₅H₁₂O",
+"atoms": "C5 H12 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_phenyl_one_naphthylamine",
+"name": "N-phenyl-1-naphthylamine",
+"formula": "C₁₆H₁₃N",
+"atoms": "C16 H13 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:n_propanol",
+"name": "n-Propanol",
+"formula": "CH₃CH₂CH₂OH",
+"atoms": "C3 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_tetradecanol",
+"name": "n-Tetradecanol",
+"formula": "C₁₄H₂₉OH",
+"atoms": "C14 H30 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:n_vinylpyrrolidone",
+"name": "N-Vinylpyrrolidone",
+"formula": "C₆H₉NO",
+"atoms": "C6 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:nafion",
+"name": "Nafion",
+"formula": "[(C₂F₄)(C₇HF₁₃O₅S)]n",
+"atoms": "C9 F17 H1 O5 S1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:nanoparticle_modified_nafion",
+"name": "Nanoparticle-Modified Nafion",
+"formula": "[(C₂F₄)(C₇HF₁₃O₅S)]n",
+"atoms": "C9 F17 H1 O5 S1",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "gregtech:naphthalene",
+"name": "Naphthalene",
+"formula": "C₁₀H₈",
+"atoms": "C10 H8",
+"kind": "organic",
+"og": "naphthalene",
+"props": "fluid"
+},
+{
+"id": "susy:neoprene",
+"name": "Neoprene",
+"formula": "[C₄H₅Cl]n",
+"atoms": "C4 Cl1 H5",
+"kind": "polymer",
+"og": "neoprene",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:nickel_conductive_ink",
+"name": "Nickel Conductive Ink",
+"formula": "Ni(C₂H₆O)",
+"atoms": "C2 H6 Ni1 O1",
+"kind": "mixture",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:nickel_hydrotalcite",
+"name": "Nickel Hydrotalcite",
+"formula": "[Ni₃Al(OH)₈]Cl",
+"atoms": "Al1 Cl1 H8 Ni3 O8",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:nickel_ii_bisacetylacetonate",
+"name": "Nickel(II) Bis(acetylacetonate)",
+"formula": "Ni(acac)₂",
+"atoms": "C10 H14 Ni1 O4",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:nine_octadecanone",
+"name": "9-Octadecanone",
+"formula": "C₁₈H₃₆O",
+"atoms": "C18 H36 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:nitrobenzene",
+"name": "Nitrobenzene",
+"formula": "C₆H₅NO₂",
+"atoms": "C6 H5 N1 O2",
+"kind": "organic",
+"og": "nitrobenzene",
+"props": "fluid"
+},
+{
+"id": "gregtech:nitrochlorobenzene",
+"name": "2-Nitrochlorobenzene",
+"formula": "C₆H₄ClNO₂",
+"atoms": "C6 Cl1 H4 N1 O2",
+"kind": "organic",
+"og": "nitrochlorobenzene",
+"props": "dust+fluid"
+}
+]

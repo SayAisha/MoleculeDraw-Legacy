@@ -1,0 +1,461 @@
+[
+ {
+  "id": "susy:dimethoxymethane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COCOC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethyl_carbonate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(=O)OC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethyl_one_three_dioxane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC1(C)CCOCO1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethyl_sulfide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CSC",
+  "polymer": false,
+  "og_file": "dimethyl_sulfide",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethyl_sulfoxide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CS(C)=O",
+  "polymer": false,
+  "og_file": "dimethyl_sulfoxide",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethyl_terephthalate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(=O)c1ccc(cc1)C(=O)OC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethyl_tert_butylphenol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cc1cc(C)cc(c1O)C(C)(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Name is ambiguous (2,4/5-dimethyl); drew 2,4-dimethyl-6-tert-butylphenol"
+ },
+ {
+  "id": "susy:dimethylacetamide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=O)N(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:dimethylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CNC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethylaniline",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CN(C)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "N,N-dimethylaniline"
+ },
+ {
+  "id": "gregtech:dimethylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cc1ccc(C)cc1",
+  "polymer": false,
+  "og_file": "dimethylbenzene",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Xylene (isomer unspecified in SuSy); smiles is p-xylene, prefer the original drawing"
+ },
+ {
+  "id": "gregtech:dimethyldichlorosilane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[Si](C)(Cl)Cl",
+  "polymer": false,
+  "og_file": "dimethyldichlorosilane",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dimethylformamide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CN(C)C=O",
+  "polymer": false,
+  "og_file": "dimethylformamide",
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "SuSy formula string (CH3)2NCH omits the O; real DMF is C3H7NO"
+ },
+ {
+  "id": "gregtech:dimethylhydrazine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CN(C)N",
+  "polymer": false,
+  "og_file": "dimethylhydrazine",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dinonylnaphthalene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCc1ccc2cc(CCCCCCCCC)ccc2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Industrial product is a mixture of branched isomers; drew 2,6-di(n-nonyl)naphthalene as representative"
+ },
+ {
+  "id": "susy:dinonylnaphthalene_sulfonic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCc1ccc2c(c1)ccc(CCCCCCCCC)c2S(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Industrial isomer mixture; representative structure"
+ },
+ {
+  "id": "susy:dioctylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCNCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "di-n-octylamine"
+ },
+ {
+  "id": "gregtech:diphenyl_isophthalate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C(Oc1ccccc1)c1cccc(c1)C(=O)Oc1ccccc1",
+  "polymer": false,
+  "og_file": "diphenyl_isophthalate",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diphenyl_sulfide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "c1ccc(Sc2ccccc2)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diphenyl_sulfone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=S(=O)(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diphenyl_sulfoxide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=S(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:diphenylphosphinoacetic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)CP(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Parsed atoms list shows P4 (parse artifact); formula string C14H13O2P matches"
+ },
+ {
+  "id": "susy:disproportionated_abietic_acid",
+  "verdict": "skip",
+  "reason": "Rosin disproportionation product is a mixture (dehydro/dihydro/tetrahydroabietic acids and others), no single structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:dissolved_calcium_acetate",
+  "verdict": "skip",
+  "reason": "Aqueous solution, not a single compound",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:divinylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=Cc1ccc(C=C)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Commercial DVB is a meta/para mixture; drew para"
+ },
+ {
+  "id": "susy:dodecylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "n-dodecylbenzene"
+ },
+ {
+  "id": "susy:dodecylbenzenesulfonic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "linear, para"
+ },
+ {
+  "id": "susy:dodecylphenol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCc1ccc(O)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Industrial product is branched isomer mixture; drew 4-n-dodecylphenol"
+ },
+ {
+  "id": "susy:dodecylsulfuric_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCCCCCOS(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:dried_chloroprene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=CC(Cl)=C",
+  "polymer": false,
+  "og_file": "chloroprene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-chlorobuta-1,3-diene, same compound as chloroprene"
+ },
+ {
+  "id": "susy:durene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cc1cc(C)c(C)cc1C",
+  "polymer": false,
+  "og_file": "durene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1,2,4,5-tetramethylbenzene"
+ },
+ {
+  "id": "gregtech:epichlorohydrin",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "ClCC1CO1",
+  "polymer": false,
+  "og_file": "epichlorohydrin",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:epoxy",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[*]Oc1ccc(cc1)C(C)(C)c1ccc(cc1)OCC(O)C[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "medium",
+  "note": "Bisphenol A / epichlorohydrin epoxy resin repeat unit (C18H20O3); SuSy C21H25ClO5 is an idealized formula"
+ },
+ {
+  "id": "susy:epoxycyclohexane_carboxylate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C(OCC1CCC2OC2C1)C1CCC2OC2C1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "ECC cycloaliphatic epoxide"
+ },
+ {
+  "id": "gregtech:ethane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC",
+  "polymer": false,
+  "og_file": "ethane",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:ethanol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCO",
+  "polymer": false,
+  "og_file": "ethanol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethanolamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "NCCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-aminoethanol"
+ },
+ {
+  "id": "gregtech:ethenone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=C=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "ketene"
+ },
+ {
+  "id": "susy:ethyl_acetate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCOC(C)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethyl_lactate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCOC(=O)C(C)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "stereo omitted"
+ },
+ {
+  "id": "gregtech:ethyl_tertbutyl_ether",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCOC(C)(C)C",
+  "polymer": false,
+  "og_file": "ethyl_tertbutyl_ether",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ethylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCN",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:ethylbenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCc1ccccc1",
+  "polymer": false,
+  "og_file": "ethylbenzene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:ethylene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=C",
+  "polymer": false,
+  "og_file": "ethylene",
+  "formula_ok": true,
+  "confidence": "high"
+ }
+]

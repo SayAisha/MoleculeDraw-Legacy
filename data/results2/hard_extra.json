@@ -1,0 +1,46 @@
+[
+ {
+  "id": "gregtech:gtfo_stearin",
+  "verdict": "draw",
+  "reason": "tristearin; drawn shrunk",
+  "smiles": "CCCCCCCCCCCCCCCCCC(=O)OCC(OC(=O)CCCCCCCCCCCCCCCCC)COC(=O)CCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Tristearin C57H110O6 matches SuSy"
+ },
+ {
+  "id": "susy:tri_octyl_decyl_amine",
+  "verdict": "draw",
+  "reason": "tris(1-octyldecyl)amine per SuSy recipe",
+  "smiles": "CCCCCCCCC(CCCCCCCCC)N(C(CCCCCCCC)CCCCCCCCC)C(CCCCCCCC)CCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "From Extractants.groovy: 9-octadecanone reductive amination; C54H111N"
+ },
+ {
+  "id": "susy:calcium_didodecylbenzene_sulfonate",
+  "verdict": "draw",
+  "reason": "Ca2+ with two 2,5-didodecylbenzenesulfonate anions",
+  "smiles": "[Ca+2].CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)c(c1)S(=O)(=O)[O-].CCCCCCCCCCCCc1ccc(CCCCCCCCCCCC)c(c1)S(=O)(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Representative linear isomer; formula Ca(C30H53SO3)2 matches"
+ },
+ {
+  "id": "susy:calcium_dinonylnaphthalene_sulfonate",
+  "verdict": "draw",
+  "reason": "Ca2+ with two dinonylnaphthalene sulfonate anions",
+  "smiles": "[Ca+2].CCCCCCCCCc1ccc2c(c1)ccc(CCCCCCCCC)c2S(=O)(=O)[O-].CCCCCCCCCc1ccc2c(c1)ccc(CCCCCCCCC)c2S(=O)(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "medium",
+  "note": "Representative isomer as in DNNSA; SuSy displayed formula lacks the x2 (components are right)"
+ }
+]

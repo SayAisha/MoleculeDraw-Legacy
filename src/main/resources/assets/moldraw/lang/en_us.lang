@@ -1,0 +1,6 @@
+moldraw.config.title=MoleculeDraw Legacy
+moldraw.jei.title=Material Structures
+moldraw.tooltip.shift.molecule=§7Hold §eShift§7 to show the molecule
+moldraw.tooltip.shift.alloy=§7Hold §eShift§7 to show the composition
+moldraw.jei.recipes=Left click or %s: recipes
+moldraw.jei.uses=Right click or %s: uses

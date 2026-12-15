@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:benzotriazole",
+"name": "Benzotriazole",
+"formula": "C₆H₅N₃",
+"atoms": "C6 H5 N3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:benzotrichloride",
+"name": "Benzotrichloride",
+"formula": "C₇H₅Cl₃",
+"atoms": "C7 Cl3 H5",
+"kind": "organic",
+"og": "benzotrichloride",
+"props": "fluid"
+},
+{
+"id": "susy:benzoyl_chloride",
+"name": "Benzoyl Chloride",
+"formula": "C₇H₅OCl",
+"atoms": "C7 Cl1 H5 O1",
+"kind": "organic",
+"og": "benzoyl_chloride",
+"props": "fluid"
+},
+{
+"id": "susy:benzyl_alcohol",
+"name": "Benzyl Alcohol",
+"formula": "C₆H₅CH₂OH",
+"atoms": "C7 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:benzyl_methacrylate",
+"name": "Benzyl Methacrylate",
+"formula": "C₆H₅CH₂O₂CC(CH₃)CH₂",
+"atoms": "C11 H12 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:biphenyl",
+"name": "Biphenyl",
+"formula": "(C₆H₅)₂",
+"atoms": "C12 H10",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:biphenyl_tetracarboxylic_acid_dianhydride",
+"name": "Biphenyl Tetracarboxylic Acid Dianhydride",
+"formula": "C₁₆H₁₆O₆",
+"atoms": "C16 H16 O6",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:bis_azide_crosslinker",
+"name": "Bis-Azide Crosslinker",
+"formula": "C₂₁H₁₈N₆O",
+"atoms": "C21 H18 N6 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:bis_benzonitrile_palladium_ii_chloride",
+"name": "Bis(benzonitrile)palladium(II) Chloride",
+"formula": "(C₆H₅CN)₂PdCl₂",
+"atoms": "C14 Cl2 H10 N2 Pd1",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:bis_sodium_sulfopropyl_disulfide",
+"name": "Bis(Sodium Sulfopropyl) Disulfide",
+"formula": "C₆H₁₅NaO₆S₄",
+"atoms": "C6 H15 Na1 O6 S4",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:biscyclooctadienenickel_zero",
+"name": "Bis(cyclooctadiene)nickel(0)",
+"formula": "Ni(cod)₂",
+"atoms": "C16 H24 Ni1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:bismethylcyclopentadienyl_beryllium",
+"name": "Bis(methylcyclopentadienyl)beryllium",
+"formula": "Be(MeCp)₂",
+"atoms": "Be1 C12 H14",
+"kind": "organometallic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:bismethylcyclopentadienylmanganese",
+"name": "Bis(methylcyclopentadienyl)manganese",
+"formula": "Mn(C₅H₄CH₃)₂",
+"atoms": "C12 H10 Mn1",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:bisphenol_a",
+"name": "Bisphenol A",
+"formula": "C₁₅H₁₆O₂",
+"atoms": "C15 H16 O2",
+"kind": "organic",
+"og": "bisphenol_a",
+"props": "dust+fluid"
+},
+{
+"id": "susy:bisphenol_a_dianhydride",
+"name": "Bisphenol A Dianhydride",
+"formula": "C₃₁H₂₀O₈",
+"atoms": "C31 H20 O8",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:bisphenol_a_diimide_solution",
+"name": "Bisphenol A Diimide",
+"formula": "C₃₃H₂₆O₆N₂(C₅H₉NO)",
+"atoms": "C38 H35 N3 O7",
+"kind": "mixture",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:bistrichloromethylbenzene",
+"name": "1,4-Bis(trichloromethyl)benzene",
+"formula": "C₆H₄(CCl₃)₂",
+"atoms": "C8 Cl6 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:bromobenzene",
+"name": "Bromobenzene",
+"formula": "C₆H₅Br",
+"atoms": "Br1 C6 H5",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:bromomethane",
+"name": "Bromomethane",
+"formula": "CH₃Br",
+"atoms": "Br1 C1 H3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:bromooctane",
+"name": "1-Bromooctane",
+"formula": "C₈H₁₇Br",
+"atoms": "Br1 C8 H17",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:butadiene",
+"name": "Butadiene",
+"formula": "C₄H₆",
+"atoms": "C4 H6",
+"kind": "organic",
+"og": "butadiene",
+"props": "fluid"
+},
+{
+"id": "gregtech:butane",
+"name": "Butane",
+"formula": "C₄H₁₀",
+"atoms": "C4 H10",
+"kind": "organic",
+"og": "butane",
+"props": "fluid"
+},
+{
+"id": "susy:butanediol",
+"name": "1,4-Butanediol",
+"formula": "C₄H₁₀O₂",
+"atoms": "C4 H10 O2",
+"kind": "organic",
+"og": "14_butanediol",
+"props": "fluid"
+},
+{
+"id": "susy:butanone",
+"name": "Butanone",
+"formula": "C₄H₈O",
+"atoms": "C4 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:butene",
+"name": "Butene",
+"formula": "C₄H₈",
+"atoms": "C4 H8",
+"kind": "organic",
+"og": "butene",
+"props": "fluid"
+},
+{
+"id": "susy:butylated_hydroxytoluene",
+"name": "Butylated Hydroxytoluene",
+"formula": "((CH₃)₃C)₂CH₃C₆H₂OH",
+"atoms": "C15 H25 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:butyllithium",
+"name": "n-Butyllithium",
+"formula": "C₄H₉Li",
+"atoms": "C4 H9 Li1",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:butynediol",
+"name": "1,4-Butynediol",
+"formula": "C₄H₆O₂",
+"atoms": "C4 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:butyraldehyde",
+"name": "Butyraldehyde",
+"formula": "C₄H₈O",
+"atoms": "C4 H8 O1",
+"kind": "organic",
+"og": "butyraldehyde",
+"props": "fluid"
+},
+{
+"id": "susy:butyraldol",
+"name": "Butyraldol",
+"formula": "C₈H₁₆O₂",
+"atoms": "C8 H16 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:calcium_acetate",
+"name": "Calcium Acetate",
+"formula": "Ca(CH₃CO₂)₂",
+"atoms": "C4 Ca1 H6 O4",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:calcium_didodecylbenzene_sulfonate",
+"name": "Calcium Didodecylbenzene Sulfonate",
+"formula": "Ca(C₃₀H₅₃SO₃)₂",
+"atoms": "C60 Ca1 H106 O6 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:calcium_dinonylnaphthalene_sulfonate",
+"name": "Calcium Dinonylnaphthalene Sulfonate",
+"formula": "Ca(C₂₈H₄₃SO₃)",
+"atoms": "C56 Ca1 H86 O6 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:calcium_dodecylbenzene_sulfonate",
+"name": "Calcium Dodecylbenzene Sulfonate",
+"formula": "Ca(C₁₈H₃₀SO₃)₂",
+"atoms": "C36 Ca1 H60 O6 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:calcium_salicylate",
+"name": "Calcium Salicylate",
+"formula": "Ca(C₇H₅O₃)₂",
+"atoms": "C14 Ca1 H10 O6",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:capric_acid",
+"name": "Capric Acid",
+"formula": "C₁₀H₂₀O₂",
+"atoms": "C10 H20 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:caprolactam",
+"name": "Caprolactam",
+"formula": "(CH₂)₅C(O)NH",
+"atoms": "C6 H11 N1 O1",
+"kind": "organic",
+"og": "caprolactam",
+"props": "dust"
+},
+{
+"id": "susy:caprolactam_oxime",
+"name": "Caprolactam Oxime",
+"formula": "C₆H₁₁NO",
+"atoms": "C6 H11 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:caprylic_acid",
+"name": "Caprylic Acid",
+"formula": "C₈H₁₆O₂",
+"atoms": "C8 H16 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:capsaicin",
+"name": "Capsaicin",
+"formula": "C₁₈H₂₇NO₃",
+"atoms": "C18 H27 N1 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:cellulose",
+"name": "Cellulose",
+"formula": "[C₆H₇O₂(OH)₃]n",
+"atoms": "C6 H10 O5",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:cellulose_acetate",
+"name": "Cellulose Acetate",
+"formula": "C₇₆H₁₁₄O₄₉",
+"atoms": "C76 H114 O49",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:chlorinated_glycerol",
+"name": "Chlorinated Glycerol",
+"formula": "C₃H₆OCl₂",
+"atoms": "C3 Cl2 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:chloroacetic_acid",
+"name": "Chloroacetic Acid",
+"formula": "C₂H₃ClO₂",
+"atoms": "C2 Cl1 H3 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

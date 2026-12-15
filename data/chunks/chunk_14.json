@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:triethylene_glycol",
+"name": "Triethylene Glycol",
+"formula": "C₆H₁₄O₄",
+"atoms": "C6 H14 O4",
+"kind": "organic",
+"og": "triethylene_glycol",
+"props": "fluid"
+},
+{
+"id": "susy:triethylenediamine",
+"name": "Triethylenediamine",
+"formula": "C₆H₁₂N₂",
+"atoms": "C6 H12 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:triethylenetetramine",
+"name": "Triethylenetetramine",
+"formula": "C₆H₁₈N₄",
+"atoms": "C6 H18 N4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triflic_acid",
+"name": "Triflic Acid",
+"formula": "CF₃SO₃H",
+"atoms": "C1 F3 H1 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trifluoroethanol",
+"name": "2,2,2-Trifluoroethanol",
+"formula": "CF₃CH₂OH",
+"atoms": "C2 F3 H3 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trifluoroethyl_methacrylate",
+"name": "2,2,2-Trifluoroethyl Methacrylate",
+"formula": "CH₂C(CH₃)CO₂CH₂CF₃",
+"atoms": "C6 F3 H7 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimellitic_acid",
+"name": "Trimellitic Acid",
+"formula": "C₉H₆O₆",
+"atoms": "C9 H6 O6",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:trimellitic_anhydride",
+"name": "Trimellitic Anhydride",
+"formula": "C₉H₄O₅",
+"atoms": "C9 H4 O5",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:trimethyl_borate",
+"name": "Trimethyl Borate",
+"formula": "B(OCH₃)₃",
+"atoms": "B1 C3 H9 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethyl_gallium",
+"name": "Trimethylgallium",
+"formula": "Ga(CH₃)₃",
+"atoms": "C3 Ga1 H9",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethyl_indium",
+"name": "Trimethylindium",
+"formula": "In(CH₃)₃",
+"atoms": "C3 H9 In1",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethyl_orthoformate",
+"name": "Trimethyl Orthoformate",
+"formula": "C₄H₁₀O₃",
+"atoms": "C4 H10 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethyl_phosphite",
+"name": "Trimethyl Phosphite",
+"formula": "C₃H₉O₃P",
+"atoms": "C3 H9 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethylaluminium",
+"name": "Trimethylaluminium",
+"formula": "Al(CH₃)₃",
+"atoms": "Al1 C3 H9",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethylamine",
+"name": "Trimethylamine",
+"formula": "C₃H₉N",
+"atoms": "C3 H9 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethylolpropane",
+"name": "Trimethylolpropane",
+"formula": "C₆H₁₄O₃",
+"atoms": "C6 H14 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:trimethylolpropane_triacrylate",
+"name": "Trimethylolpropane Triacrylate",
+"formula": "C₁₅H₂₀O₆",
+"atoms": "C15 H20 O6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethylpentylphosphinic_acid",
+"name": "Trimethylpentylphosphinic Acid",
+"formula": "C₁₆H₃₅O₂P",
+"atoms": "C16 H35 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethylsilane",
+"name": "Trimethylsilane",
+"formula": "(CH₃)₃SiH",
+"atoms": "C3 H9 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trimethylsilyl_chloride",
+"name": "Trimethylsilyl Chloride",
+"formula": "C₃H₉SiCl",
+"atoms": "C3 Cl1 H9 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:trioctylamine",
+"name": "Trioctylamine",
+"formula": "C₂₄H₅₁N",
+"atoms": "C24 H51 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:triphenylphosphine",
+"name": "Triphenylphosphine",
+"formula": "C₁₈H₁₅P",
+"atoms": "C18 H15 P4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:triphenylphosphine_dichloride",
+"name": "Triphenylphosphine Dichloride",
+"formula": "C₁₈H₁₅Cl₂P",
+"atoms": "C18 Cl2 H15 P4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:triphenylphosphine_oxide",
+"name": "Triphenylphosphine Oxide",
+"formula": "C₁₈H₁₅OP",
+"atoms": "C18 H15 O1 P4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:triphenylsulfonium_triflate",
+"name": "Triphenylsulfonium Triflate",
+"formula": "(C₁₈H₁₅S)(CF₃SO₃)",
+"atoms": "C19 F3 H15 O3 S2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:tripropylamine",
+"name": "Tripropylamine",
+"formula": "C₉H₂₁N",
+"atoms": "C9 H21 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tripropylene",
+"name": "Tripropylene",
+"formula": "C₉H₁₈",
+"atoms": "C9 H18",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:tris_two_ethylhexyl_phosphate",
+"name": "Tris(2-Ethylhexyl) Phosphate",
+"formula": "C₂₄H₅₁O₄P",
+"atoms": "C24 H51 O4 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:trona",
+"name": "Trona",
+"formula": "Na₃C₂H(H₂O)₂O₆",
+"atoms": "C2 H5 Na3 O8",
+"kind": "mixture",
+"og": "",
+"props": "dust+ore"
+},
+{
+"id": "susy:two_amino_one_naphthol",
+"name": "2-Amino-1-Naphthol",
+"formula": "C₁₀H₉ON",
+"atoms": "C10 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_aminoanthracene",
+"name": "2-Aminoanthracene",
+"formula": "C₁₄H₁₁N",
+"atoms": "C14 H11 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_aminoanthraquinone",
+"name": "2-Aminoanthraquinone",
+"formula": "C₁₄H₉NO₂",
+"atoms": "C14 H9 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_aminopyrimidine",
+"name": "2-Aminopyrimidine",
+"formula": "C₄H₅N₃",
+"atoms": "C4 H5 N3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_butanol",
+"name": "2-Butanol",
+"formula": "C₄H₁₀O",
+"atoms": "C4 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_butene",
+"name": "2-Butene",
+"formula": "C₄H₈",
+"atoms": "C4 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_butoxyethanol",
+"name": "2-Butoxyethanol",
+"formula": "C₆H₁₄O₂",
+"atoms": "C6 H14 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_chloroanthraquinone",
+"name": "2-Chloroanthraquinone",
+"formula": "C₁₄H₇O₂Cl",
+"atoms": "C14 Cl1 H7 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:two_chloronitrobenzene",
+"name": "2-Chloronitrobenzene",
+"formula": "C₆H₄ClNO₂",
+"atoms": "C6 Cl1 H4 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:two_cyclohexenylcyclohexanone",
+"name": "2-(1-Cyclohexenyl)cyclohexanone",
+"formula": "C₁₂H₁₈O",
+"atoms": "C12 H18 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethyl_one_hexene",
+"name": "2-Ethyl-1-hexene",
+"formula": "C₈H₁₆",
+"atoms": "C8 H16",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethyl_one_three_hexanediol",
+"name": "2-Ethyl-1,3-Hexanediol",
+"formula": "C₈H₁₈O₂",
+"atoms": "C8 H18 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethyl_two_hexenal",
+"name": "2-Ethyl-2-Hexenal",
+"formula": "C₈H₁₄O",
+"atoms": "C8 H14 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethylanthrahydroquinone",
+"name": "2-Ethylanthrahydroquinone",
+"formula": "C₁₆H₁₄O₂",
+"atoms": "C16 H14 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:two_ethylanthraquinone",
+"name": "2-Ethylanthraquinone",
+"formula": "C₁₆H₁₂O₂",
+"atoms": "C16 H12 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+}
+]

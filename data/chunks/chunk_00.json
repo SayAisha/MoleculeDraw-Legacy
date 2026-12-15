@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:abietic_acid",
+"name": "Abietic Acid",
+"formula": "C₂₀H₃₀O₂",
+"atoms": "C20 H30 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:acetamide",
+"name": "Acetamide",
+"formula": "C₂H₅NO",
+"atoms": "C2 H5 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:acetanilide",
+"name": "Acetanilide",
+"formula": "C₈H₉NO",
+"atoms": "C8 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:acetic_acid",
+"name": "Acetic Acid",
+"formula": "C₂H₄O₂",
+"atoms": "C2 H4 O2",
+"kind": "organic",
+"og": "acetic_acid",
+"props": "fluid"
+},
+{
+"id": "gregtech:acetone",
+"name": "Acetone",
+"formula": "C₃H₆O",
+"atoms": "C3 H6 O1",
+"kind": "organic",
+"og": "acetone",
+"props": "fluid"
+},
+{
+"id": "susy:acetone_cyanohydrin",
+"name": "Acetone Cyanohydrin",
+"formula": "C₄H₇NO",
+"atoms": "C4 H7 N1 O1",
+"kind": "organic",
+"og": "acetone_cyanohydrin",
+"props": "fluid"
+},
+{
+"id": "susy:acetonitrile",
+"name": "Acetonitrile",
+"formula": "C₂H₃N",
+"atoms": "C2 H3 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:acetylacetone",
+"name": "Acetylacetone",
+"formula": "C₅H₈O₂",
+"atoms": "C5 H8 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:acetylene",
+"name": "Acetylene",
+"formula": "C₂H₂",
+"atoms": "C2 H2",
+"kind": "organic",
+"og": "acetylene",
+"props": "fluid"
+},
+{
+"id": "susy:acrolein",
+"name": "Acrolein",
+"formula": "C₃H₄O",
+"atoms": "C3 H4 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:acrylic_acid",
+"name": "Acrylic Acid",
+"formula": "C₃H₄O₂",
+"atoms": "C3 H4 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:acrylonitrile",
+"name": "Acrylonitrile",
+"formula": "C₃H₃N",
+"atoms": "C3 H3 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:acryloyl_chloride",
+"name": "Acryloyl Chloride",
+"formula": "CH₂CHCOCl",
+"atoms": "C3 Cl1 H3 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:adamantane",
+"name": "Adamantane",
+"formula": "C₁₀H₁₆",
+"atoms": "C10 H16",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:adamantanone",
+"name": "Adamantanone",
+"formula": "C₁₀H₁₄O",
+"atoms": "C10 H14 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:adipic_acid",
+"name": "Adipic Acid",
+"formula": "C₆H₁₀O₄",
+"atoms": "C6 H10 O4",
+"kind": "organic",
+"og": "adipic_acid",
+"props": "dust"
+},
+{
+"id": "susy:agpd_conductive_ink",
+"name": "Silver-Palladium Conductive Ink",
+"formula": "Ag(C₂H₆O)",
+"atoms": "Ag1 C2 H6 O1",
+"kind": "mixture",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:alkali_cellulose",
+"name": "Alkali Cellulose",
+"formula": "[C₆H₇O₂(OH)₂ONa]n",
+"atoms": "C6 H9 Na1 O5",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:alkali_fused_wulfenite",
+"name": "Alkali Fused Wulfenite",
+"formula": "[Pb(OH)₂](Na₂MoO₄)",
+"atoms": "H2 Mo1 Na2 O6 Pb1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:allyl_alcohol",
+"name": "Allyl Alcohol",
+"formula": "C₃H₆O",
+"atoms": "C3 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:allyl_chloride",
+"name": "Allyl Chloride",
+"formula": "C₃H₅Cl",
+"atoms": "C3 Cl1 H5",
+"kind": "mixture",
+"og": "allyl_chloride",
+"props": "fluid"
+},
+{
+"id": "susy:alpha_bromo_gamma_butyrolactone",
+"name": "alpha-Bromo-gamma-Butyrolactone",
+"formula": "C₄H₅BrO₂",
+"atoms": "Br1 C4 H5 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:alpha_hydroxy_gamma_butyrolactone",
+"name": "alpha-Hydroxy-gamma-Butyrolactone",
+"formula": "C₄H₆O₃",
+"atoms": "C4 H6 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:alpha_methacryloxy_gamma_butyrolactone",
+"name": "alpha-Methacryloxy-gamma-Butyrolactone",
+"formula": "C₈H₁₀O₄",
+"atoms": "C8 H10 O4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:alpha_pinene",
+"name": "alpha-Pinene",
+"formula": "C₁₀H₁₆",
+"atoms": "C10 H16",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:alpha_terpinene",
+"name": "alpha-Terpinene",
+"formula": "C₁₀H₁₆",
+"atoms": "C10 H16",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:aluminium_isopropoxide",
+"name": "Aluminium Isopropoxide",
+"formula": "Al(C₃H₇O)₃",
+"atoms": "Al1 C9 H21 O3",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:aluminium_phenolate",
+"name": "Aluminium Phenolate",
+"formula": "Al(OC₆H₅)₃",
+"atoms": "Al1 C18 H15 O3",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:aminoethylpiperazine",
+"name": "Aminoethylpiperazine",
+"formula": "C₆H₁₅N₃",
+"atoms": "C6 H15 N3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:ammonium_bifluoride",
+"name": "Ammonium Bifluoride",
+"formula": "[NH₄][HF₂]",
+"atoms": "F2 H5 N1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:ammonium_carbonate",
+"name": "Ammonium Carbonate",
+"formula": "(NH₄)₂CO₃",
+"atoms": "C1 H8 N2 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:ammonium_hexachloroplatinate",
+"name": "Ammonium Hexachloroplatinate",
+"formula": "(NH₄)₂[PtCl₆]",
+"atoms": "Cl6 H8 N2 Pt1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:ammonium_thiocyanate",
+"name": "Ammonium Thiocyanate",
+"formula": "NH₄SCN",
+"atoms": "C1 H4 N2 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:amoco_isophthalic_acid",
+"name": "Amoco Isophthalic Acid",
+"formula": "C₈H₆O₄",
+"atoms": "C8 H6 O4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:amoco_terephthalic_acid",
+"name": "Amoco Terephthalic Acid",
+"formula": "C₈H₆O₄",
+"atoms": "C8 H6 O4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:anthracene",
+"name": "Anthracene",
+"formula": "C₁₄H₁₀",
+"atoms": "C14 H10",
+"kind": "organic",
+"og": "anthracene",
+"props": "dust"
+},
+{
+"id": "susy:azobisisobutyronitrile",
+"name": "Azobisisobutyronitrile (AIBN)",
+"formula": "C₈H₁₂N₄",
+"atoms": "C8 H12 N4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:azurite",
+"name": "Azurite",
+"formula": "Cu₃(CO₃)₂(OH)₂",
+"atoms": "C2 Cu3 H2 O8",
+"kind": "organometallic",
+"og": "",
+"props": "dust+gem"
+},
+{
+"id": "susy:benzal_chloride",
+"name": "Benzal Chloride",
+"formula": "C₇H₆Cl₂",
+"atoms": "C7 Cl2 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:benzaldehyde",
+"name": "Benzaldehyde",
+"formula": "C₇H₆O",
+"atoms": "C7 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:benzene",
+"name": "Benzene",
+"formula": "C₆H₆",
+"atoms": "C6 H6",
+"kind": "organic",
+"og": "benzene",
+"props": "fluid"
+},
+{
+"id": "susy:benzenediazonium_fluoride",
+"name": "Benzenediazonium Fluoride",
+"formula": "C₅H₅N₂F",
+"atoms": "C5 F1 H5 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:benzenesulfonic_acid",
+"name": "Benzenesulfonic Acid",
+"formula": "C₆H₆O₃S",
+"atoms": "C6 H6 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:benzonitrile",
+"name": "Benzonitrile",
+"formula": "C₆H₅CN",
+"atoms": "C7 H5 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

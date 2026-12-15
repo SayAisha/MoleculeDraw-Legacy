@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:kapton_e",
+"name": "Kapton E",
+"formula": "[C₂₂H₁₀N₂O₅]n",
+"atoms": "C22 H10 N2 O5",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:kapton_k",
+"name": "Kapton K",
+"formula": "[C₂₂H₁₀N₂O₅]n",
+"atoms": "C22 H10 N2 O5",
+"kind": "polymer",
+"og": "kapton_k",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:kevlar",
+"name": "Kevlar",
+"formula": "[COC₆H₄CONHC₆H₄NH]n",
+"atoms": "C14 H10 N2 O2",
+"kind": "polymer",
+"og": "",
+"props": ""
+},
+{
+"id": "susy:lactic_acid",
+"name": "Lactic Acid",
+"formula": "C₃H₆O₃",
+"atoms": "C3 H6 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:lauric_acid",
+"name": "Lauric Acid",
+"formula": "C₁₂H₂₄O₂",
+"atoms": "C12 H24 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:limonene",
+"name": "Limonene",
+"formula": "C₁₀H₁₆",
+"atoms": "C10 H16",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:linoleic_acid",
+"name": "Linoleic Acid",
+"formula": "C₁₈H₃₂O₂",
+"atoms": "C18 H32 O2",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:liquid_methane",
+"name": "Liquid Methane",
+"formula": "CH₄",
+"atoms": "C1 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:lithium_dioctylcopper",
+"name": "Lithium Dioctylcopper (Gilman Reagent)",
+"formula": "C₁₆H₃₄CuLi",
+"atoms": "C16 Cu1 H34 Li1",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:loaded_carbon",
+"name": "Loaded Carbon",
+"formula": "(Na[Au(CN)₂])C",
+"atoms": "Au1 C3 N2 Na1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:maleic_anhydride",
+"name": "Maleic Anhydride",
+"formula": "C₄H₂O₃",
+"atoms": "C4 H2 O3",
+"kind": "organic",
+"og": "maleic_anhydride",
+"props": "dust"
+},
+{
+"id": "susy:melamine",
+"name": "Melamine",
+"formula": "C₃H₆N₆",
+"atoms": "C3 H6 N6",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:mercaptobenzothiazole",
+"name": "Mercaptobenzothiazole",
+"formula": "C₇H₅NS₂",
+"atoms": "C7 H5 N1 S2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:meta_chlorobenzoyl_chloride",
+"name": "m-Chlorobenzoyl Chloride",
+"formula": "C₇H₄OCl₂",
+"atoms": "C7 Cl2 H4 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:meta_chloroperoxybenzoic_acid",
+"name": "m-Chloroperoxybenzoic Acid",
+"formula": "C₇H₅ClO₃",
+"atoms": "C7 Cl1 H5 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:meta_cresol",
+"name": "m-Cresol",
+"formula": "C₇H₈O",
+"atoms": "C7 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:meta_diisopropylbenzene",
+"name": "m-Diisopropylbenzene",
+"formula": "C₁₂H₁₈",
+"atoms": "C12 H18",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:meta_phenylenediamine",
+"name": "m-Phenylenediamine",
+"formula": "C₆H₄(NH₂)₂",
+"atoms": "C6 H8 N2",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:meta_xylene",
+"name": "m-Xylene",
+"formula": "C₈H₁₀",
+"atoms": "C8 H10",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:metallized_bopet",
+"name": "Metallized BOPET",
+"formula": "C₁₀H₆O₄Au",
+"atoms": "Au1 C10 H6 O4",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:methacrylamide_sulfate",
+"name": "Methacrylamide Sulfate",
+"formula": "C₄H₉NO₅S",
+"atoms": "C4 H9 N1 O5 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:methacrylic_acid",
+"name": "Methacrylic Acid",
+"formula": "C₄H₆O₂",
+"atoms": "C4 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methacryloyl_chloride",
+"name": "Methacryloyl Chloride",
+"formula": "CH₂C(CH₃)COCl",
+"atoms": "C4 Cl1 H5 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:methane",
+"name": "Methane",
+"formula": "CH₄",
+"atoms": "C1 H4",
+"kind": "organic",
+"og": "methane",
+"props": "fluid"
+},
+{
+"id": "susy:methanesulfonic_acid",
+"name": "Methanesulfonic Acid",
+"formula": "CH₄O₃S",
+"atoms": "C1 H4 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:methanol",
+"name": "Methanol",
+"formula": "CH₄O",
+"atoms": "C1 H4 O1",
+"kind": "organic",
+"og": "methanol",
+"props": "fluid"
+},
+{
+"id": "susy:methoxyperfluorobutane",
+"name": "Methoxyperfluorobutane",
+"formula": "C₄F₉OCH₃",
+"atoms": "C5 F9 H3 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:methyl_acetate",
+"name": "Methyl Acetate",
+"formula": "C₃H₆O₂",
+"atoms": "C3 H6 O2",
+"kind": "organic",
+"og": "methyl_acetate",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_carbitol",
+"name": "Methyl Carbitol",
+"formula": "C₅H₁₂O₃",
+"atoms": "C5 H12 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_diethylphosphinate",
+"name": "Methyl Diethylphosphinate",
+"formula": "C₅H₁₃O₂P",
+"atoms": "C5 H13 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_isobutyl_carbinol",
+"name": "Methyl Isobutyl Carbinol (MIBC)",
+"formula": "C₆H₁₄O",
+"atoms": "C6 H14 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_isobutyl_ketone",
+"name": "Methyl Isobutyl Ketone (MIBK)",
+"formula": "C₆H₁₂O",
+"atoms": "C6 H12 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_methacrylate",
+"name": "Methyl Methacrylate",
+"formula": "C₅H₈O₂",
+"atoms": "C5 H8 O2",
+"kind": "organic",
+"og": "methyl_methacrylate",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_para_toluate",
+"name": "Methyl p-Toluate",
+"formula": "C₉H₁₀O₂",
+"atoms": "C9 H10 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_tert_butyl_ether",
+"name": "Methyl tert-Butyl Ether (MTBE)",
+"formula": "C₅H₁₂O",
+"atoms": "C5 H12 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyl_vinyl_ether",
+"name": "Methyl Vinyl Ether",
+"formula": "C₃H₆O",
+"atoms": "C3 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylamine",
+"name": "Methylamine",
+"formula": "CH₃NH₂",
+"atoms": "C1 H5 N1",
+"kind": "organic",
+"og": "methylamine",
+"props": "fluid"
+},
+{
+"id": "susy:methylbutenol",
+"name": "Methylbutenol",
+"formula": "C₅H₁₀O",
+"atoms": "C5 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylbutynol",
+"name": "Methylbutynol",
+"formula": "C₅H₈O",
+"atoms": "C5 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylcyclopentadiene",
+"name": "Methylcyclopentadiene",
+"formula": "C₅H₄CH₃",
+"atoms": "C6 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylcyclopentadienylmanganese_tricarbonyl",
+"name": "Methylcyclopentadienylmanganese Tricarbonyl",
+"formula": "(C₅H₄CH₃)Mn(CO)₃",
+"atoms": "C9 H7 Mn1 O3",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyldichlorophosphine",
+"name": "Methyl Dichlorophosphine",
+"formula": "CH₃Cl₂P",
+"atoms": "C1 Cl2 H3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methyldichlorosilane",
+"name": "Methyldichlorosilane",
+"formula": "CH₃Cl₂SiH",
+"atoms": "C1 Cl2 H4 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:methylene_diphenyl_diisocyanate",
+"name": "Methylene Diphenyl Diisocyanate",
+"formula": "C₁₅H₁₀N₂O₂",
+"atoms": "C15 H10 N2 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+}
+]

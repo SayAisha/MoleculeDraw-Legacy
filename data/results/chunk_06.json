@@ -1,0 +1,421 @@
+[
+ {
+  "id": "gregtech:gtfo_sodium_stearate",
+  "verdict": "draw",
+  "smiles": "[Na+].CCCCCCCCCCCCCCCCCC(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:gtfo_stearin",
+  "verdict": "skip",
+  "reason": "Too large for a tooltip drawing (63 heavy atoms, three C18 chains)",
+  "smiles": "CCCCCCCCCCCCCCCCCC(=O)OCC(OC(=O)CCCCCCCCCCCCCCCCC)COC(=O)CCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Tristearin (glyceryl tristearate)"
+ },
+ {
+  "id": "gregtech:gtfo_x_phenothiazine_ii_propyl_chloride",
+  "verdict": "draw",
+  "smiles": "ClCCCN1c2ccccc2Sc2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Interpreted as 10-(3-chloropropyl)phenothiazine; formula matches"
+ },
+ {
+  "id": "susy:guanidinium_chloride",
+  "verdict": "draw",
+  "smiles": "NC(N)=[NH2+].[Cl-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:guanidinium_nitrate",
+  "verdict": "draw",
+  "smiles": "NC(N)=[NH2+].[O-][N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hexafluorobutadiene",
+  "verdict": "draw",
+  "smiles": "FC(F)=C(F)C(F)=C(F)F",
+  "polymer": false,
+  "og_file": "hexafluorobutadiene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Hexafluoro-1,3-butadiene"
+ },
+ {
+  "id": "susy:hexafluoroisopropanol",
+  "verdict": "draw",
+  "smiles": "OC(C(F)(F)F)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hexafluoroisopropyl_methacrylate",
+  "verdict": "draw",
+  "smiles": "C=C(C)C(=O)OC(C(F)(F)F)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hexamethoxymethylmelamine",
+  "verdict": "draw",
+  "smiles": "COCN(COC)c1nc(N(COC)COC)nc(N(COC)COC)n1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hexamethyldisilazane",
+  "verdict": "draw",
+  "smiles": "C[Si](C)(C)N[Si](C)(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hexamethylenetetramine",
+  "verdict": "draw",
+  "smiles": "C1N2CN3CN1CN(C2)C3",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hexane",
+  "verdict": "draw",
+  "smiles": "CCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hot_compressed_chlorodifluoromethane",
+  "verdict": "draw",
+  "smiles": "FC(F)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of R-22"
+ },
+ {
+  "id": "susy:hot_compressed_propane",
+  "verdict": "draw",
+  "smiles": "CCC",
+  "polymer": false,
+  "og_file": "propane",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of propane"
+ },
+ {
+  "id": "susy:hot_compressed_tetrafluoroethane",
+  "verdict": "draw",
+  "smiles": "FCC(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1,1,1,2-Tetrafluoroethane (R-134a); process-state variant"
+ },
+ {
+  "id": "susy:hot_hp_benzene",
+  "verdict": "draw",
+  "smiles": "c1ccccc1",
+  "polymer": false,
+  "og_file": "benzene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of benzene"
+ },
+ {
+  "id": "susy:hot_hp_methane",
+  "verdict": "draw",
+  "smiles": "C",
+  "polymer": false,
+  "og_file": "methane",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of methane"
+ },
+ {
+  "id": "susy:hot_hp_propene",
+  "verdict": "draw",
+  "smiles": "C=CC",
+  "polymer": false,
+  "og_file": "propene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of propene"
+ },
+ {
+  "id": "susy:hp_benzene",
+  "verdict": "draw",
+  "smiles": "c1ccccc1",
+  "polymer": false,
+  "og_file": "benzene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of benzene"
+ },
+ {
+  "id": "susy:hp_methane",
+  "verdict": "draw",
+  "smiles": "C",
+  "polymer": false,
+  "og_file": "methane",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of methane"
+ },
+ {
+  "id": "susy:hp_propene",
+  "verdict": "draw",
+  "smiles": "C=CC",
+  "polymer": false,
+  "og_file": "propene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Process-state variant of propene"
+ },
+ {
+  "id": "susy:hydrogen_dodecyl_sulfate",
+  "verdict": "draw",
+  "smiles": "CCCCCCCCCCCCOS(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hydrogenated_styrene_butadiene_rubber",
+  "verdict": "draw",
+  "smiles": "[*]C(c1ccccc1)CCCCCCCCCCCCC[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Idealized: one styrene unit plus three hydrogenated butadiene (C4H8) units; real material is a block/random copolymer"
+ },
+ {
+  "id": "susy:hydrogenated_styrene_isoprene_rubber",
+  "verdict": "draw",
+  "smiles": "[*]CC(c1ccccc1)CC(C)CCCC(C)CCCC(C)CC[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Idealized: one styrene unit plus three hydrogenated isoprene (C5H10) units; real material is a block copolymer"
+ },
+ {
+  "id": "susy:hydroquinone",
+  "verdict": "draw",
+  "smiles": "Oc1ccc(O)cc1",
+  "polymer": false,
+  "og_file": "hydroquinone",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hydroxypropyl_methacrylate",
+  "verdict": "draw",
+  "smiles": "C=C(C)C(=O)OCC(C)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:hydrozincite",
+  "verdict": "skip",
+  "reason": "Mineral (basic zinc carbonate lattice), no discrete molecule",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:iridium_acetylacetonate",
+  "verdict": "draw",
+  "smiles": "[Ir+3].CC([O-])=CC(C)=O.CC([O-])=CC(C)=O.CC([O-])=CC(C)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Ir(acac)3 drawn as ion set (Ir3+ with three enolate acac ligands); actual complex is octahedral chelate"
+ },
+ {
+  "id": "susy:iron_oxalate_dihydrate",
+  "verdict": "draw",
+  "smiles": "[Fe+2].[O-]C(=O)C(=O)[O-].O.O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Iron(II) oxalate dihydrate; coordination polymer in solid state"
+ },
+ {
+  "id": "susy:isoamyl_alcohol",
+  "verdict": "draw",
+  "smiles": "CC(C)CCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "3-Methylbutan-1-ol"
+ },
+ {
+  "id": "susy:isobutane",
+  "verdict": "draw",
+  "smiles": "CC(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isobutyl_alcohol",
+  "verdict": "draw",
+  "smiles": "CC(C)CO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isobutylene",
+  "verdict": "draw",
+  "smiles": "C=C(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isobutyraldehyde",
+  "verdict": "draw",
+  "smiles": "CC(C)C=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isodecanal",
+  "verdict": "draw",
+  "smiles": "CC(C)CCCCCCC=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "low",
+  "note": "Industrial isodecanal is a mixture of branched C10 aldehydes; 8-methylnonanal drawn as representative isomer"
+ },
+ {
+  "id": "susy:isodecanol",
+  "verdict": "draw",
+  "smiles": "CC(C)CCCCCCCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "low",
+  "note": "Industrial isodecanol is a mixture of branched C10 alcohols; 8-methylnonan-1-ol drawn as representative isomer"
+ },
+ {
+  "id": "susy:isooctane",
+  "verdict": "draw",
+  "smiles": "CC(C)CC(C)(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2,2,4-Trimethylpentane"
+ },
+ {
+  "id": "susy:isophthalic_acid",
+  "verdict": "draw",
+  "smiles": "OC(=O)c1cccc(c1)C(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isophthaloyl_chloride",
+  "verdict": "draw",
+  "smiles": "ClC(=O)c1cccc(c1)C(Cl)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:isoprene",
+  "verdict": "draw",
+  "smiles": "C=C(C)C=C",
+  "polymer": false,
+  "og_file": "isoprene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isopropenyl_acetate",
+  "verdict": "draw",
+  "smiles": "CC(=O)OC(C)=C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isopropyl_alcohol",
+  "verdict": "draw",
+  "smiles": "CC(C)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:isopropyl_thiol",
+  "verdict": "draw",
+  "smiles": "CC(C)S",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Propane-2-thiol"
+ },
+ {
+  "id": "susy:isopropylamine",
+  "verdict": "draw",
+  "smiles": "CC(C)N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ }
+]

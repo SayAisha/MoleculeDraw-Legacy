@@ -1,0 +1,451 @@
+[
+ {
+  "id": "susy:triethylene_glycol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCCOCCOCCO",
+  "polymer": false,
+  "og_file": "triethylene_glycol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:triethylenediamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C1CN2CCN1CC2",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:triethylenetetramine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "NCCNCCNCCN",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:triflic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OS(=O)(=O)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SuSy formula CF3SO3H equals real."
+ },
+ {
+  "id": "susy:trifluoroethanol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OCC(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trifluoroethyl_methacrylate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(=C)C(=O)OCC(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimellitic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "OC(=O)c1ccc(C(=O)O)c(C(=O)O)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimellitic_anhydride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C1OC(=O)c2ccc(C(=O)O)cc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethyl_borate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "B(OC)(OC)OC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethyl_gallium",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[Ga](C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Monomeric organometallic."
+ },
+ {
+  "id": "susy:trimethyl_indium",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[In](C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethyl_orthoformate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COC(OC)OC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethyl_phosphite",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "COP(OC)OC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethylaluminium",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[Al](C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Drawn as monomer; real compound exists as Al2Me6 dimer with bridging methyls."
+ },
+ {
+  "id": "susy:trimethylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CN(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethylolpropane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCC(CO)(CO)CO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethylolpropane_triacrylate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCC(COC(=O)C=C)(COC(=O)C=C)COC(=O)C=C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethylpentylphosphinic_acid",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC(C)(C)CC(C)CP(=O)(O)CC(C)CC(C)(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trimethylsilane",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[SiH](C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SuSy formula string (CH3)3SiH = C3H10Si matches; parsed atoms (H9) dropped the Si-H."
+ },
+ {
+  "id": "susy:trimethylsilyl_chloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C[Si](C)(C)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:trioctylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCCCCCN(CCCCCCCC)CCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:triphenylphosphine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "P(c1ccccc1)(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:triphenylphosphine_dichloride",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Cl[P](Cl)(c1ccccc1)(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Drawn covalent (R3PCl2); in the solid state it is often [Ph3PCl]+Cl-."
+ },
+ {
+  "id": "susy:triphenylphosphine_oxide",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=P(c1ccccc1)(c1ccccc1)c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:triphenylsulfonium_triflate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[S+](c1ccccc1)(c1ccccc1)c1ccccc1.[O-]S(=O)(=O)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Ion pair as sulfonium cation + triflate anion."
+ },
+ {
+  "id": "susy:tripropylamine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCN(CCC)CCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:tripropylene",
+  "verdict": "skip",
+  "reason": "Propylene trimer is a mixture of branched C9 alkene isomers; no single structure.",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:tris_two_ethylhexyl_phosphate",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCC(CC)COP(=O)(OCC(CC)CCCC)OCC(CC)CCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:trona",
+  "verdict": "skip",
+  "reason": "Mineral / ionic lattice (sodium sesquicarbonate dihydrate), no discrete molecule.",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_amino_one_naphthol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc2ccccc2c1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_aminoanthracene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc2cc3ccccc3cc2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_aminoanthraquinone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ccc2C(=O)c3ccccc3C(=O)c2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_aminopyrimidine",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Nc1ncccn1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_butanol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCC(C)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_butene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CC=CC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "Double-bond geometry omitted (cis/trans mixture)."
+ },
+ {
+  "id": "susy:two_butoxyethanol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCCOCCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_chloroanthraquinone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "Clc1ccc2C(=O)c3ccccc3C(=O)c2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_chloronitrobenzene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "[O-][N+](=O)c1ccccc1Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_cyclohexenylcyclohexanone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "O=C1CCCCC1C1=CCCCC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethyl_one_hexene",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "C=C(CC)CCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethyl_one_three_hexanediol",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCC(O)C(CC)CO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethyl_two_hexenal",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCCC=C(CC)C=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethylanthrahydroquinone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCc1ccc2c(O)c3ccccc3c(O)c2c1",
+  "polymer": false,
+  "og_file": "ethyl_anthra_hydro_quinone",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Drawn as 9,10-dihydroxy-2-ethylanthracene (hydroquinone form); og match assumed."
+ },
+ {
+  "id": "susy:two_ethylanthraquinone",
+  "verdict": "draw",
+  "reason": "",
+  "smiles": "CCc1ccc2C(=O)c3ccccc3C(=O)c2c1",
+  "polymer": false,
+  "og_file": "ethyl_anthra_quinone",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "og has both ethyl_anthra_quinone and ethylanthraquinone; chose ethyl_anthra_quinone (assumed 2-ethyl), unverified."
+ }
+]

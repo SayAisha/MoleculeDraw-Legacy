@@ -1,0 +1,398 @@
+[
+{
+"id": "gregtech:gtfo_sodium_stearate",
+"name": "Sodium Stearate (Soap)",
+"formula": "C₁₇H₃₅COONa",
+"atoms": "C18 H35 Na1 O2",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_stearin",
+"name": "Liquid Fat (Stearin)",
+"formula": "C₅₇H₁₁₀O₆",
+"atoms": "C57 H110 O6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_x_phenothiazine_ii_propyl_chloride",
+"name": "10-Phenothiazine-2-propyl chloride",
+"formula": "C₁₅H₁₄NSCl",
+"atoms": "C15 Cl1 H14 N1 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:guanidinium_chloride",
+"name": "Guanidinium Chloride",
+"formula": "CH₆ClN₃",
+"atoms": "C1 Cl1 H6 N3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:guanidinium_nitrate",
+"name": "Guanidinium Nitrate",
+"formula": "CH₆N₄O₃",
+"atoms": "C1 H6 N4 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:hexafluorobutadiene",
+"name": "Hexafluorobutadiene",
+"formula": "C₄F₆",
+"atoms": "C4 F6",
+"kind": "inorganic",
+"og": "hexafluorobutadiene",
+"props": "fluid"
+},
+{
+"id": "susy:hexafluoroisopropanol",
+"name": "Hexafluoroisopropanol",
+"formula": "(CF₃)₂CHOH",
+"atoms": "C3 F6 H2 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hexafluoroisopropyl_methacrylate",
+"name": "Hexafluoroisopropyl Methacrylate",
+"formula": "CH₂C(CH₃)CO₂CH(CF₃)₂",
+"atoms": "C7 F6 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hexamethoxymethylmelamine",
+"name": "Hexamethoxymethylmelamine",
+"formula": "C₁₅H₃₀N₆O₆",
+"atoms": "C15 H30 N6 O6",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:hexamethyldisilazane",
+"name": "Hexamethyldisilazane",
+"formula": "C₆H₁₉NSi₂",
+"atoms": "C6 H19 N1 Si2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hexamethylenetetramine",
+"name": "Hexamethylenetetramine (HMTA)",
+"formula": "C₆H₁₂N₄",
+"atoms": "C6 H12 N4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:hexane",
+"name": "Hexane",
+"formula": "C₆H₁₄",
+"atoms": "C6 H14",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hot_compressed_chlorodifluoromethane",
+"name": "Hot Compressed Chlorodifluoromethane (R-22)",
+"formula": "CHClF₂",
+"atoms": "C1 Cl1 F2 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hot_compressed_propane",
+"name": "Hot Compressed Propane",
+"formula": "C₃H₈",
+"atoms": "C3 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hot_compressed_tetrafluoroethane",
+"name": "Hot Compressed Tetrafluoroethane (R-134a)",
+"formula": "C₂H₂F₄",
+"atoms": "C2 F4 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hot_hp_benzene",
+"name": "Hot High-Pressure Benzene",
+"formula": "C₆H₆",
+"atoms": "C6 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hot_hp_methane",
+"name": "Hot High-Pressure Methane",
+"formula": "CH₄",
+"atoms": "C1 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hot_hp_propene",
+"name": "Hot High-Pressure Propene",
+"formula": "C₃H₆",
+"atoms": "C3 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hp_benzene",
+"name": "High-Pressure Benzene",
+"formula": "C₆H₆",
+"atoms": "C6 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hp_methane",
+"name": "High-Pressure Methane",
+"formula": "CH₄",
+"atoms": "C1 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hp_propene",
+"name": "High-Pressure Propene",
+"formula": "C₃H₆",
+"atoms": "C3 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hydrogen_dodecyl_sulfate",
+"name": "Hydrogen Dodecyl Sulfate",
+"formula": "C₁₂H₂₆SO₄",
+"atoms": "C12 H26 O4 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:hydrogenated_styrene_butadiene_rubber",
+"name": "Hydrogenated Styrene-Butadiene Rubber",
+"formula": "(C₄H₈)₃C₈H₈",
+"atoms": "C20 H32",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:hydrogenated_styrene_isoprene_rubber",
+"name": "Hydrogenated Styrene-Isoprene Rubber",
+"formula": "(C₅H₁₀)₃(C₈H₈)",
+"atoms": "C23 H38",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:hydroquinone",
+"name": "Hydroquinone",
+"formula": "C₆H₆O₂",
+"atoms": "C6 H6 O2",
+"kind": "organic",
+"og": "hydroquinone",
+"props": "dust"
+},
+{
+"id": "susy:hydroxypropyl_methacrylate",
+"name": "2-Hydroxypropyl Methacrylate",
+"formula": "CH₂C(CH₃)CO₂CH₂CH(OH)CH₃",
+"atoms": "C7 H12 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:hydrozincite",
+"name": "Hydrozincite",
+"formula": "Zn₅(CO₃)₂(OH)₆",
+"atoms": "C2 H6 O12 Zn5",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:iridium_acetylacetonate",
+"name": "Iridium Acetylacetonate",
+"formula": "Ir(acac)₃",
+"atoms": "C15 H21 Ir1 O6",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:iron_oxalate_dihydrate",
+"name": "Iron Oxalate Dihydrate",
+"formula": "FeC₂O₄*(H₂O)₂",
+"atoms": "C2 Fe1 H4 O6",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:isoamyl_alcohol",
+"name": "Isoamyl Alcohol",
+"formula": "(CH₃)₂CHCH₂CH₂OH",
+"atoms": "C5 H12 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isobutane",
+"name": "Isobutane",
+"formula": "C₄H₁₀",
+"atoms": "C4 H10",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isobutyl_alcohol",
+"name": "Isobutyl Alcohol",
+"formula": "(CH₃)₂CHCH₂OH",
+"atoms": "C4 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isobutylene",
+"name": "Isobutylene",
+"formula": "C₄H₈",
+"atoms": "C4 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isobutyraldehyde",
+"name": "Isobutyraldehyde",
+"formula": "C₄H₈O",
+"atoms": "C4 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isodecanal",
+"name": "Isodecanal",
+"formula": "C₁₀H₂₀O",
+"atoms": "C10 H20 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isodecanol",
+"name": "Isodecanol",
+"formula": "C₁₀H₂₂O",
+"atoms": "C10 H22 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isooctane",
+"name": "iso-Octane",
+"formula": "(CH₃)₃CCH₂CH(CH₃)₂",
+"atoms": "C8 H18",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isophthalic_acid",
+"name": "Isophthalic Acid",
+"formula": "C₈H₆O₄",
+"atoms": "C8 H6 O4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:isophthaloyl_chloride",
+"name": "Isophthaloyl Chloride",
+"formula": "C₈H₄Cl₂O₂",
+"atoms": "C8 Cl2 H4 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:isoprene",
+"name": "Isoprene",
+"formula": "C₅H₈",
+"atoms": "C5 H8",
+"kind": "organic",
+"og": "isoprene",
+"props": "fluid"
+},
+{
+"id": "susy:isopropenyl_acetate",
+"name": "Isopropenyl Acetate",
+"formula": "C₅H₈O₂",
+"atoms": "C5 H8 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isopropyl_alcohol",
+"name": "Isopropyl Alcohol",
+"formula": "(CH₃)₂CHOH",
+"atoms": "C3 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isopropyl_thiol",
+"name": "Isopropyl Thiol",
+"formula": "(CH₃)₂CHSH",
+"atoms": "C3 H8 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:isopropylamine",
+"name": "Isopropylamine",
+"formula": "C₃H₉N",
+"atoms": "C3 H9 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

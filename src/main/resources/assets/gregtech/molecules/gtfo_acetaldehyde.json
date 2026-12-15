@@ -1,0 +1,1 @@
+{"contents": [{"type": "atom", "index": 0, "x": 0.865977, "y": 0.166694, "element": ""}, {"type": "atom", "index": 1, "x": -3e-06, "y": -0.333391, "element": ""}, {"type": "atom", "index": 2, "x": -0.865974, "y": 0.166696, "element": "O"}, {"type": "bond", "a": 0, "b": 1, "lines": ["solid"]}, {"type": "bond", "a": 1, "b": 2, "lines": ["solid", "solid"], "centered": true}]}

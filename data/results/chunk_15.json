@@ -1,0 +1,331 @@
+[
+ {
+  "id": "susy:two_ethylhexanol",
+  "verdict": "draw",
+  "smiles": "CCCCC(CC)CO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethylhexyl_iodide",
+  "verdict": "draw",
+  "smiles": "CCCCC(CC)CI",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethylhexyl_nitrate",
+  "verdict": "draw",
+  "smiles": "CCCCC(CC)CO[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_ethylhexyl_phosphonic_acid_di_two_ethylhexyl_ester",
+  "verdict": "draw",
+  "smiles": "CCCCC(CC)CP(=O)(OCC(CC)CCCC)OCC(CC)CCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SuSy atom parse shows P4 but formula has P1"
+ },
+ {
+  "id": "susy:two_ethylhexyl_phosphonic_acid_mono_two_ethylhexyl_ester",
+  "verdict": "draw",
+  "smiles": "CCCCC(CC)CP(=O)(O)OCC(CC)CCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "PC-88A type extractant; atom parse P4 is a parse quirk"
+ },
+ {
+  "id": "susy:two_methyl_two_adamantanol",
+  "verdict": "draw",
+  "smiles": "CC1(O)C2CC3CC(C2)CC1C3",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_methyl_two_adamantyl_methacrylate",
+  "verdict": "draw",
+  "smiles": "CC(=C)C(=O)OC1(C)C2CC3CC(C2)CC1C3",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_methylimidazole",
+  "verdict": "draw",
+  "smiles": "Cc1ncc[nH]1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_naphthol",
+  "verdict": "draw",
+  "smiles": "Oc1ccc2ccccc2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_nitro_one_naphthol",
+  "verdict": "draw",
+  "smiles": "Oc1c([N+](=O)[O-])ccc2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_phenylphenol",
+  "verdict": "draw",
+  "smiles": "Oc1ccccc1-c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_pyrrolidone",
+  "verdict": "draw",
+  "smiles": "O=C1CCCN1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_six_xylenol",
+  "verdict": "draw",
+  "smiles": "Cc1cccc(C)c1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_three_four_trihydroxybenzophenone",
+  "verdict": "draw",
+  "smiles": "O=C(c1ccccc1)c1ccc(O)c(O)c1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:two_two_dichlorohydrazobenzene",
+  "verdict": "draw",
+  "smiles": "Clc1ccccc1NNc1ccccc1Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:ultem",
+  "verdict": "draw",
+  "smiles": "[*]N1C(=O)c2ccc(Oc3ccc(cc3)C(C)(C)c3ccc(Oc4ccc5C(=O)N(c6cccc(c6)[*])C(=O)c5c4)cc3)cc2C1=O",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Polyetherimide from BPADA + m-phenylenediamine; repeat unit has 2 imides"
+ },
+ {
+  "id": "susy:ultra_high_molecular_weight_polyethylene",
+  "verdict": "draw",
+  "smiles": "[*]CC[*]",
+  "polymer": true,
+  "og_file": "polyethylene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:urea",
+  "verdict": "draw",
+  "smiles": "NC(N)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:valeraldehyde",
+  "verdict": "draw",
+  "smiles": "CCCCC=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:vinyl_acetate",
+  "verdict": "draw",
+  "smiles": "CC(=O)OC=C",
+  "polymer": false,
+  "og_file": "vinyl_acetate",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:vinyl_chloride",
+  "verdict": "draw",
+  "smiles": "C=CCl",
+  "polymer": false,
+  "og_file": "vinyl_chloride",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:vinylbenzyl_chloride",
+  "verdict": "draw",
+  "smiles": "C=Cc1ccc(CCl)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "commercial product is a meta/para mixture; para drawn"
+ },
+ {
+  "id": "susy:vinylidene_fluoride",
+  "verdict": "draw",
+  "smiles": "C=C(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:viton",
+  "verdict": "draw",
+  "smiles": "[*]CC(F)(F)C(F)(F)C(F)(C(F)(F)F)[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "VDF/HFP copolymer; 1:1 repeat unit drawn (CH2CF2 + CF2CF(CF3)) matches C5H2F8"
+ },
+ {
+  "id": "susy:vx",
+  "verdict": "draw",
+  "smiles": "CCOP(C)(=O)SCCN(C(C)C)C(C)C",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:warm_ethylene_glycol",
+  "verdict": "draw",
+  "smiles": "OCCO",
+  "polymer": false,
+  "og_file": "ethylene_glycol",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "warm (hot) state variant of ethylene glycol"
+ },
+ {
+  "id": "susy:warm_polychlorinated_biphenyl",
+  "verdict": "draw",
+  "smiles": "Clc1ccc(cc1)-c1ccc(Cl)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "low",
+  "note": "PCBs are congener mixtures; 4,4'-dichlorobiphenyl drawn as representative matching (C6H4Cl)2"
+ },
+ {
+  "id": "susy:wet_epoxy",
+  "verdict": "skip",
+  "reason": "Wet intermediate of ill-defined epoxy resin (BADGE chlorohydrin-like formula), no single defined structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:wet_flame_retardant_epoxy",
+  "verdict": "skip",
+  "reason": "Wet intermediate of ill-defined brominated epoxy resin, no single defined structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:wet_isophthalic_acid",
+  "verdict": "draw",
+  "smiles": "OC(=O)c1cccc(c1)C(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "wet (water-containing) form of isophthalic acid; structure is the acid"
+ },
+ {
+  "id": "susy:wet_sodium_polyacrylate",
+  "verdict": "draw",
+  "smiles": "[*]CC([*])C(=O)[O-].[Na+]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "repeat unit; the .H2O of SuSy formula is moisture not drawn"
+ },
+ {
+  "id": "susy:wet_terephthalic_acid",
+  "verdict": "draw",
+  "smiles": "OC(=O)c1ccc(cc1)C(O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "wet (water-containing) form of terephthalic acid; structure is the acid"
+ },
+ {
+  "id": "susy:xylenol",
+  "verdict": "skip",
+  "reason": "Generic xylenol is a mixture of dimethylphenol isomers, no single structure",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:zinc_bisdiamyldithiocarbamate",
+  "verdict": "draw",
+  "smiles": "CCCCCN(CCCCC)C(=S)S[Zn]SC(=S)N(CCCCC)CCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:zirconocene_dichloride",
+  "verdict": "draw",
+  "smiles": "[Cl-].[Cl-].[Zr+4].c1cc[cH-]c1.c1cc[cH-]c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Cp2ZrCl2 drawn as ion set; covalent bent-metallocene alternative"
+ }
+]

@@ -1,0 +1,427 @@
+[
+ {
+  "id": "susy:propylene_glycol_methyl_ether",
+  "verdict": "draw",
+  "smiles": "COC(C)CO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1-methoxy-2-propanol"
+ },
+ {
+  "id": "susy:propylene_glycol_methyl_ether_acetate",
+  "verdict": "draw",
+  "smiles": "COCC(C)OC(C)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-methoxy-1-methylethyl acetate"
+ },
+ {
+  "id": "susy:propylene_oxide",
+  "verdict": "draw",
+  "smiles": "CC1CO1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:pseudocumene",
+  "verdict": "draw",
+  "smiles": "Cc1ccc(C)c(C)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1,2,4-trimethylbenzene"
+ },
+ {
+  "id": "susy:purified_isoprene",
+  "verdict": "draw",
+  "smiles": "C=CC(C)=C",
+  "polymer": false,
+  "og_file": "isoprene",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-methylbuta-1,3-diene"
+ },
+ {
+  "id": "susy:pyrazine",
+  "verdict": "draw",
+  "smiles": "c1cnccn1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:pyridine",
+  "verdict": "draw",
+  "smiles": "c1ccncc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:pyridinium_tosylate",
+  "verdict": "draw",
+  "smiles": "c1cc[nH+]cc1.Cc1ccc(cc1)S([O-])(=O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "pyridinium 4-toluenesulfonate"
+ },
+ {
+  "id": "susy:pyrocatechol",
+  "verdict": "draw",
+  "smiles": "Oc1ccccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "catechol"
+ },
+ {
+  "id": "susy:pyrogallol",
+  "verdict": "draw",
+  "smiles": "Oc1cccc(O)c1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "atoms field parsed wrong (O1); formula C6H3(OH)3 = C6H6O3 matches"
+ },
+ {
+  "id": "susy:pyromellitic_dianhydride",
+  "verdict": "draw",
+  "smiles": "O=C1OC(=O)c2cc3C(=O)OC(=O)c3cc12",
+  "polymer": false,
+  "og_file": "pyromellitic_dianhydride",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:quinoline",
+  "verdict": "draw",
+  "smiles": "c1ccc2ncccc2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:raw_rubber",
+  "verdict": "draw",
+  "smiles": "[*]C/C(C)=C\\C[*]",
+  "polymer": true,
+  "og_file": "raw_rubber",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "unvulcanized natural rubber = cis-1,4-polyisoprene repeat unit"
+ },
+ {
+  "id": "gregtech:raw_styrene_butadiene_rubber",
+  "verdict": "draw",
+  "smiles": "[*]CC=CCCC=CCCC=CCCC(c1ccccc1)[*]",
+  "polymer": true,
+  "og_file": "raw_styrene_butadiene_rubber",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "idealized random copolymer shown as 3 butadiene : 1 styrene repeat block"
+ },
+ {
+  "id": "susy:rayon",
+  "verdict": "draw",
+  "smiles": "C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*])O",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "regenerated cellulose; beta-1,4-anhydroglucose repeat unit"
+ },
+ {
+  "id": "susy:rdx",
+  "verdict": "draw",
+  "smiles": "C1N(CN(CN1[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "hexahydro-1,3,5-trinitro-1,3,5-triazine"
+ },
+ {
+  "id": "susy:reformed_monoxide_rich_syngas",
+  "verdict": "skip",
+  "reason": "gas mixture (H2/CO2/CO syngas), no single structure",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "smiles": null
+ },
+ {
+  "id": "gregtech:reinforced_epoxy_resin",
+  "verdict": "skip",
+  "reason": "fiber-reinforced composite, no single defined molecule",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "smiles": null
+ },
+ {
+  "id": "gregtech:rubber",
+  "verdict": "draw",
+  "smiles": "[*]C/C(C)=C\\C[*]",
+  "polymer": true,
+  "og_file": "rubber",
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "cis-1,4-polyisoprene repeat unit"
+ },
+ {
+  "id": "susy:salicylaldehyde",
+  "verdict": "draw",
+  "smiles": "O=Cc1ccccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "2-hydroxybenzaldehyde"
+ },
+ {
+  "id": "susy:salicylidene_ethylenediamine",
+  "verdict": "draw",
+  "smiles": "Oc1ccccc1C=NCCN=Cc1ccccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SALEN"
+ },
+ {
+  "id": "susy:salicylidene_one_two_propanediamine",
+  "verdict": "draw",
+  "smiles": "Oc1ccccc1C=NCC(C)N=Cc1ccccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "SALPN"
+ },
+ {
+  "id": "susy:sarin",
+  "verdict": "draw",
+  "smiles": "CC(C)OP(C)(F)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "isopropyl methylphosphonofluoridate; atoms field parsed P4 in error, formula C4H10FO2P matches"
+ },
+ {
+  "id": "susy:scandium_oxalate",
+  "verdict": "draw",
+  "smiles": "[Sc+3].[Sc+3].[O-]C(=O)C(=O)[O-].[O-]C(=O)C(=O)[O-].[O-]C(=O)C(=O)[O-].O.O.O.O.O.O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "hexahydrate drawn as ions plus water"
+ },
+ {
+  "id": "gregtech:silicone_rubber",
+  "verdict": "draw",
+  "smiles": "[*][Si](C)(C)O[*]",
+  "polymer": true,
+  "og_file": "silicone_rubber",
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "polydimethylsiloxane repeat unit"
+ },
+ {
+  "id": "susy:silver_sulfadiazine",
+  "verdict": "draw",
+  "smiles": "[Ag+].Nc1ccc(cc1)S(=O)(=O)[N-]c1ncccn1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_bisphenolate",
+  "verdict": "draw",
+  "smiles": "[Na+].[Na+].CC(C)(c1ccc([O-])cc1)c1ccc([O-])cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "disodium salt of bisphenol A"
+ },
+ {
+  "id": "susy:sodium_carboxymethyl_cellulose",
+  "verdict": "draw",
+  "smiles": "C(OCC(=O)[O-])[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*].[Na+]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "anhydroglucose unit with one 6-O-carboxymethyl (DS 1); real formula C8H11NaO7 matches SuSy formula string, atoms field shows O6"
+ },
+ {
+  "id": "susy:sodium_cellulose_xanthate",
+  "verdict": "draw",
+  "smiles": "C(OC(=S)[S-])[C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*].[Na+]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "cellulose xanthate repeat unit (one 6-O-xanthate per glucose unit, idealized)"
+ },
+ {
+  "id": "susy:sodium_cyanoborohydride",
+  "verdict": "draw",
+  "smiles": "[Na+].[BH3-]C#N",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "kind 'polymer' is wrong; discrete salt"
+ },
+ {
+  "id": "susy:sodium_dodecyl_sulfate",
+  "verdict": "draw",
+  "smiles": "[Na+].CCCCCCCCCCCCOS(=O)(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_ethoxide",
+  "verdict": "draw",
+  "smiles": "[Na+].CC[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_ethyl_xanthate",
+  "verdict": "draw",
+  "smiles": "[Na+].CCOC([S-])=S",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_isobutyl_xanthate",
+  "verdict": "draw",
+  "smiles": "[Na+].CC(C)COC([S-])=S",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_methylcyclopentadienide",
+  "verdict": "draw",
+  "smiles": "[Na+].C[c-]1cccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "ionic depiction of methylcyclopentadienyl anion"
+ },
+ {
+  "id": "susy:sodium_naphthalene_two_sulfonate",
+  "verdict": "draw",
+  "smiles": "[Na+].[O-]S(=O)(=O)c1ccc2ccccc2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_one_naphthol_five_sulfonate",
+  "verdict": "draw",
+  "smiles": "[Na+].Oc1cccc2c1cccc2S([O-])(=O)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "1-hydroxynaphthalene-5-sulfonate"
+ },
+ {
+  "id": "susy:sodium_phenoxide",
+  "verdict": "draw",
+  "smiles": "[Na+].[O-]c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_polyacrylate",
+  "verdict": "draw",
+  "smiles": "[*]CC([*])C(=O)[O-].[Na+]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_sulfadiazine",
+  "verdict": "draw",
+  "smiles": "[Na+].Nc1ccc(cc1)S(=O)(=O)[N-]c1ncccn1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:sodium_triflate",
+  "verdict": "draw",
+  "smiles": "[Na+].[O-]S(=O)(=O)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "kind 'mixture' is wrong; formula string CF3SO3Na matches, atoms field has extra H2O (hydrate?) not in formula"
+ },
+ {
+  "id": "susy:stearic_acid",
+  "verdict": "draw",
+  "smiles": "CCCCCCCCCCCCCCCCCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "octadecanoic acid"
+ },
+ {
+  "id": "gregtech:styrene",
+  "verdict": "draw",
+  "smiles": "C=Cc1ccccc1",
+  "polymer": false,
+  "og_file": "styrene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:styrene_butadiene_rubber",
+  "verdict": "draw",
+  "smiles": "[*]CC=CCCC=CCCC=CCCC(c1ccccc1)[*]",
+  "polymer": true,
+  "og_file": "styrene_butadiene_rubber",
+  "formula_ok": false,
+  "confidence": "medium",
+  "note": "repeat block 3 butadiene : 1 styrene = C20H26 (matches atoms field); SuSy formula string [C40H44]n does not match"
+ }
+]

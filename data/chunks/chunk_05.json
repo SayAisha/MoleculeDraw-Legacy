@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:ethylene_carbonate",
+"name": "Ethylene Carbonate",
+"formula": "C₃H₄O₃",
+"atoms": "C3 H4 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:ethylene_glycol",
+"name": "Ethylene Glycol",
+"formula": "C₂H₆O₂",
+"atoms": "C2 H6 O2",
+"kind": "organic",
+"og": "ethylene_glycol",
+"props": "fluid"
+},
+{
+"id": "susy:ethylene_oxide",
+"name": "Ethylene Oxide",
+"formula": "C₂H₄O",
+"atoms": "C2 H4 O1",
+"kind": "organic",
+"og": "ethylene_oxide",
+"props": "fluid"
+},
+{
+"id": "susy:ethylene_propylene_copolymer",
+"name": "Ethylene Propylene Copolymer",
+"formula": "[(C₂H₄)(C₃H₆)]n",
+"atoms": "C5 H10",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:ethylene_vinyl_acetate",
+"name": "Ethylene-Vinyl Acetate (EVA)",
+"formula": "[C₂H₄]n[C₄H₆O₂]n",
+"atoms": "C6 H10 O2",
+"kind": "mixture",
+"og": "",
+"props": "dust+fluid_pipe+ingot+polymer"
+},
+{
+"id": "susy:ethylenediamine",
+"name": "Ethylenediamine",
+"formula": "C₂H₈N₂",
+"atoms": "C2 H8 N2",
+"kind": "organic",
+"og": "ethylenediamine",
+"props": "fluid"
+},
+{
+"id": "susy:ethylenediamine",
+"name": "Ethylenediamine",
+"formula": "C₂H₈N₂",
+"atoms": "C2 H8 N2",
+"kind": "organic",
+"og": "ethylenediamine",
+"props": "fluid"
+},
+{
+"id": "susy:ethylenediaminetetraacetic_acid",
+"name": "Ethylenediaminetetraacetic Acid",
+"formula": "(H₄EDTA)",
+"atoms": "C10 H16 N2 O8",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:ethylenimine",
+"name": "Ethylenimine",
+"formula": "C₂H₅N",
+"atoms": "C2 H5 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:ethyltoluene",
+"name": "Ethyltoluene",
+"formula": "C₉H₁₂",
+"atoms": "C9 H12",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:expanded_polytetrafluoroethylene",
+"name": "Expanded Polytetrafluoroethylene (ePTFE)",
+"formula": "[C₂F₄]n",
+"atoms": "C2 F4",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:ferrocene",
+"name": "Ferrocene",
+"formula": "Fe(C₅H₅)₂",
+"atoms": "C10 Fe1 H10",
+"kind": "organometallic",
+"og": "ferrocene",
+"props": "dust"
+},
+{
+"id": "susy:flame_retardant_epoxy",
+"name": "Flame Retardant Epoxy",
+"formula": "C₂₁H₂₁Br₄ClO₅",
+"atoms": "Br4 C21 Cl1 H21 O5",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:fluorobenzene",
+"name": "Fluorobenzene",
+"formula": "C₆H₅F",
+"atoms": "C6 F1 H5",
+"kind": "organic",
+"og": "fluorobenzene",
+"props": "fluid"
+},
+{
+"id": "susy:fluoroform",
+"name": "Fluoroform",
+"formula": "CHF₃",
+"atoms": "C1 F3 H1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:fluoromethane",
+"name": "Fluoromethane",
+"formula": "CH₃F",
+"atoms": "C1 F1 H3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:formaldehyde",
+"name": "Formaldehyde",
+"formula": "CH₂O",
+"atoms": "C1 H2 O1",
+"kind": "organic",
+"og": "formaldehyde",
+"props": "fluid"
+},
+{
+"id": "susy:formic_acid",
+"name": "Formic Acid",
+"formula": "CH₂O₂",
+"atoms": "C1 H2 O2",
+"kind": "organic",
+"og": "formic_acid",
+"props": "fluid"
+},
+{
+"id": "susy:four_aminophenol",
+"name": "4-Aminophenol",
+"formula": "C₆H₇NO",
+"atoms": "C6 H7 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_chloronitrobenzene",
+"name": "4-Chloronitrobenzene",
+"formula": "C₆H₄ClNO₂",
+"atoms": "C6 Cl1 H4 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_four_difluorobenzophenone",
+"name": "4,4'-Difluorobenzophenone",
+"formula": "(FC₆H₄)₂CO",
+"atoms": "C13 F2 H8 O1",
+"kind": "organic",
+"og": "44_difluorobenzophenone",
+"props": "dust"
+},
+{
+"id": "susy:four_four_oxydianiline",
+"name": "4,4-Oxydianiline",
+"formula": "C₁₂H₁₂N₂O",
+"atoms": "C12 H12 N2 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_methylcyclohexanone",
+"name": "4-Methylcyclohexanone",
+"formula": "C₇H₁₂O",
+"atoms": "C7 H12 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:four_nitro_n_methyl_phthalimide",
+"name": "N-Methyl-4-Nitrophthalimide",
+"formula": "C₉H₆O₄N₂",
+"atoms": "C9 H6 N2 O4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_nitroaniline",
+"name": "4-Nitroaniline",
+"formula": "C₆H₆N₂O₂",
+"atoms": "C6 H6 N2 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_nitrophenol",
+"name": "4-Nitrophenol",
+"formula": "C₆H₅NO₃",
+"atoms": "C6 H5 N1 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_nonylphenoxyacetic_acid",
+"name": "4-Nonylphenoxyacetic Acid",
+"formula": "C₁₇H₂₆O₃",
+"atoms": "C17 H26 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:four_tert_octylphenol",
+"name": "4-tert-Octylphenol",
+"formula": "C₁₄H₂₂O",
+"atoms": "C14 H22 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:furfural",
+"name": "Furfural",
+"formula": "C₅H₄O₂",
+"atoms": "C5 H4 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:gallic_acid",
+"name": "Gallic Acid",
+"formula": "C₆H₂(OH)₃CO₂H",
+"atoms": "C7 H6 O5",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:gamma_butyrolactone",
+"name": "gamma-Butyrolactone",
+"formula": "C₄H₆O₂",
+"atoms": "C4 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:glycerol",
+"name": "Glycerol",
+"formula": "C₃H₈O₃",
+"atoms": "C3 H8 O3",
+"kind": "organic",
+"og": "glycerol",
+"props": "fluid"
+},
+{
+"id": "gregtech:glyceryl_trinitrate",
+"name": "Glyceryl Trinitrate",
+"formula": "C₃H₅N₃O₉",
+"atoms": "C3 H5 N3 O9",
+"kind": "organic",
+"og": "glyceryl_trinitrate",
+"props": "fluid"
+},
+{
+"id": "susy:glycidol",
+"name": "Glycidol",
+"formula": "C₃H₆O₂",
+"atoms": "C3 H6 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_acetaldehyde",
+"name": "Acetaldehyde",
+"formula": "C₂H₄O",
+"atoms": "C2 H4 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_acetic_anhydride",
+"name": "Acetic Anhydride",
+"formula": "C₄H₆O₃",
+"atoms": "C4 H6 O3",
+"kind": "organic",
+"og": "acetic_anhydride",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_aniline",
+"name": "Aniline",
+"formula": "C₆H₅NH₂",
+"atoms": "C6 H7 N1",
+"kind": "organic",
+"og": "aniline",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_citric_acid",
+"name": "Citric Acid",
+"formula": "HOC(CH₂CO₂H)₂",
+"atoms": "C5 H7 O5",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_glyoxal",
+"name": "Glyoxal",
+"formula": "C₂H₂O₂",
+"atoms": "C2 H2 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_glyoxylic_acid",
+"name": "Glyoxylic Acid",
+"formula": "C₂H₂O₃",
+"atoms": "C2 H2 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_guaiacol",
+"name": "Guaiacol",
+"formula": "C₇H₈O₂",
+"atoms": "C7 H8 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_hydrogen_cyanide",
+"name": "Hydrogen Cyanide",
+"formula": "HCN",
+"atoms": "C1 H1 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_isopropyl_chloride",
+"name": "Isopropyl Chloride",
+"formula": "(CH₃)₂CHCl",
+"atoms": "C3 Cl1 H7",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:gtfo_nitrophenols",
+"name": "Nitrophenols",
+"formula": "(C₆H₅NO₃)(C₆H₅NO₃)",
+"atoms": "C12 H10 N2 O6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

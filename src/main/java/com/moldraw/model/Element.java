@@ -1,0 +1,110 @@
+package com.moldraw.model;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public final class Element {
+    public enum ColorKind {
+        NONE,
+        ALWAYS,
+        OPTIONAL
+    }
+
+    private static final Map<String, Element> ELEMENTS = new HashMap<>();
+
+    public final String symbol;
+    public final boolean invisible;
+    public final ColorKind colorKind;
+    public final int color;
+
+    private Element(String symbol, boolean invisible, ColorKind kind, int color) {
+        this.symbol = symbol;
+        this.invisible = invisible;
+        this.colorKind = kind;
+        this.color = color;
+    }
+
+    public static synchronized Element create(String symbol, boolean invisible, ColorKind kind, int color) {
+        Element existing = ELEMENTS.get(symbol);
+        if (existing != null) return existing;
+        Element e = new Element(symbol, invisible, kind, color);
+        ELEMENTS.put(symbol, e);
+        return e;
+    }
+
+    public static Element create(String symbol) {
+        return create(symbol, false, ColorKind.NONE, 0);
+    }
+
+    private static Element standard(String symbol, int rgb) {
+        return create(symbol, false, ColorKind.OPTIONAL, rgb | 0xFF000000);
+    }
+
+    public static final Element INVISIBLE = create("", true, ColorKind.NONE, 0);
+
+    static {
+        String[] table = {
+                "H:ffffff", "D:ffffc0", "T:ffffa0", "He:d9ffff", "Li:cc80ff", "Be:c2ff00", "B:ffb5b5", "C:909090",
+                "N:3050f8", "O:ff0d0d", "F:90e050", "Ne:b3e3f5", "Na:ab5cf2", "Mg:8aff00", "Al:bfa6a6",
+                "Si:f0c8a0", "P:ff8000", "S:ffff30", "Cl:1ff01f", "Ar:80d1e3", "K:8f40d4", "Ca:3dff00",
+                "Sc:e6e6e6", "Ti:bfc2c7", "V:a6a6ab", "Cr:8a99c7", "Mn:9c7ac7", "Fe:e06633", "Co:f090a0",
+                "Ni:50d050", "Cu:c88033", "Zn:7d80b0", "Ga:c28f8f", "Ge:668f8f", "As:bd80e3", "Se:ffa100",
+                "Br:a62929", "Kr:5cb8d1", "Rb:702eb0", "Sr:00ff00", "Y:94ffff", "Zr:94e0e0", "Nb:73c2c9",
+                "Mo:54b5b5", "Tc:3b9e9e", "Ru:248f8f", "Rh:0a7d8c", "Pd:006985", "Ag:c0c0c0", "Cd:ffd98f",
+                "In:a67573", "Sn:668080", "Sb:9e63b5", "Te:d47a00", "I:940094", "Xe:429eb0", "Cs:57178f",
+                "Ba:00c900", "La:70d4ff", "Ce:ffffc7", "Pr:d9ffc7", "Nd:c7ffc7", "Pm:a3ffc7", "Sm:8fffc7",
+                "Eu:61ffc7", "Gd:45ffc7", "Tb:30ffc7", "Dy:1fffc7", "Ho:00ff9c", "Er:00e675", "Tm:00d452",
+                "Yb:00bf38", "Lu:00ab24", "Hf:4dc2ff", "Ta:4da6ff", "W:2194d6", "Re:267dab", "Os:266696",
+                "Ir:175487", "Pt:d0d0e0", "Au:ffd123", "Hg:b8b8d0", "Tl:a6544d", "Pb:575961", "Bi:9e4fb5",
+                "Po:ab5c00", "At:754f45", "Rn:428296", "Fr:420066", "Ra:007d00", "Ac:70abfa", "Th:00baff",
+                "Pa:00a1ff", "U:008fff", "Np:0080ff", "Pu:006bff", "Am:545cf2", "Cm:785ce3", "Bk:8a4fe3",
+                "Cf:a136d4", "Es:b31fd4", "Fm:b31fba", "Md:b30da6", "No:bd0d87", "Lr:c70066", "Rf:cc0059",
+                "Db:d1004f", "Sg:d90045", "Bh:e00038", "Hs:e6002e", "Mt:eb0026"
+        };
+        for (String row : table) {
+            int colon = row.indexOf(':');
+            standard(row.substring(0, colon), Integer.parseInt(row.substring(colon + 1), 16));
+        }
+        for (String s : new String[] { "Ds", "Rg", "Cn", "Nh", "Fl", "Mc", "Lv", "Ts", "Og", "Nq", "Ke", "Tr", "Dr",
+                "Nt", "•" }) {
+            create(s);
+        }
+    }
+
+    public static final class Label {
+        public final Element element;
+        public final int count;
+        private final String text;
+
+        public Label(Element element, int count) {
+            this.element = element;
+            this.count = count;
+            if (count == 1) {
+                text = element.symbol;
+            } else {
+                StringBuilder sb = new StringBuilder(element.symbol);
+                for (char ch : Integer.toString(count).toCharArray()) sb.appendCodePoint(ch + '₀' - '0');
+                text = sb.toString();
+            }
+        }
+
+        @Override
+        public String toString() {
+            return text;
+        }
+
+        @Override
+        public boolean equals(Object o) {
+            return o instanceof Label && ((Label) o).element == element && ((Label) o).count == count;
+        }
+
+        @Override
+        public int hashCode() {
+            return System.identityHashCode(element) * 31 + count;
+        }
+    }
+
+    public Label one() {
+        return new Label(this, 1);
+    }
+}

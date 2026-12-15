@@ -1,0 +1,457 @@
+[
+ {
+  "id": "susy:benzotriazole",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "c1ccc2[nH]nnc2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzotrichloride",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "ClC(Cl)(Cl)c1ccccc1",
+  "polymer": false,
+  "og_file": "benzotrichloride",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzoyl_chloride",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "O=C(Cl)c1ccccc1",
+  "polymer": false,
+  "og_file": "benzoyl_chloride",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzyl_alcohol",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "OCc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:benzyl_methacrylate",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "C=C(C)C(=O)OCc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:biphenyl",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "c1ccc(cc1)-c1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:biphenyl_tetracarboxylic_acid_dianhydride",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "O=C1OC(=O)c2cc(ccc12)-c1ccc2C(=O)OC(=O)c2c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "3,3',4,4'-BPDA is C16H6O6; SuSy formula C16H16O6 has 10 extra H"
+ },
+ {
+  "id": "susy:bis_azide_crosslinker",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CC1CC(=Cc2ccc(N=[N+]=[N-])cc2)C(=O)C(=Cc2ccc(N=[N+]=[N-])cc2)C1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "2,6-bis(4-azidobenzylidene)-4-methylcyclohexanone (photoresist crosslinker); formula matches exactly"
+ },
+ {
+  "id": "susy:bis_benzonitrile_palladium_ii_chloride",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "Cl[Pd](Cl)(<-N#Cc1ccccc1)<-N#Cc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "nitrile N->Pd dative bonds; kind=mixture is wrong, discrete complex"
+ },
+ {
+  "id": "susy:bis_sodium_sulfopropyl_disulfide",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Na+].[Na+].[O-]S(=O)(=O)CCCSSCCCS(=O)(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "SPS is the disodium salt C6H12Na2O6S4; SuSy formula has one Na and 15 H"
+ },
+ {
+  "id": "susy:biscyclooctadienenickel_zero",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Ni].C1=CCCC=CCC1.C1=CCCC=CCC1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "Ni(0) with two 1,5-cyclooctadiene ligands drawn as separate components (no explicit pi bonds)"
+ },
+ {
+  "id": "susy:bismethylcyclopentadienyl_beryllium",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Be+2].C[c-]1cccc1.C[c-]1cccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "ionic depiction of Be(MeCp)2"
+ },
+ {
+  "id": "susy:bismethylcyclopentadienylmanganese",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Mn+2].C[c-]1cccc1.C[c-]1cccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "medium",
+  "note": "ionic depiction of Mn(MeCp)2 = C12H14Mn; SuSy atoms parsed as H10 (parse error of C5H4CH3), formula string itself is correct"
+ },
+ {
+  "id": "gregtech:bisphenol_a",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CC(C)(c1ccc(O)cc1)c1ccc(O)cc1",
+  "polymer": false,
+  "og_file": "bisphenol_a",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:bisphenol_a_dianhydride",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CC(C)(c1ccc(Oc2ccc3C(=O)OC(=O)c3c2)cc1)c1ccc(Oc2ccc3C(=O)OC(=O)c3c2)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "BPADA: 4,4'-(4,4'-isopropylidenediphenoxy)bis(phthalic anhydride)"
+ },
+ {
+  "id": "susy:bisphenol_a_diimide_solution",
+  "verdict": "skip",
+  "reason": "solution of a diimide in NMP (formula includes solvent C5H9NO), not a single compound",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:bistrichloromethylbenzene",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "ClC(Cl)(Cl)c1ccc(cc1)C(Cl)(Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:bromobenzene",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "Brc1ccccc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:bromomethane",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CBr",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:bromooctane",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCCCCCCBr",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:butadiene",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "C=CC=C",
+  "polymer": false,
+  "og_file": "butadiene",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:butane",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCC",
+  "polymer": false,
+  "og_file": "butane",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:butanediol",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "OCCCCO",
+  "polymer": false,
+  "og_file": "14_butanediol",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:butanone",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCC(C)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:butene",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "C=CCC",
+  "polymer": false,
+  "og_file": "butene",
+  "formula_ok": true,
+  "confidence": "low",
+  "note": "isomer not specified; 1-butene assumed (SuSy also has a separate one_butene material)"
+ },
+ {
+  "id": "susy:butylated_hydroxytoluene",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "Cc1cc(C(C)(C)C)c(O)c(C(C)(C)C)c1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high",
+  "note": "real BHT is C15H24O; SuSy atoms parsed as H25 though formula string ((CH3)3C)2CH3C6H2OH gives H24"
+ },
+ {
+  "id": "susy:butyllithium",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCC[Li]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:butynediol",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "OCC#CCO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:butyraldehyde",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCC=O",
+  "polymer": false,
+  "og_file": "butyraldehyde",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:butyraldol",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCC(O)C(CC)C=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "butyraldol = 3-hydroxy-2-ethylhexanal (aldol dimer of butyraldehyde)"
+ },
+ {
+  "id": "susy:calcium_acetate",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Ca+2].CC(=O)[O-].CC(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:calcium_didodecylbenzene_sulfonate",
+  "verdict": "skip",
+  "reason": "two didodecylbenzene sulfonate anions, about 70 heavy atoms; too large for a tooltip drawing",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:calcium_dinonylnaphthalene_sulfonate",
+  "verdict": "skip",
+  "reason": "two dinonylnaphthalene sulfonate anions, about 65 heavy atoms; too large; SuSy formula also lacks the x2",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:calcium_dodecylbenzene_sulfonate",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Ca+2].CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "medium",
+  "note": "linear 4-dodecyl isomer assumed; real anion is C18H29O3S (SuSy has one extra H per anion); 45 heavy atoms"
+ },
+ {
+  "id": "susy:calcium_salicylate",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "[Ca+2].[O-]C(=O)c1ccccc1O.[O-]C(=O)c1ccccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:capric_acid",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCCCCCCCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:caprolactam",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "O=C1CCCCCN1",
+  "polymer": false,
+  "og_file": "caprolactam",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:caprolactam_oxime",
+  "verdict": "skip",
+  "reason": "no real compound identified: C6H11NO equals caprolactam/cyclohexanone oxime; true caprolactam oxime would be C6H12N2O",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:caprylic_acid",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "CCCCCCCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:capsaicin",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "COc1cc(CNC(=O)CCCC/C=C/C(C)C)ccc1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:cellulose",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "C([C@@H]1[C@H]([C@@H]([C@H]([C@@H](O1)[*])O)O)O[*])O",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "beta-1,4-linked anhydroglucose repeat unit C6H10O5"
+ },
+ {
+  "id": "susy:cellulose_acetate",
+  "verdict": "skip",
+  "reason": "degree of acetylation undefined; SuSy formula C76H114O49 matches no single repeat unit",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:chlorinated_glycerol",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "ClCC(O)CCl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "1,3-dichloro-2-propanol (dichlorohydrin, epichlorohydrin precursor) assumed; 2,3-dichloro-1-propanol is the minor isomer"
+ },
+ {
+  "id": "susy:chloroacetic_acid",
+  "verdict": "draw",
+  "reason": null,
+  "smiles": "ClCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "og \"chloroacetate\" not clearly the free acid, so og_file left null"
+ }
+]

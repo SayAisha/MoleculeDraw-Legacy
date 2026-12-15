@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:nitromethane",
+"name": "Nitromethane",
+"formula": "CH₃NO₂",
+"atoms": "C1 H3 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:nomex",
+"name": "Nomex",
+"formula": "[COC₆H₄CONHC₆H₄NH]n",
+"atoms": "C14 H10 N2 O2",
+"kind": "polymer",
+"og": "",
+"props": ""
+},
+{
+"id": "susy:nonaflic_acid",
+"name": "Nonaflic Acid",
+"formula": "C₄F₉SO₃H",
+"atoms": "C4 F9 H1 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:nonylphenol",
+"name": "Nonylphenol",
+"formula": "C₁₅H₂₄O",
+"atoms": "C15 H24 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:norbornene",
+"name": "Norbornene",
+"formula": "C₇H₁₀",
+"atoms": "C7 H10",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:novichok",
+"name": "Novichok A-230 Nerve Agent",
+"formula": "C₇H₁₆FN₂OP",
+"atoms": "C7 F1 H16 N2 O1 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:octamethylcyclotetrasiloxane",
+"name": "Octamethylcyclotetrasiloxane (OMCTS)",
+"formula": "C₈H₂₄O₄Si₄",
+"atoms": "C8 H24 O4 Si4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:octane",
+"name": "Octane",
+"formula": "C₈H₁₈",
+"atoms": "C8 H18",
+"kind": "organic",
+"og": "octane",
+"props": "fluid"
+},
+{
+"id": "susy:octanoyl_chloride",
+"name": "Octanoyl Chloride",
+"formula": "C₈H₁₅ClO",
+"atoms": "C8 Cl1 H15 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:octyl_hydroxamic_acid",
+"name": "Octyl Hydroxamic Acid",
+"formula": "C₈H₁₇O₂N",
+"atoms": "C8 H17 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:oleic_acid",
+"name": "Oleic Acid",
+"formula": "C₁₈H₃₄O₂",
+"atoms": "C18 H34 O2",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:oleylamide",
+"name": "Oleylamide",
+"formula": "C₁₈H₃₅NO",
+"atoms": "C18 H35 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_adamantyl_methacrylate",
+"name": "1-Adamantyl Methacrylate",
+"formula": "C₁₄H₂₀O₂",
+"atoms": "C14 H20 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_bromoadamantane",
+"name": "1-Bromoadamantane",
+"formula": "C₁₀H₁₅Br",
+"atoms": "Br1 C10 H15",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_bromobutane",
+"name": "1-Bromobutane",
+"formula": "C₄H₉Br",
+"atoms": "Br1 C4 H9",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_bromohexane",
+"name": "1-Bromohexane",
+"formula": "C₆H₁₃Br",
+"atoms": "Br1 C6 H13",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_bromopropane",
+"name": "1-Bromopropane",
+"formula": "C₃H₇Br",
+"atoms": "Br1 C3 H7",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_butene",
+"name": "1-Butene",
+"formula": "C₄H₈",
+"atoms": "C4 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_chloro_two_two_difluoroethane",
+"name": "1-Chloro-1,1-difluoroethane",
+"formula": "C₂H₃ClF₂",
+"atoms": "C2 Cl1 F2 H3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_decene",
+"name": "1-Decene",
+"formula": "C₁₀H₂₀",
+"atoms": "C10 H20",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_docosene",
+"name": "1-Docosene",
+"formula": "C₂₂H₄₄",
+"atoms": "C22 H44",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_dodecene",
+"name": "1-Dodecene",
+"formula": "C₁₂H₂₄",
+"atoms": "C12 H24",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_five_naphthalenedisulfonic_acid",
+"name": "1,5-Naphthalenedisulfonic Acid",
+"formula": "C₁₀H₆(SO₂OH)₂",
+"atoms": "C10 H8 O6 S2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_hexadecene",
+"name": "1-Hexadecene",
+"formula": "C₁₆H₃₂",
+"atoms": "C16 H32",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_hexanethiol",
+"name": "1-Hexanethiol",
+"formula": "C₆H₁₄S",
+"atoms": "C6 H14 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_hexene",
+"name": "1-Hexene",
+"formula": "C₆H₁₂",
+"atoms": "C6 H12",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_hydroxyadamantane",
+"name": "1-Hydroxyadamantane",
+"formula": "C₁₀H₁₅OH",
+"atoms": "C10 H16 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_icosene",
+"name": "1-Icosene",
+"formula": "C₂₀H₄₀",
+"atoms": "C20 H40",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_naphthol",
+"name": "1-Naphthol",
+"formula": "C₁₀H₈O",
+"atoms": "C10 H8 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_naphthol_two_diazonium_chloride",
+"name": "1-Napthol-2-Diazonium Chloride",
+"formula": "C₁₀H₇ON₂Cl",
+"atoms": "C10 Cl1 H7 N2 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_naphthylamine",
+"name": "1-Naphthylamine",
+"formula": "C₁₀H₉N",
+"atoms": "C10 H9 N1",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "susy:one_nitronaphthalene",
+"name": "1-Nitronaphthalene",
+"formula": "C₁₀H₇NO₂",
+"atoms": "C10 H7 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_octadecene",
+"name": "1-Octadecene",
+"formula": "C₁₈H₃₆",
+"atoms": "C18 H36",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_octene",
+"name": "1-Octene",
+"formula": "C₈H₁₆",
+"atoms": "C8 H16",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_one_dichloroethane",
+"name": "1,1-Dichloroethane",
+"formula": "C₂H₄Cl₂",
+"atoms": "C2 Cl2 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_one_one_trichloroethane",
+"name": "1,1,1-Trichloroethane",
+"formula": "C₂H₃Cl₃",
+"atoms": "C2 Cl3 H3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_one_two_two_tetrachloroethane",
+"name": "1,1,2,2-Tetrachloroethane (TeCA)",
+"formula": "C₂H₂Cl₄",
+"atoms": "C2 Cl4 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_tetracosene",
+"name": "1-Tetracosene",
+"formula": "C₂₄H₄₈",
+"atoms": "C24 H48",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_tetradecene",
+"name": "1-Tetradecene",
+"formula": "C₁₄H₂₈",
+"atoms": "C14 H28",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_tetralone",
+"name": "1-Tetralone",
+"formula": "C₁₀H₁₀O",
+"atoms": "C10 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_three_dinitrobenzene",
+"name": "1,3-Dinitrobenzene",
+"formula": "C₆H₄(NO₂)₂",
+"atoms": "C6 H4 N2 O4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_two_dichlorobenzene",
+"name": "1,2-Dichlorobenzene",
+"formula": "C₆H₄Cl₂",
+"atoms": "C6 Cl2 H4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:one_two_dichloroethane",
+"name": "1,2-Dichloroethane (EDC)",
+"formula": "C₂H₄Cl₂",
+"atoms": "C2 Cl2 H4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:one_two_dichloroethylene",
+"name": "1,2-Dichloroethylene (1,2-DCE)",
+"formula": "C₂H₂Cl₂",
+"atoms": "C2 Cl2 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

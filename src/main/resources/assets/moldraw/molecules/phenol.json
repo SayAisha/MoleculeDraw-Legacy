@@ -1,0 +1,4 @@
+{"contents":[
+ {"type":"benzene","start_index":0,"x0":0.0,"y0":0.0,"x1":0.0,"y1":-1.0},
+ {"type":"atom","index":6,"element":"O","right":"H","x":-0.8660254,"y":1.5},
+ {"type":"bond","a":5,"b":6,"lines":["solid"]}]}

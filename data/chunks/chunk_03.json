@@ -1,0 +1,398 @@
+[
+{
+"id": "gregtech:diaminobenzidine",
+"name": "3,3-Diaminobenzidine",
+"formula": "(C₆H₃(NH₂)₂)₂",
+"atoms": "C12 H14 N4",
+"kind": "organic",
+"og": "diaminobenzidine",
+"props": "dust+fluid"
+},
+{
+"id": "susy:diamylamine",
+"name": "Diamylamine",
+"formula": "C₁₀H₂₃N",
+"atoms": "C10 H23 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diazonaphthoquinone",
+"name": "Diazonaphthoquinone (DNQ)",
+"formula": "C₁₀H₆ON₂",
+"atoms": "C10 H6 N2 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diazonaphthoquinone_five_sulfonate_ester",
+"name": "Diazonaphthoquinone-5-Sulfonate Ester",
+"formula": "C₂₃H₁₃N₂SO₇",
+"atoms": "C23 H13 N2 O7 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diazonaphthoquinone_five_sulfonic_acid",
+"name": "Diazonaphthoquinone-5-Sulfonic Acid",
+"formula": "C₁₀H₆N₂SO₄",
+"atoms": "C10 H6 N2 O4 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diazonaphthoquinone_five_sulfonyl_chloride",
+"name": "Diazonaphthoquinone-5-Sulfonyl Chloride",
+"formula": "C₁₀H₅N₂SO₄Cl",
+"atoms": "C10 Cl1 H5 N2 O4 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dibutyl_butylphosphonate",
+"name": "Dibutyl Butylphosphonate",
+"formula": "C₁₂H₂₇O₃P",
+"atoms": "C12 H27 O3 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dibutyl_carbitol",
+"name": "Dibutyl Carbitol",
+"formula": "(C₄H₉OC₂H₄)₂O",
+"atoms": "C12 H26 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dibutyldithiophosphoric_acid",
+"name": "Dibutyldithiophosphoric Acid",
+"formula": "(C₄H₉O)₂PS₂H",
+"atoms": "C8 H19 O2 P4 S2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:dichlorobenzene",
+"name": "Dichlorobenzene",
+"formula": "C₆H₄Cl₂",
+"atoms": "C6 Cl2 H4",
+"kind": "organic",
+"og": "dichlorobenzene",
+"props": "dust+fluid"
+},
+{
+"id": "gregtech:dichlorobenzidine",
+"name": "3,3-Dichlorobenzidine",
+"formula": "(C₆H₃Cl(NH₂))₂",
+"atoms": "C12 Cl2 H10 N2",
+"kind": "organic",
+"og": "dichlorobenzidine",
+"props": "dust+fluid"
+},
+{
+"id": "susy:dichlorobistriphenylphosphinenickel_ii",
+"name": "Dichlorobis(triphenylphosphine)nickel(II)",
+"formula": "NiCl₂(PPh₃)₂",
+"atoms": "C36 Cl2 H30 Ni1 P8",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dichlorodiphenyl_sulfone",
+"name": "Dichlorodiphenyl Sulfone",
+"formula": "C₁₂H₈Cl₂SO₂",
+"atoms": "C12 Cl2 H8 O2 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dichloromethane",
+"name": "Dichloromethane",
+"formula": "CH₂Cl₂",
+"atoms": "C1 Cl2 H2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dicyanamide",
+"name": "Dicyanamide",
+"formula": "C₂H₄N₄",
+"atoms": "C2 H4 N4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dicyandiamide",
+"name": "Dicyandiamide",
+"formula": "C₂H₄N₄",
+"atoms": "C2 H4 N4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dicyclopentadiene",
+"name": "Dicyclopentadiene",
+"formula": "C₁₀H₁₂",
+"atoms": "C10 H12",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:didodecylbenzene",
+"name": "Didodecylbenzene",
+"formula": "C₃₀H₅₄",
+"atoms": "C30 H54",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:didodecylbenzenesulfonic_acid",
+"name": "Didodecylbenzenesulfonic Acid",
+"formula": "C₃₀H₅₄SO₃",
+"atoms": "C30 H54 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diethanolamine",
+"name": "Diethanolamine",
+"formula": "C₄H₁₁NO₂",
+"atoms": "C4 H11 N1 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethoxymethylsilane",
+"name": "Diethoxymethylsilane (DEMS)",
+"formula": "C₅H₁₄O₂Si",
+"atoms": "C5 H14 O2 Si1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethyl_ether",
+"name": "Diethyl Ether",
+"formula": "(C₂H₅)₂O",
+"atoms": "C4 H10 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethyl_sulfate",
+"name": "Diethyl Sulfate",
+"formula": "C₄H₁₀SO₄",
+"atoms": "C4 H10 O4 S1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethylacetamide",
+"name": "Diethylacetamide",
+"formula": "C₆H₁₃ON",
+"atoms": "C6 H13 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethylacetimidamine",
+"name": "Diethylacetimidamine",
+"formula": "C₆H₁₄N₂",
+"atoms": "C6 H14 N2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethylaluminium_acetylacetonate",
+"name": "Diethylaluminium Acetylacetonate",
+"formula": "(acac)AlEt₂",
+"atoms": "Al1 C9 H17 O2",
+"kind": "organometallic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethylamine",
+"name": "Diethylamine",
+"formula": "C₄H₁₁N",
+"atoms": "C4 H11 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethylammonium_chloride",
+"name": "Diethylammonium Chloride",
+"formula": "(C₂H₅)₂NH₂Cl",
+"atoms": "C4 Cl1 H12 N1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diethylbenzene",
+"name": "Diethylbenzene",
+"formula": "C₁₀H₁₄",
+"atoms": "C10 H14",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diethylene_glycol",
+"name": "Diethylene Glycol",
+"formula": "C₄H₁₀O₃",
+"atoms": "C4 H10 O3",
+"kind": "organic",
+"og": "diethylene_glycol",
+"props": "fluid"
+},
+{
+"id": "susy:diethylenetriamine",
+"name": "Diethylenetriamine",
+"formula": "C₄H₁₃N₃",
+"atoms": "C4 H13 N3",
+"kind": "organic",
+"og": "diethylenetriamine",
+"props": "fluid"
+},
+{
+"id": "susy:diglycolic_acid",
+"name": "Diglycolic Acid",
+"formula": "C₄H₆O₅",
+"atoms": "C4 H6 O5",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diglyme",
+"name": "Diglyme",
+"formula": "C₆H₁₄O₃",
+"atoms": "C6 H14 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dihexadecylamine",
+"name": "Dihexadecylamine",
+"formula": "C₃₂H₆₇N",
+"atoms": "C32 H67 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:dihexadecylamine_phthalate_amide",
+"name": "Dihexadecylamine Phthalate Amide",
+"formula": "C₇₂H₁₃₈N₂O₃",
+"atoms": "C72 H138 N2 O3",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:dihydrooxaphosphaphenanthreneoxide",
+"name": "9,10-Dihydro-9-oxa-10-phosphaphenanthrene-10-oxide (DOPO)",
+"formula": "C₁₂H₉O₂P",
+"atoms": "C12 H9 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diiodobenzene",
+"name": "1,4-Diiodobenzene",
+"formula": "C₆H₄I₂",
+"atoms": "C6 H4 I2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diisobutylene",
+"name": "Diisobutylene",
+"formula": "C₈H₁₆",
+"atoms": "C8 H16",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diisopropyl_dixanthogen_disulfide",
+"name": "Diisopropyl Dixanthogen Disulfide",
+"formula": "((CH₃)₂CHOCS₂)₂",
+"atoms": "C8 H14 O2 S4",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diisopropyl_para_phenylenediamine",
+"name": "N,N'-Diisopropyl-p-Phenylenediamine",
+"formula": "C₁₂H₂₂N₂",
+"atoms": "C12 H22 N2",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:diisopropylamine",
+"name": "Diisopropylamine",
+"formula": "C₆H₁₅N",
+"atoms": "C6 H15 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diisopropylamino_ethyl_ethyl_methylphosphonite",
+"name": "2-(Diisopropylamino)ethyl Ethyl Methylphosphonite",
+"formula": "C₁₁H₂₆NO₂P",
+"atoms": "C11 H26 N1 O2 P4",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diisopropylaminoethanol",
+"name": "N,N-Diisopropylaminoethanol",
+"formula": "C₈H₁₉NO",
+"atoms": "C8 H19 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:diisopropyldithiophosphoric_acid",
+"name": "Diisopropyldithiophosphoric Acid",
+"formula": "(C₃H₇O)₂PS₂H",
+"atoms": "C6 H15 O2 P4 S2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

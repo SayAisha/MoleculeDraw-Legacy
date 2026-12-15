@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "MoleculeDraw Legacy resources",
+    "pack_format": 3,
+    "_comment": "Draws chemical structure diagrams in item tooltips."
+  }
+}

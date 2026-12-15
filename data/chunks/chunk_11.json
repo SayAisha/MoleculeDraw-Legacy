@@ -1,0 +1,398 @@
+[
+{
+"id": "susy:polybutene",
+"name": "Polybutene",
+"formula": "[C₄H₈]n",
+"atoms": "C4 H8",
+"kind": "polymer",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:polycaprolactam",
+"name": "Polycaprolactam (Nylon-6)",
+"formula": "[C₆H₁₁NO]n",
+"atoms": "C6 H11 N1 O1",
+"kind": "polymer",
+"og": "polycaprolactam",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polycarbonate",
+"name": "Polycarbonate",
+"formula": "[C₁₆H₁₄O₃]n",
+"atoms": "C16 H14 O3",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "gregtech:polychlorinated_biphenyl",
+"name": "Polychlorinated Biphenyl (PCB)",
+"formula": "(C₆H₄Cl)₂",
+"atoms": "C12 Cl2 H8",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:polydimethylsiloxane",
+"name": "Polydimethylsiloxane Mixture",
+"formula": "Si(CH₃)₂O",
+"atoms": "C2 H6 O1 Si1",
+"kind": "mixture",
+"og": "polydimethylsiloxane",
+"props": "dust+fluid"
+},
+{
+"id": "susy:polyether_ether_ketone",
+"name": "Polyether Ether Ketone (PEEK)",
+"formula": "[C₁₉H₁₂O₃]n",
+"atoms": "C19 H12 O3",
+"kind": "polymer",
+"og": "polyether_ether_ketone",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "susy:polyethylene_glycol",
+"name": "Polyethylene Glycol (PEG)",
+"formula": "C₂H₄O",
+"atoms": "C2 H4 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:polyethylene_terephthalate",
+"name": "Polyethylene Terephthalate",
+"formula": "[C₁₀H₈O₄]n",
+"atoms": "C10 H8 O4",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polyethylenimine",
+"name": "Polyethylenimine",
+"formula": "(C₂H₅N)n",
+"atoms": "C2 H5 N1",
+"kind": "polymer",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:polyhydroxystyrene",
+"name": "Polyhydroxystyrene",
+"formula": "[C₈H₇OH]n",
+"atoms": "C8 H8 O1",
+"kind": "mixture",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:polyisobutene",
+"name": "Polyisobutene",
+"formula": "[C₄H₈]n",
+"atoms": "C4 H8",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:polyisoprene",
+"name": "Polyisoprene",
+"formula": "[C₅H₈]n",
+"atoms": "C5 H8",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:polymethyl_methacrylate",
+"name": "Polymethyl Methacrylate (PMMA)",
+"formula": "[C₅H₈O₂]n",
+"atoms": "C5 H8 O2",
+"kind": "polymer",
+"og": "polymethyl_methacrylate",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polyphenylene_oxide",
+"name": "Polyphenylene Oxide (PPO)",
+"formula": "[C₈H₈O]n[C₈H₈]n",
+"atoms": "C16 H16 O1",
+"kind": "mixture",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "gregtech:polyphenylene_sulfide",
+"name": "Polyphenylene Sulfide",
+"formula": "[C₆H₄S]n",
+"atoms": "C6 H4 S1",
+"kind": "polymer",
+"og": "polyphenylene_sulfide",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polypropylene",
+"name": "Polypropylene",
+"formula": "[C₃H₆]n",
+"atoms": "C3 H6",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polystyrene",
+"name": "Polystyrene",
+"formula": "[C₈H₈]n",
+"atoms": "C8 H8",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polystyrene_sulfonate",
+"name": "Polystyrene Sulfonate",
+"formula": "[C₈H₇SO₃]n",
+"atoms": "C8 H7 O3 S1",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polysulfone",
+"name": "Polysulfone",
+"formula": "C₂₇H₂₂SO₂",
+"atoms": "C27 H22 O2 S1",
+"kind": "polymer",
+"og": "",
+"props": "dust+ingot+polymer"
+},
+{
+"id": "gregtech:polytetrafluoroethylene",
+"name": "Polytetrafluoroethylene (PTFE)",
+"formula": "[C₂F₄]n",
+"atoms": "C2 F4",
+"kind": "polymer",
+"og": "polytetrafluoroethylene",
+"props": "dust+fluid+fluid_pipe+ingot+polymer"
+},
+{
+"id": "susy:polyurethane",
+"name": "Polyurethane Foam",
+"formula": "(C₁₅H₁₀N₂O₂)(C₂H₆O₂)",
+"atoms": "C17 H16 N2 O4",
+"kind": "organic",
+"og": "",
+"props": "dust+fluid"
+},
+{
+"id": "gregtech:polyvinyl_acetate",
+"name": "Polyvinyl Acetate",
+"formula": "[C₄H₆O₂]n",
+"atoms": "C4 H6 O2",
+"kind": "polymer",
+"og": "polyvinyl_acetate",
+"props": "dust+fluid"
+},
+{
+"id": "susy:polyvinyl_alcohol",
+"name": "Polyvinyl Alcohol",
+"formula": "[C₂H₄O]n",
+"atoms": "C2 H4 O1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:polyvinyl_butyral",
+"name": "Polyvinyl Butyral",
+"formula": "[C₈H₁₄O₂]n",
+"atoms": "C8 H14 O3",
+"kind": "mixture",
+"og": "polyvinyl_butyral",
+"props": "dust+fluid+ingot"
+},
+{
+"id": "gregtech:polyvinyl_chloride",
+"name": "Polyvinyl Chloride (PVC)",
+"formula": "[C₂H₃Cl]n",
+"atoms": "C2 Cl1 H3",
+"kind": "polymer",
+"og": "polyvinyl_chloride",
+"props": "dust+fluid+ingot+item_pipe+polymer"
+},
+{
+"id": "susy:polyvinylidene_fluoride",
+"name": "Polyvinylidene Fluoride (PVDF)",
+"formula": "[C₂H₂F₂]n",
+"atoms": "C2 F2 H2",
+"kind": "polymer",
+"og": "",
+"props": "dust+fluid+ingot+polymer"
+},
+{
+"id": "susy:polyvinylpyrrolidone",
+"name": "Polyvinylpyrrolidone (PVP)",
+"formula": "C₆H₉NO",
+"atoms": "C6 H9 N1 O1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_amyl_xanthate",
+"name": "Potassium Amyl Xanthate",
+"formula": "C₅H₁₁OCS₂K",
+"atoms": "C6 H11 K1 O1 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_butyl_xanthate",
+"name": "Potassium Butyl Xanthate",
+"formula": "C₄H₉OCS₂K",
+"atoms": "C5 H9 K1 O1 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_ethyl_xanthate",
+"name": "Potassium Ethyl Xanthate",
+"formula": "CH₃CH₂OCS₂K",
+"atoms": "C3 H5 K1 O1 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_isopropyl_xanthate",
+"name": "Potassium Isopropyl Xanthate",
+"formula": "(CH₃)₂CHOCS₂K",
+"atoms": "C4 H7 K1 O1 S2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_octyl_hydroxamate",
+"name": "Potassium Octyl Hydroxamate",
+"formula": "C₈H₁₆O₂NK",
+"atoms": "C8 H16 K1 N1 O2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_osmate",
+"name": "Potassium Osmate",
+"formula": "K₂[OsO₂(OH)₄]",
+"atoms": "H4 K2 O6 Os1",
+"kind": "polymer",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_phthalimide",
+"name": "Potassium Phthalimide",
+"formula": "C₈H₄NO₂K",
+"atoms": "C8 H4 K1 N1 O2",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:potassium_tert_butoxide",
+"name": "Potassium Tert-Butoxide",
+"formula": "KC₄H₉O",
+"atoms": "C4 H9 K1 O1",
+"kind": "organometallic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "susy:primary_amine_n",
+"name": "Primary Amine N-1923",
+"formula": "C₂₀H₄₃N",
+"atoms": "C20 H43 N1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "gregtech:propane",
+"name": "Propane",
+"formula": "C₃H₈",
+"atoms": "C3 H8",
+"kind": "organic",
+"og": "propane",
+"props": "fluid"
+},
+{
+"id": "susy:propane_one_three_sultone",
+"name": "Propane-1,3-Sultone",
+"formula": "C₃H₆O₃S",
+"atoms": "C3 H6 O3 S1",
+"kind": "organic",
+"og": "",
+"props": "dust"
+},
+{
+"id": "gregtech:propene",
+"name": "Propene",
+"formula": "C₃H₆",
+"atoms": "C3 H6",
+"kind": "organic",
+"og": "propene",
+"props": "fluid"
+},
+{
+"id": "susy:propionaldehyde",
+"name": "Propionaldehyde",
+"formula": "C₃H₆O",
+"atoms": "C3 H6 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:propylene",
+"name": "Propylene",
+"formula": "C₃H₆",
+"atoms": "C3 H6",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:propylene_carbonate",
+"name": "Propylene Carbonate",
+"formula": "C₄H₆O₃",
+"atoms": "C4 H6 O3",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:propylene_chlorohydrin",
+"name": "Propylene Chlorohydrin",
+"formula": "C₃H₇ClO",
+"atoms": "C3 Cl1 H7 O1",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+},
+{
+"id": "susy:propylene_glycol",
+"name": "Propylene Glycol",
+"formula": "C₃H₈O₂",
+"atoms": "C3 H8 O2",
+"kind": "organic",
+"og": "",
+"props": "fluid"
+}
+]

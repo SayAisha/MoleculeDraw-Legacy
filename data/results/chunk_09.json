@@ -1,0 +1,402 @@
+[
+ {
+  "id": "susy:nitromethane",
+  "verdict": "draw",
+  "smiles": "C[N+](=O)[O-]",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:nomex",
+  "verdict": "draw",
+  "smiles": "[*]C(=O)c1cccc(c1)C(=O)Nc1cccc(c1)N[*]",
+  "polymer": true,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "meta-aramid repeat unit; SuSy formula omits meta substitution"
+ },
+ {
+  "id": "susy:nonaflic_acid",
+  "verdict": "draw",
+  "smiles": "OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:nonylphenol",
+  "verdict": "draw",
+  "smiles": "CCCCCCCCCc1ccc(O)cc1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "medium",
+  "note": "commercial product is a branched isomer mixture; linear 4-n-nonylphenol drawn as representative"
+ },
+ {
+  "id": "susy:norbornene",
+  "verdict": "draw",
+  "smiles": "C1=CC2CCC1C2",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:novichok",
+  "verdict": "skip",
+  "reason": "chemical warfare nerve agent (Schedule 1); structure deliberately not provided",
+  "smiles": null,
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": false,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:octamethylcyclotetrasiloxane",
+  "verdict": "draw",
+  "smiles": "C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "gregtech:octane",
+  "verdict": "draw",
+  "smiles": "CCCCCCCC",
+  "polymer": false,
+  "og_file": "octane",
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:octanoyl_chloride",
+  "verdict": "draw",
+  "smiles": "CCCCCCCC(=O)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:octyl_hydroxamic_acid",
+  "verdict": "draw",
+  "smiles": "CCCCCCCC(=O)NO",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:oleic_acid",
+  "verdict": "draw",
+  "smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:oleylamide",
+  "verdict": "draw",
+  "smiles": "CCCCCCCC/C=C\\CCCCCCCC(N)=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_adamantyl_methacrylate",
+  "verdict": "draw",
+  "smiles": "C=C(C)C(=O)OC12CC3CC(CC(C3)C1)C2",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_bromoadamantane",
+  "verdict": "draw",
+  "smiles": "BrC12CC3CC(CC(C3)C1)C2",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_bromobutane",
+  "verdict": "draw",
+  "smiles": "CCCCBr",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_bromohexane",
+  "verdict": "draw",
+  "smiles": "CCCCCCBr",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_bromopropane",
+  "verdict": "draw",
+  "smiles": "CCCBr",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_butene",
+  "verdict": "draw",
+  "smiles": "C=CCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_chloro_two_two_difluoroethane",
+  "verdict": "draw",
+  "smiles": "CC(F)(F)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_decene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_docosene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_dodecene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_five_naphthalenedisulfonic_acid",
+  "verdict": "draw",
+  "smiles": "OS(=O)(=O)c1cccc2c1cccc2S(=O)(=O)O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_hexadecene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_hexanethiol",
+  "verdict": "draw",
+  "smiles": "CCCCCCS",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_hexene",
+  "verdict": "draw",
+  "smiles": "C=CCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_hydroxyadamantane",
+  "verdict": "draw",
+  "smiles": "OC12CC3CC(CC(C3)C1)C2",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_icosene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_naphthol",
+  "verdict": "draw",
+  "smiles": "Oc1cccc2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_naphthol_two_diazonium_chloride",
+  "verdict": "draw",
+  "smiles": "[Cl-].N#[N+]c1ccc2ccccc2c1O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high",
+  "note": "diazonium chloride salt drawn as ion pair"
+ },
+ {
+  "id": "susy:one_naphthylamine",
+  "verdict": "draw",
+  "smiles": "Nc1cccc2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_nitronaphthalene",
+  "verdict": "draw",
+  "smiles": "[O-][N+](=O)c1cccc2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_octadecene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_octene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_one_dichloroethane",
+  "verdict": "draw",
+  "smiles": "CC(Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_one_one_trichloroethane",
+  "verdict": "draw",
+  "smiles": "CC(Cl)(Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_one_two_two_tetrachloroethane",
+  "verdict": "draw",
+  "smiles": "ClC(Cl)C(Cl)Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_tetracosene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCCCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_tetradecene",
+  "verdict": "draw",
+  "smiles": "C=CCCCCCCCCCCCC",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_tetralone",
+  "verdict": "draw",
+  "smiles": "O=C1CCCc2ccccc12",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_three_dinitrobenzene",
+  "verdict": "draw",
+  "smiles": "[O-][N+](=O)c1cccc(c1)[N+]([O-])=O",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_two_dichlorobenzene",
+  "verdict": "draw",
+  "smiles": "Clc1ccccc1Cl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_two_dichloroethane",
+  "verdict": "draw",
+  "smiles": "ClCCCl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ },
+ {
+  "id": "susy:one_two_dichloroethylene",
+  "verdict": "draw",
+  "smiles": "ClC=CCl",
+  "polymer": false,
+  "og_file": null,
+  "formula_ok": true,
+  "confidence": "high"
+ }
+]
