@@ -54,7 +54,7 @@ modularui-3.1.6.jar
 hei.jar
 ```
 
-Then `./gradlew build`. The jar is `build/libs/moleculedraw-legacy-1.0.0.jar`.
+Then `./gradlew build`. The mod jar is `build/libs/moleculedraw-legacy-1.0.0.jar`.
 
 ## License
 
