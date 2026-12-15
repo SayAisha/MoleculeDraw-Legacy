@@ -2,7 +2,7 @@
     {
         "modid": "${modid}",
         "name": "${modname}",
-        "description": "Shows the chemical structure of GregTech and Supersymmetry materials in their item and fluid tooltips, and a composition pie chart for alloys. Also adds a Material Structures page to JEI. Client side only.\n\nPort of GregTech Molecule Drawings by RubenVerg (LGPL-3.0).",
+        "description": "Draws chemical structure diagrams in the tooltips of GregTech and Supersymmetry materials. Alloys get a composition pie chart. Adds a Material Structures page to JEI. Client side only. Port of GregTech Molecule Drawings by RubenVerg (LGPL-3.0).",
         "version": "${version}",
         "mcversion": "${mcversion}",
         "logoFile": "",
