@@ -12,7 +12,7 @@ Port of [GregTech Molecule Drawings](https://github.com/RubenVerg/gregtech-molec
 - pie charts for 91 alloys
 - works on dusts, ingots and fluids
 - hold Shift on an item or fluid to show its drawing
-- Material Structures page in JEI/HEI. Left click or R on a drawing shows recipes, right click or U shows uses
+- Material Structures page in JEI/HEI.
 - config screen in the mods menu
 
 ## Requirements
@@ -21,7 +21,7 @@ Port of [GregTech Molecule Drawings](https://github.com/RubenVerg/gregtech-molec
 - GregTech CEu 2.8.10
 - MixinBooter
 - JEI or HEI
-- Obscure Tooltips (optional, strongly recommended. SuSy ships it)
+- Obscure Tooltips (optional, strongly recommended.)
 
 ## Config
 
